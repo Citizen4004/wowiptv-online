@@ -44,6 +44,7 @@ const floatWaUrl = getInquiryWhatsAppUrl();
     <meta name="description" content={description} />
     {noIndex ? <meta name="robots" content="noindex, follow" /> : <meta name="robots" content="index, follow, max-image-preview:large" />}
     <link rel="canonical" href={canonicalUrl} />
+    <meta name="google-site-verification" content="iQR0yjcvR4XCOzOOwoeBcZC2d4K8ibDAfARhoIDu5iM" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content={SITE.brandName} />
@@ -55,6 +56,13 @@ const floatWaUrl = getInquiryWhatsAppUrl();
     <meta name="twitter:title" content={title} />
     <meta name="twitter:description" content={description} />
     <script type="application/ld+json" set:html={jsonLd} />
+    <script is:inline async src="https://www.googletagmanager.com/gtag/js?id=G-1FFG6FYVJH"></script>
+    <script is:inline>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-1FFG6FYVJH');
+    </script>
   </head>
   <body>
     <a class="skip-link" href="#main-content">Skip to content</a>
