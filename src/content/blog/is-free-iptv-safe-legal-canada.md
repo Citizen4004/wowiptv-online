@@ -39,7 +39,7 @@ Security risks escalate quickly when an app asks you to disable device protectio
 
 IPTV as a technology is completely legal in Canada, but free services that redistribute paid cable, sports, or movie channels without rights-holder permission are not. Under Canadian law, the difference between a lawful stream and an infringing one comes down to copyright licensing rather than whether the video arrives over coaxial cable, fibre, or an internet playlist.
 
-Two federal statutes anchor this framework: the [Copyright Act (R.S.C., 1985, c. C-42)](https://laws-lois.justice.gc.ca/eng/acts/C-42/), which governs reproduction and public communication rights for television broadcasts and films, and the [Broadcasting Act (S.C. 1991, c. 11)](https://laws-lois.justice.gc.ca/eng/acts/B-9/), as updated by the [Online Streaming Act (S.C. 2023, c. 8)](https://laws-lois.justice.gc.ca/eng/annualstatutes/2023_8/) to bring online streaming platforms within CRTC oversight.
+Two federal statutes anchor this framework: the [Copyright Act (R.S.C., 1985, c. C-42)](https://laws-lois.justice.gc.ca/eng/acts/C-42/), which governs reproduction and public communication rights for television broadcasts and films, and the [Broadcasting Act (S.C. 1991, c. 11)](https://laws-lois.justice.gc.ca/eng/acts/B-9.01/), as updated by the [Online Streaming Act (S.C. 2023, c. 8)](https://laws-lois.justice.gc.ca/eng/annualstatutes/2023_8/) to bring online streaming platforms within CRTC oversight.
 
 ### Can You Get in Trouble for Watching Free IPTV in Canada?
 

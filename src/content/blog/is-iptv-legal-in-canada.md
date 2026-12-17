@@ -31,7 +31,7 @@ For households comparing streaming options before cutting traditional cable, rev
 
 ## What Do the Copyright Act and CRTC Actually Say About IPTV?
 
-Under Canadian law, IPTV legality is governed primarily by the federal [Copyright Act (R.S.C., 1985, c. C-42)](https://laws-lois.justice.gc.ca/eng/acts/C-42/) and the [Broadcasting Act](https://laws-lois.justice.gc.ca/eng/acts/B-9/), while copyright enforcement against unauthorized streams takes place in the Federal Court rather than through CRTC administrative blocking. Neither statute bans IPTV technology, set-top boxes, or open-source media players.
+Under Canadian law, IPTV legality is governed primarily by the federal [Copyright Act (R.S.C., 1985, c. C-42)](https://laws-lois.justice.gc.ca/eng/acts/C-42/) and the [Broadcasting Act](https://laws-lois.justice.gc.ca/eng/acts/B-9.01/), while copyright enforcement against unauthorized streams takes place in the Federal Court rather than through CRTC administrative blocking. Neither statute bans IPTV technology, set-top boxes, or open-source media players.
 
 To understand the landscape in 2026, it helps to separate what Canada's telecom regulator does from what copyright law covers:
 

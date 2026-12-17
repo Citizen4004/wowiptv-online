@@ -81,7 +81,7 @@ Smooth live television without cable boxes depends as much on your home network 
 
 ### How Canadian Broadcasting Regulation Applies to Online Streaming
 
-In Canada, online audio and video platforms operate within an evolving framework overseen by the [CRTC](https://crtc.gc.ca/) under the modernized [Broadcasting Act](https://laws-lois.justice.gc.ca/eng/acts/B-9/) (updated by the *Online Streaming Act*). While the CRTC sets national broadband availability benchmarks and ISP transparency rules, actual streaming smoothness still depends on your local internet connection, Wi-Fi interference, and device decoding power.
+In Canada, online audio and video platforms operate within an evolving framework overseen by the [CRTC](https://crtc.gc.ca/) under the modernized [Broadcasting Act](https://laws-lois.justice.gc.ca/eng/acts/B-9.01/) (updated by the *Online Streaming Act*). While the CRTC sets national broadband availability benchmarks and ISP transparency rules, actual streaming smoothness still depends on your local internet connection, Wi-Fi interference, and device decoding power.
 
 ### Pre-Stream Checklist for Canadian Homes
 

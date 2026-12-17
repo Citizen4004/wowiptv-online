@@ -99,7 +99,7 @@ Households running 1080p living-room TVs and secondary bedroom screens get compl
 
 ### Canadian Legal Awareness and Safe Streaming Habits
 
-In Canada, internet protocol television itself is simply a delivery method governed alongside traditional broadcasting under federal rules such as the [Broadcasting Act](https://laws-lois.justice.gc.ca/eng/acts/B-9/) and the [Copyright Act](https://laws-lois.justice.gc.ca/eng/acts/C-42/). As a consumer in Ontario, protect your home network by sticking to reputable media players from official app stores (Google Play, Apple App Store, Amazon Appstore), avoiding unverified modified APK downloads from random forums, and steering clear of anonymous sellers pitching suspicious "lifetime" subscriptions.
+In Canada, internet protocol television itself is simply a delivery method governed alongside traditional broadcasting under federal rules such as the [Broadcasting Act](https://laws-lois.justice.gc.ca/eng/acts/B-9.01/) and the [Copyright Act](https://laws-lois.justice.gc.ca/eng/acts/C-42/). As a consumer in Ontario, protect your home network by sticking to reputable media players from official app stores (Google Play, Apple App Store, Amazon Appstore), avoiding unverified modified APK downloads from random forums, and steering clear of anonymous sellers pitching suspicious "lifetime" subscriptions.
 
 ## Frequently Asked Questions
 

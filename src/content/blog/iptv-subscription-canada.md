@@ -78,7 +78,7 @@ Use these habits to stay in control of renewals and cancellations:
 
 Under federal law, Canada divides oversight between broadcasting policy and intellectual property enforcement:
 
-- **Broadcasting regulation:** The [Canadian Radio-television and Telecommunications Commission (CRTC)](https://crtc.gc.ca/) administers the [Broadcasting Act](https://laws-lois.justice.gc.ca/eng/acts/B-9.01), which governs traditional and online broadcasting undertakings operating in Canada.
+- **Broadcasting regulation:** The [Canadian Radio-television and Telecommunications Commission (CRTC)](https://crtc.gc.ca/) administers the [Broadcasting Act](https://laws-lois.justice.gc.ca/eng/acts/B-9.01/), which governs traditional and online broadcasting undertakings operating in Canada.
 - **Copyright and licensing:** Content ownership, retransmission rules, and infringement remedies fall under the federal [Copyright Act](https://laws-lois.justice.gc.ca/eng/acts/C-42). Licensed streaming apps and authorised distributors secure rights from broadcasters and studios; pirate IPTV resellers do not.
 - **Federal Court ISP site-blocking:** Beginning with the landmark *GoldTV* injunction—subsequently upheld by the Federal Court of Appeal in *TekSavvy Solutions Inc. v. Bell Media Inc.*—Canadian courts confirmed they can order major and independent ISPs to block customer access to copyright-infringing IPTV domains and servers.
 - **Dynamic live-sports blocking:** Broadcasters now routinely obtain dynamic Federal Court blocking orders that require Canadian ISPs to block changing IP addresses of unauthorized live sports servers in real time during major NHL, NBA, MLB, and soccer broadcasts.

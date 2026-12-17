@@ -104,7 +104,7 @@ When planning your connection count, pair your device tier with realistic home i
 
 Before committing to any IPTV subscription in Canada, verify transparent billing terms, avoid unverified third-party APK downloads, and understand how Canadian broadcasting rules apply to online streaming services. A short due-diligence check protects both your home network and your wallet.
 
-Under Canada's modernized [Broadcasting Act](https://laws-lois.justice.gc.ca/eng/acts/B-9/), the CRTC oversees online undertakings providing audio and video programming in Canada, while copyright law governs how content rights are licensed and distributed. As a consumer, the most practical way to stay safe is to steer clear of suspicious offers—particularly anonymous sellers advertising "lifetime" subscriptions for a single upfront fee or pushing modified Android APK files outside official app stores.
+Under Canada's modernized [Broadcasting Act](https://laws-lois.justice.gc.ca/eng/acts/B-9.01/), the CRTC oversees online undertakings providing audio and video programming in Canada, while copyright law governs how content rights are licensed and distributed. As a consumer, the most practical way to stay safe is to steer clear of suspicious offers—particularly anonymous sellers advertising "lifetime" subscriptions for a single upfront fee or pushing modified Android APK files outside official app stores.
 
 Use this verification matrix before purchasing any plan:
 
