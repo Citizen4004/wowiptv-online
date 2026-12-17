@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 72" width="240" height="72" role="img" aria-label="Wow IPTV Canada Logo">
+  <circle cx="36" cy="36" r="28" fill="none" stroke="#FFFFFF" stroke-width="2.5"/>
+  <circle cx="36" cy="36" r="22" fill="none" stroke="#6EC1E4" stroke-width="1.5" stroke-opacity="0.75"/>
+  <path d="M22 25 L29 47 L36 31 L43 47 L50 25" fill="none" stroke="#FFFFFF" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="48" cy="52" r="5" fill="#DA3434" stroke="#090A12" stroke-width="1.5"/>
+  <text x="76" y="39" fill="#FFFFFF" font-family="Roboto, Arial, sans-serif" font-size="25" font-weight="700" letter-spacing="0.5">WOW IPTV</text>
+  <text x="150" y="57" fill="#6EC1E4" font-family="Roboto, Arial, sans-serif" font-size="11.5" font-weight="700" letter-spacing="2.2">CANADA</text>
+</svg>

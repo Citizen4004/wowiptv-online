@@ -1,0 +1,98 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import FaqSection from '../components/FaqSection.astro';
+import { SITE, getInquiryWhatsAppUrl, getTrialWhatsAppUrl } from '../data/site';
+import { buildBreadcrumbSchema, buildWebPageSchema, buildFaqSchema } from '../utils/schema';
+
+const title = 'Contact Wow IPTV Canada — WhatsApp Support & Activation';
+const description =
+  'Contact Wow IPTV Canada directly via WhatsApp at +1 (209) 755-9199 for instant subscription activation, free trials, device setup, and troubleshooting help.';
+
+const takeaway =
+  'WhatsApp at +1 (209) 755-9199 is the sole contact and support channel for Wow IPTV—giving Canadian subscribers direct access for orders, free trials, MAG activation, and setup troubleshooting without web forms or email queues.';
+const audience =
+  'Designed for prospective and current Wow IPTV customers across Canada needing fast activation, multi-device plan guidance, or setup assistance.';
+
+const breadcrumbs = [
+  { name: 'Home', url: '/' },
+  { name: 'Contact', url: '/contact/' },
+];
+
+const faqs = [
+  {
+    q: 'How can I contact Wow IPTV support?',
+    a: 'Click any WhatsApp Support button on this site to message +1 (209) 755-9199 directly. WhatsApp is our sole contact and support channel.',
+  },
+  {
+    q: 'Can I send a screenshot of a setup error on WhatsApp?',
+    a: 'Yes. Sharing a quick photo of your TV screen, player login screen, or MAC address on WhatsApp helps resolve setup questions much faster.',
+  },
+  {
+    q: 'How do I activate a MAG box or multi-device plan?',
+    a: 'Choose your 1-to-5 device tier on our pricing table and send the pre-filled WhatsApp order message, or include your MAG MAC address in your WhatsApp chat.',
+  },
+];
+
+const schemas = [
+  buildWebPageSchema({ url: '/contact/', title, description }),
+  buildBreadcrumbSchema(breadcrumbs),
+  buildFaqSchema(faqs),
+];
+
+const waSupport = getInquiryWhatsAppUrl();
+const waTrial = getTrialWhatsAppUrl();
+---
+
+<BaseLayout title={title} description={description} canonicalPath="/contact/" schemas={schemas}>
+  <div class="container">
+    <Breadcrumbs items={breadcrumbs} />
+  </div>
+
+  <section class="hero-cosmic">
+    <div class="container" style="max-width: 900px;">
+      <h1>Contact Wow IPTV — Direct WhatsApp Support in Canada</h1>
+
+      <div class="takeaway-box">
+        <span class="takeaway-label">Key Takeaway</span>
+        <p>{takeaway}</p>
+        <p class="takeaway-audience">{audience}</p>
+      </div>
+
+      <div style="display: flex; flex-wrap: wrap; gap: 0.85rem;">
+        <a class="btn btn-whatsapp" href={waSupport} target="_blank" rel="noopener noreferrer">
+          Message Us on WhatsApp ({SITE.phoneDisplay})
+        </a>
+        <a class="btn btn-purple" href={waTrial} target="_blank" rel="noopener noreferrer">
+          Request Free Trial on WhatsApp
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <h2>Why Does Wow IPTV Handle All Support Through WhatsApp?</h2>
+      <p style="max-width: 780px;">
+        Instead of slow ticket forms or email threads, WhatsApp lets our team activate subscriptions, share M3U or Xtream logins, and troubleshoot TV screens with instant photo sharing.
+      </p>
+
+      <div class="card-grid card-grid-3" style="margin-top: 1.75rem;">
+        <article class="card">
+          <h3>Instant Plan Orders</h3>
+          <p>Use our <a href="/#pricing">Standard &amp; Premium pricing switcher</a> to send your exact 1–5 device order directly to WhatsApp.</p>
+        </article>
+        <article class="card">
+          <h3>Device Setup Help</h3>
+          <p>Need help installing an app? Pair your WhatsApp chat with our step-by-step <a href="/installation-guide/">Installation Guide</a>.</p>
+        </article>
+        <article class="card">
+          <h3>Share Error Screenshots</h3>
+          <p>Snap a photo of any error message or MAG portal screen and send it directly to {SITE.phoneDisplay} on WhatsApp.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <FaqSection heading="Support & Contact FAQ" faqs={faqs} />
+</BaseLayout>

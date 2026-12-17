@@ -1,0 +1,104 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import FaqSection from '../components/FaqSection.astro';
+import { SITE, getTrialWhatsAppUrl, getInquiryWhatsAppUrl } from '../data/site';
+import { buildBreadcrumbSchema, buildWebPageSchema, buildFaqSchema } from '../utils/schema';
+
+const title = 'IPTV Canada Free Trial — Instant WhatsApp | Wow IPTV';
+const description =
+  'Request an IPTV Canada free trial via WhatsApp with Wow IPTV. Test live channels, EPG, and VOD on your own device before choosing a Standard or Premium plan.';
+
+const takeaway =
+  'Request a free IPTV trial directly through WhatsApp at +1 (209) 755-9199 with no web forms or credit card prompts—test live channels, TV Guide (EPG), and stream stability on your home network before subscribing.';
+const audience =
+  'Written for Canadian households evaluating stream quality on Firestick, Smart TV, Apple TV, or Android during peak evening hours.';
+
+const breadcrumbs = [
+  { name: 'Home', url: '/' },
+  { name: 'Free Trial', url: '/free-trial/' },
+];
+
+const faqs = [
+  {
+    q: 'How do I request a Wow IPTV free trial?',
+    a: 'Click any Free Trial button on this page to open WhatsApp with the pre-filled message "Hello Wow IPTV 👋 I would like to get a free trial!" sent directly to +1 (209) 755-9199.',
+  },
+  {
+    q: 'Do I need to fill out a web form or enter a credit card?',
+    a: 'No. Wow IPTV uses WhatsApp exclusively for trial requests and support—there are no web forms or mailto links anywhere on the site.',
+  },
+  {
+    q: 'What should I test during my free trial in Canada?',
+    a: 'Check local Canadian channels, live sports streams during evening peak hours (7 PM–11 PM), EPG TV guide syncing, and VOD playback on your 5 GHz Wi-Fi or wired connection.',
+  },
+];
+
+const schemas = [
+  buildWebPageSchema({ url: '/free-trial/', title, description }),
+  buildBreadcrumbSchema(breadcrumbs),
+  buildFaqSchema(faqs),
+];
+
+const trialWa = getTrialWhatsAppUrl();
+const inquiryWa = getInquiryWhatsAppUrl();
+---
+
+<BaseLayout title={title} description={description} canonicalPath="/free-trial/" schemas={schemas}>
+  <div class="container">
+    <Breadcrumbs items={breadcrumbs} />
+  </div>
+
+  <section class="hero-cosmic">
+    <div class="container" style="max-width: 900px;">
+      <h1>IPTV Canada Free Trial — Test Wow IPTV on Your Screen</h1>
+
+      <div class="takeaway-box">
+        <span class="takeaway-label">Key Takeaway</span>
+        <p>{takeaway}</p>
+        <p class="takeaway-audience">{audience}</p>
+      </div>
+
+      <div style="display: flex; flex-wrap: wrap; gap: 0.85rem;">
+        <a class="btn btn-whatsapp" href={trialWa} target="_blank" rel="noopener noreferrer">
+          Get Free Trial on WhatsApp
+        </a>
+        <a class="btn btn-purple" href="/#pricing">View Standard &amp; Premium Plans</a>
+        <a class="btn btn-outline" href="/installation-guide/">Prepare Your Device App</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container prose">
+      <h2>How Does the Wow IPTV Free Trial Process Work?</h2>
+      <p>
+        Testing an IPTV service on your actual Canadian ISP connection—whether Bell, Rogers, Telus, Shaw, or Vidéotron—is the smartest way to verify stream smoothness before paying for a multi-month plan.
+      </p>
+      <ol>
+        <li><strong>Install a compatible player first:</strong> Follow our <a href="/installation-guide/">device installation guide</a> to put IPTV Smarters Pro, TiviMate, UHF, or VLC on your TV or stick.</li>
+        <li><strong>Tap Request Free Trial:</strong> Send the pre-filled WhatsApp message to {SITE.phoneDisplay}.</li>
+        <li><strong>Load your test credentials:</strong> Enter the Xtream Codes or M3U login we send you on WhatsApp and let the TV Guide (EPG) sync.</li>
+        <li><strong>Test during peak evening hours:</strong> Check channel switching speed, HD/4K clarity, and live sports playback before picking a plan on our <a href="/#pricing">pricing section</a>.</li>
+      </ol>
+
+      <h2>What Should Canadian Viewers Check During a Free Trial?</h2>
+      <ul>
+        <li><strong>Evening peak stability:</strong> Stream live broadcasts between 7:00 PM and 11:00 PM local time when Canadian neighborhood nodes are busiest.</li>
+        <li><strong>5 GHz Wi-Fi vs Ethernet:</strong> Confirm your Firestick or Smart TV sits on 5 GHz Wi-Fi or wired Ethernet for consistent throughput.</li>
+        <li><strong>Standard vs Premium fit:</strong> Verify whether +17K FHD/HD channels (Standard) or +33K 4K/FHD/HD channels (Premium) best match your screen and household.</li>
+      </ul>
+
+      <div style="margin-top: 2rem; display: flex; flex-wrap: wrap; gap: 0.85rem;">
+        <a class="btn btn-whatsapp" href={trialWa} target="_blank" rel="noopener noreferrer">
+          Start Free Trial via WhatsApp
+        </a>
+        <a class="btn btn-outline" href={inquiryWa} target="_blank" rel="noopener noreferrer">
+          Ask Support a Question
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <FaqSection heading="Free Trial Questions & Answers" faqs={faqs} />
+</BaseLayout>

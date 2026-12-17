@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" height="420" role="img" aria-label="Pricing &amp; Plans — Wow IPTV Canada Guide">
+  <defs>
+    <linearGradient id="g_pricing-plans" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1B4332"/>
+      <stop offset="100%" stop-color="#090A12"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="420" fill="url(#g_pricing-plans)"/>
+  <circle cx="680" cy="90" r="140" fill="#F3D052" fill-opacity="0.09"/>
+  <circle cx="110" cy="340" r="120" fill="#583EA7" fill-opacity="0.18"/>
+  <rect x="48" y="48" width="180" height="36" rx="18" fill="#090A12" fill-opacity="0.65" stroke="#F3D052" stroke-opacity="0.6"/>
+  <text x="138" y="71" fill="#F3D052" font-family="Roboto, sans-serif" font-size="14" font-weight="700" text-anchor="middle">WOW IPTV CANADA</text>
+  <text x="48" y="215" fill="#FFFFFF" font-family="Roboto, sans-serif" font-size="40" font-weight="700">Pricing &amp; Plans</text>
+  <text x="48" y="262" fill="#D4D7E3" font-family="Roboto, sans-serif" font-size="20">Guides, Setup Walkthroughs &amp; Technical Benchmarks</text>
+  <rect x="48" y="310" width="220" height="46" rx="10" fill="#15803D"/>
+  <text x="158" y="339" fill="#FFFFFF" font-family="Roboto, sans-serif" font-size="16" font-weight="700" text-anchor="middle">Standard &amp; Premium Plans</text>
+</svg>

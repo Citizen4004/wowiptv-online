@@ -1,0 +1,55 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import { SITE, getInquiryWhatsAppUrl } from '../data/site';
+import { buildBreadcrumbSchema, buildWebPageSchema } from '../utils/schema';
+
+const title = 'Privacy Policy — PIPEDA & Data Protection | Wow IPTV';
+const description =
+  'Read the Wow IPTV Privacy Policy for wowiptv.online in Canada: how we handle WhatsApp support details, account activation data, and PIPEDA privacy protections.';
+
+const takeaway =
+  'Wow IPTV collects only the minimum operational details required to activate your subscription, deliver WhatsApp support, and protect wowiptv.online against abuse in alignment with Canadian PIPEDA standards.';
+const audience =
+  'Written for Canadian visitors and subscribers reviewing how personal and technical data is handled on wowiptv.online.';
+
+const breadcrumbs = [
+  { name: 'Home', url: '/' },
+  { name: 'Privacy Policy', url: '/privacy-policy/' },
+];
+
+const schemas = [
+  buildWebPageSchema({ url: '/privacy-policy/', title, description }),
+  buildBreadcrumbSchema(breadcrumbs),
+];
+---
+
+<BaseLayout title={title} description={description} canonicalPath="/privacy-policy/" schemas={schemas}>
+  <div class="container"><Breadcrumbs items={breadcrumbs} /></div>
+  <section class="hero-cosmic">
+    <div class="container" style="max-width: 860px;">
+      <h1>Privacy Policy for Wow IPTV Canada</h1>
+      <div class="takeaway-box">
+        <span class="takeaway-label">Key Takeaway</span>
+        <p>{takeaway}</p>
+        <p class="takeaway-audience">{audience}</p>
+      </div>
+    </div>
+  </section>
+  <section class="section">
+    <div class="container prose">
+      <p>Last updated: December 2026</p>
+      <h2>What Information Does Wow IPTV Collect?</h2>
+      <p>When you visit {SITE.domain} or message {SITE.brandName} via WhatsApp at {SITE.phoneDisplay}, we process only the details needed to provision your 1-to-5 device plan, confirm device format (M3U, Xtream Codes, or MAG MAC address), and provide technical troubleshooting.</p>
+      <ul>
+        <li><strong>Support messages:</strong> Conversation details shared through our WhatsApp support channel so we can resolve setup or billing inquiries.</li>
+        <li><strong>Subscription records:</strong> Plan tier (Standard or Premium), duration (1, 3, 6, or 12 months), and device count (1 to 5 screens).</li>
+        <li><strong>Standard technical logs:</strong> Basic browser and server security logs used to prevent automated abuse and maintain 99% server uptime.</li>
+      </ul>
+      <h2>How Do We Use and Protect Your Data?</h2>
+      <p>We apply safeguards consistent with Canada's Personal Information Protection and Electronic Documents Act (PIPEDA). We do not sell personal data to third-party data brokers.</p>
+      <h2>How Can You Contact Us About Privacy?</h2>
+      <p>WhatsApp is our sole interactive support channel: <a href={getInquiryWhatsAppUrl()} target="_blank" rel="noopener noreferrer">message {SITE.brandName} on WhatsApp</a> ({SITE.phoneDisplay}). Administrative correspondence may also reference {SITE.email}. Review our <a href="/terms-conditions/">Terms &amp; Conditions</a> or <a href="/contact/">Contact page</a> for additional details.</p>
+    </div>
+  </section>
+</BaseLayout>

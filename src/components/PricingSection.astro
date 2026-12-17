@@ -1,0 +1,259 @@
+---
+import { PRICING_PLANS, getOrderWhatsAppUrl, getTrialWhatsAppUrl } from '../data/site';
+
+const standard = PRICING_PLANS.standard;
+const premium = PRICING_PLANS.premium;
+const trialUrl = getTrialWhatsAppUrl();
+const deviceCounts = [1, 2, 3, 4, 5];
+
+const durationMonths: Record<string, number> = {
+  '1 Month': 1,
+  '3 Months': 3,
+  '6 Months': 6,
+  '12 Months': 12,
+};
+
+// Precompute exact per-plan, per-device card data and WhatsApp URLs at build time
+const pricingMatrix = {
+  standard: {
+    name: standard.name,
+    tagline: standard.tagline,
+    features: standard.features,
+    devices: Object.fromEntries(
+      deviceCounts.map((devCount) => [
+        String(devCount),
+        standard.cards.map((card, cardIdx) => {
+          const price = standard.multiDevice[cardIdx].prices[devCount - 1];
+          const num = parseFloat(price.replace('$', ''));
+          const months = durationMonths[card.duration];
+          const perMo =
+            devCount === 1
+              ? card.perMonth
+                ? `${card.perMonth} equivalent · 1 Device`
+                : '1 month of everything · 1 Device'
+              : months === 1
+                ? `1 month of everything · ${devCount} Devices`
+                : `$${(num / months).toFixed(2)}/mo equivalent · ${devCount} Devices`;
+          return {
+            duration: card.duration,
+            price,
+            perMo,
+            badge: card.badge,
+            bestValue: Boolean(card.bestValue),
+            waUrl: getOrderWhatsAppUrl(card.duration, 'Standard', devCount),
+            ariaLabel: `Order via WhatsApp — ${card.duration} Standard plan (${devCount} ${devCount === 1 ? 'Device' : 'Devices'})`,
+          };
+        }),
+      ])
+    ),
+  },
+  premium: {
+    name: premium.name,
+    tagline: premium.tagline,
+    features: premium.features,
+    devices: Object.fromEntries(
+      deviceCounts.map((devCount) => [
+        String(devCount),
+        premium.cards.map((card, cardIdx) => {
+          const price = premium.multiDevice[cardIdx].prices[devCount - 1];
+          const num = parseFloat(price.replace('$', ''));
+          const months = durationMonths[card.duration];
+          const perMo =
+            devCount === 1
+              ? card.perMonth
+                ? `${card.perMonth} equivalent · 1 Device`
+                : '1 month of everything · 1 Device'
+              : months === 1
+                ? `1 month of everything · ${devCount} Devices`
+                : `$${(num / months).toFixed(2)}/mo equivalent · ${devCount} Devices`;
+          return {
+            duration: card.duration,
+            price,
+            perMo,
+            badge: card.badge,
+            bestValue: Boolean(card.bestValue),
+            waUrl: getOrderWhatsAppUrl(card.duration, 'Premium', devCount),
+            ariaLabel: `Order via WhatsApp — ${card.duration} Premium plan (${devCount} ${devCount === 1 ? 'Device' : 'Devices'})`,
+          };
+        }),
+      ])
+    ),
+  },
+};
+
+const initialCards = pricingMatrix.standard.devices['1'];
+---
+
+<section
+  id="pricing"
+  class="section section-alt"
+  aria-labelledby="pricing-heading"
+  data-pricing-matrix={JSON.stringify(pricingMatrix)}
+>
+  <div class="container">
+    <div class="section-header">
+      <h2 id="pricing-heading">Wow IPTV Subscription Plans: Standard &amp; Premium Pricing</h2>
+      <p>
+        Switch between <strong>Standard</strong> (+17K Worldwide Channels, +100K Movies &amp; TV Shows, FHD &amp; HD) and <strong>Premium</strong> (+33K Worldwide Channels, +120K Movies &amp; TV Shows, 4K, FHD &amp; HD), then choose <strong>1 to 5 Devices</strong>. Every order activates directly via WhatsApp.
+      </p>
+    </div>
+
+    <div class="pricing-switcher-wrap">
+      <div class="pricing-switcher" role="group" aria-label="Select IPTV plan tier">
+        <button
+          type="button"
+          class="switcher-btn"
+          id="btn-plan-standard"
+          aria-pressed="true"
+          data-plan="standard"
+        >
+          Standard · From $13.99
+        </button>
+        <button
+          type="button"
+          class="switcher-btn"
+          id="btn-plan-premium"
+          aria-pressed="false"
+          data-plan="premium"
+        >
+          Premium · From $16.99
+        </button>
+      </div>
+
+      <div class="device-switcher" role="group" aria-label="Select number of simultaneous devices">
+        {deviceCounts.map((count) => (
+          <button
+            type="button"
+            class="device-btn"
+            aria-pressed={count === 1 ? 'true' : 'false'}
+            data-devices={String(count)}
+          >
+            {count} {count === 1 ? 'Device' : 'Devices'}
+          </button>
+        ))}
+      </div>
+    </div>
+
+    <p id="pricing-plan-tagline" style="text-align: center; color: #e9d5ff; margin-bottom: 1.75rem; font-weight: 500;">
+      <strong>Standard Plan:</strong> {standard.tagline}
+    </p>
+
+    <div class="card-grid card-grid-4" id="pricing-cards-grid">
+      {initialCards.map((card, idx) => (
+        <article class={`card ${card.bestValue ? 'card-highlight' : ''}`} data-card-idx={String(idx)}>
+          <div style="display: flex; justify-content: space-between; align-items: center; gap: 0.5rem; flex-wrap: wrap;">
+            <span class={`badge-pill ${card.bestValue ? 'badge-gold' : ''}`} data-card-badge>{card.badge}</span>
+            {card.bestValue && <span class="badge-pill badge-gold">BEST VALUE</span>}
+          </div>
+          <h3 style="margin-top: 0.85rem; margin-bottom: 0.25rem;" data-card-title>
+            Standard — {card.duration} (1 Device)
+          </h3>
+          <p class="price-figure" data-card-price>{card.price}</p>
+          <p style="margin: 0; font-size: 0.88rem; color: var(--brand-cyan); min-height: 1.4rem;" data-card-permo>
+            {card.perMo}
+          </p>
+
+          <ul class="feature-list" data-card-features>
+            {standard.features.map((feat) => (
+              <li>
+                <span class="feature-check" aria-hidden="true">✓</span>
+                <span>{feat}</span>
+              </li>
+            ))}
+          </ul>
+
+          <a
+            class="btn btn-whatsapp"
+            style="margin-top: auto; width: 100%;"
+            href={card.waUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label={card.ariaLabel}
+            data-card-cta
+          >
+            Order via WhatsApp
+          </a>
+        </article>
+      ))}
+    </div>
+
+    <div style="text-align: center; margin-top: 2.25rem;">
+      <a class="btn btn-purple" href={trialUrl} target="_blank" rel="noopener noreferrer">
+        Want to test first? Request a Free Trial on WhatsApp
+      </a>
+    </div>
+  </div>
+</section>
+
+<script>
+  const pricingSection = document.getElementById('pricing');
+  const rawMatrix = pricingSection?.getAttribute('data-pricing-matrix');
+  if (rawMatrix) {
+    const matrix = JSON.parse(rawMatrix);
+    let activePlan: 'standard' | 'premium' = 'standard';
+    let activeDevices = '1';
+
+    const planButtons = Array.from(document.querySelectorAll<HTMLButtonElement>('[data-plan]'));
+    const deviceButtons = Array.from(document.querySelectorAll<HTMLButtonElement>('[data-devices]'));
+    const taglineEl = document.getElementById('pricing-plan-tagline');
+    const cardEls = Array.from(document.querySelectorAll<HTMLElement>('[data-card-idx]'));
+
+    function renderPricing() {
+      const planObj = matrix[activePlan];
+      const cards = planObj.devices[activeDevices];
+      const unit = activeDevices === '1' ? 'Device' : 'Devices';
+
+      planButtons.forEach((btn) => {
+        btn.setAttribute('aria-pressed', btn.dataset.plan === activePlan ? 'true' : 'false');
+      });
+      deviceButtons.forEach((btn) => {
+        btn.setAttribute('aria-pressed', btn.dataset.devices === activeDevices ? 'true' : 'false');
+      });
+
+      if (taglineEl) {
+        taglineEl.innerHTML = `<strong>${planObj.name} Plan:</strong> ${planObj.tagline}`;
+      }
+
+      cardEls.forEach((el, idx) => {
+        const card = cards[idx];
+        const titleEl = el.querySelector('[data-card-title]');
+        const priceEl = el.querySelector('[data-card-price]');
+        const perMoEl = el.querySelector('[data-card-permo]');
+        const featEl = el.querySelector('[data-card-features]');
+        const ctaEl = el.querySelector<HTMLAnchorElement>('[data-card-cta]');
+
+        if (titleEl) titleEl.textContent = `${planObj.name} — ${card.duration} (${activeDevices} ${unit})`;
+        if (priceEl) priceEl.textContent = card.price;
+        if (perMoEl) perMoEl.textContent = card.perMo;
+        if (featEl) {
+          featEl.innerHTML = planObj.features
+            .map((f: string) => `<li><span class="feature-check" aria-hidden="true">✓</span><span>${f}</span></li>`)
+            .join('');
+        }
+        if (ctaEl) {
+          ctaEl.href = card.waUrl;
+          ctaEl.setAttribute('aria-label', card.ariaLabel);
+        }
+      });
+    }
+
+    planButtons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const nextPlan = btn.dataset.plan;
+        if (nextPlan === 'standard' || nextPlan === 'premium') {
+          activePlan = nextPlan;
+          renderPricing();
+        }
+      });
+    });
+
+    deviceButtons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        if (btn.dataset.devices) {
+          activeDevices = btn.dataset.devices;
+          renderPricing();
+        }
+      });
+    });
+  }
+</script>

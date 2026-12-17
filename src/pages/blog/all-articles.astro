@@ -1,0 +1,124 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import { CATEGORIES, getTrialWhatsAppUrl } from '../../data/site';
+import { buildBreadcrumbSchema, buildWebPageSchema } from '../../utils/schema';
+
+const posts = await getCollection('blog');
+
+const title = 'All IPTV Canada Blog Articles & Full Archive | Wow IPTV';
+const description =
+  'Complete archive of all Wow IPTV Canada guides grouped by topic: buying advice, pricing, device setup, apps, buffering troubleshooting, sports, and Quebec.';
+
+const takeaway =
+  `Browse all ${posts.length} Wow IPTV Canada articles in one structured directory—grouped into nine topic clusters with instant keyword filtering.`;
+const audience =
+  'Built for Canadian readers and searchers who want direct access to every mirrored and original IPTV guide on wowiptv.online.';
+
+const breadcrumbs = [
+  { name: 'Home', url: '/' },
+  { name: 'Blog', url: '/blog/' },
+  { name: 'All Articles', url: '/blog/all-articles/' },
+];
+
+const schemas = [
+  buildWebPageSchema({ url: '/blog/all-articles/', title, description }),
+  buildBreadcrumbSchema(breadcrumbs),
+];
+
+const waTrial = getTrialWhatsAppUrl();
+---
+
+<BaseLayout title={title} description={description} canonicalPath="/blog/all-articles/" schemas={schemas}>
+  <div class="container">
+    <Breadcrumbs items={breadcrumbs} />
+  </div>
+
+  <section class="hero-cosmic">
+    <div class="container" style="max-width: 960px;">
+      <h1>All IPTV Canada Blog Articles — Complete Guide Archive</h1>
+
+      <div class="takeaway-box">
+        <span class="takeaway-label">Key Takeaway</span>
+        <p>{takeaway}</p>
+        <p class="takeaway-audience">{audience}</p>
+      </div>
+
+      <div style="display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: center;">
+        <label for="archive-filter" class="skip-link">Filter articles by title or keyword</label>
+        <input
+          id="archive-filter"
+          type="search"
+          placeholder="Filter articles by keyword, city, app, or device..."
+          style="flex: 1 1 280px; padding: 0.78rem 1rem; border-radius: 10px; border: 1px solid var(--border-purple); background: var(--bg-card); color: #ffffff; font-size: 0.96rem;"
+        />
+        <a class="btn btn-purple" href="/#pricing">View Plans</a>
+        <a class="btn btn-whatsapp" href={waTrial} target="_blank" rel="noopener noreferrer">Free Trial</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      {CATEGORIES.map((cat) => {
+        const catPosts = posts
+          .filter((p) => p.data.category === cat.slug)
+          .sort((a, b) => a.data.h1.localeCompare(b.data.h1));
+        return (
+          <div class="category-group" style="margin-bottom: 3rem;">
+            <div style="display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 0.5rem; border-bottom: 1px solid var(--border-subtle); padding-bottom: 0.5rem; margin-bottom: 1.25rem;">
+              <h2 style="margin: 0;">
+                <a href={`/category/${cat.slug}/`} style="color: #ffffff; text-decoration: none;">{cat.name}</a>
+              </h2>
+              <span class="badge-pill">{catPosts.length} guides</span>
+            </div>
+
+            <div class="card-grid card-grid-3">
+              {catPosts.map((post) => (
+                <article
+                  class="card archive-item"
+                  data-search={`${post.data.h1} ${post.data.keyword} ${post.data.takeaway}`.toLowerCase()}
+                >
+                  <h3 style="font-size: 1.05rem; margin-bottom: 0.45rem;">
+                    <a href={`/${post.id}/`} style="color: #ffffff; text-decoration: none;">{post.data.h1}</a>
+                  </h3>
+                  <p style="font-size: 0.88rem; margin-bottom: 0.75rem;">{post.data.takeaway}</p>
+                  <a href={`/${post.id}/`} style="margin-top: auto; font-size: 0.9rem; font-weight: 600;">
+                    Read guide →
+                  </a>
+                </article>
+              ))}
+            </div>
+          </div>
+        );
+      })}
+    </div>
+  </section>
+</BaseLayout>
+
+<script>
+  const input = document.getElementById('archive-filter') as HTMLInputElement | null;
+  const items = Array.from(document.querySelectorAll<HTMLElement>('.archive-item'));
+  const groups = Array.from(document.querySelectorAll<HTMLElement>('.category-group'));
+
+  function applyFilter(query: string) {
+    const q = query.trim().toLowerCase();
+    for (const item of items) {
+      const hay = item.dataset.search || '';
+      item.style.display = !q || hay.includes(q) ? '' : 'none';
+    }
+    for (const group of groups) {
+      const visible = group.querySelectorAll('.archive-item:not([style*="display: none"])').length;
+      group.style.display = visible > 0 ? '' : 'none';
+    }
+  }
+
+  const params = new URLSearchParams(window.location.search);
+  const initial = params.get('q') || '';
+  if (input) {
+    input.value = initial;
+    if (initial) applyFilter(initial);
+    input.addEventListener('input', () => applyFilter(input.value));
+  }
+</script>

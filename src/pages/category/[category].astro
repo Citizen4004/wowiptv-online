@@ -1,0 +1,99 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import { CATEGORIES, getTrialWhatsAppUrl } from '../../data/site';
+import { buildBreadcrumbSchema, buildWebPageSchema } from '../../utils/schema';
+
+export function getStaticPaths() {
+  return CATEGORIES.map((cat) => ({
+    params: { category: cat.slug },
+    props: { cat },
+  }));
+}
+
+const { cat } = Astro.props;
+const allPosts = await getCollection('blog');
+const catPosts = allPosts
+  .filter((p) => p.data.category === cat.slug)
+  .sort((a, b) => (a.id === cat.leadPostSlug ? -1 : b.id === cat.leadPostSlug ? 1 : a.data.h1.localeCompare(b.data.h1)));
+
+const canonicalPath = `/category/${cat.slug}/`;
+const breadcrumbs = [
+  { name: 'Home', url: '/' },
+  { name: 'Blog', url: '/blog/' },
+  { name: cat.name, url: canonicalPath },
+];
+
+const schemas = [
+  buildWebPageSchema({ url: canonicalPath, title: cat.title, description: cat.metaDescription }),
+  buildBreadcrumbSchema(breadcrumbs),
+];
+
+const otherCategories = CATEGORIES.filter((c) => c.slug !== cat.slug).slice(0, 4);
+const waTrial = getTrialWhatsAppUrl();
+---
+
+<BaseLayout title={cat.title} description={cat.metaDescription} canonicalPath={canonicalPath} schemas={schemas}>
+  <div class="container">
+    <Breadcrumbs items={breadcrumbs} />
+  </div>
+
+  <section class="hero-cosmic">
+    <div class="container" style="max-width: 960px;">
+      <span class="eyebrow-pill">Topic Cluster · {catPosts.length} Guides</span>
+      <h1>{cat.h1}</h1>
+
+      <div class="takeaway-box">
+        <span class="takeaway-label">Key Takeaway</span>
+        <p>{cat.takeaway}</p>
+        <p class="takeaway-audience">{cat.audience}</p>
+      </div>
+
+      <div style="display: flex; flex-wrap: wrap; gap: 0.75rem;">
+        <a class="btn btn-whatsapp" href={waTrial} target="_blank" rel="noopener noreferrer">Get Free Trial on WhatsApp</a>
+        <a class="btn btn-purple" href="/#pricing">Compare Plans</a>
+        <a class="btn btn-outline" href="/installation-guide/">Installation Guide</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <h2>All {cat.name} Articles ({catPosts.length})</h2>
+      <div class="card-grid card-grid-3" style="margin-top: 1.5rem;">
+        {catPosts.map((post) => (
+          <article class={`card ${post.id === cat.leadPostSlug ? 'card-highlight' : ''}`}>
+            {post.id === cat.leadPostSlug && (
+              <span class="badge-pill badge-gold" style="align-self: flex-start; margin-bottom: 0.65rem;">Pillar Guide</span>
+            )}
+            <h3 style="font-size: 1.1rem;">
+              <a href={`/${post.id}/`} style="color: #ffffff; text-decoration: none;">{post.data.h1}</a>
+            </h3>
+            <p style="font-size: 0.92rem;">{post.data.takeaway}</p>
+            <a href={`/${post.id}/`} style="margin-top: auto; font-weight: 600;">
+              Read {post.data.keyword} →
+            </a>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt">
+    <div class="container">
+      <h2>Explore Other Canadian IPTV Topic Hubs</h2>
+      <div class="card-grid card-grid-4" style="margin-top: 1.25rem;">
+        {otherCategories.map((c) => (
+          <article class="card">
+            <h3 style="font-size: 1.05rem;">
+              <a href={`/category/${c.slug}/`} style="color: #ffffff; text-decoration: none;">{c.name}</a>
+            </h3>
+            <p style="font-size: 0.88rem;">{c.description}</p>
+            <a href={`/category/${c.slug}/`} style="margin-top: auto; font-weight: 600;">Open hub →</a>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+</BaseLayout>

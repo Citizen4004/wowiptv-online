@@ -1,0 +1,144 @@
+---
+import { getCollection, render } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import FaqSection from '../components/FaqSection.astro';
+import { CATEGORIES, SITE, getTrialWhatsAppUrl, getInquiryWhatsAppUrl } from '../data/site';
+import { buildBlogPostingSchema, buildBreadcrumbSchema, buildFaqSchema } from '../utils/schema';
+
+export async function getStaticPaths() {
+  const posts = await getCollection('blog');
+  return posts.map((post) => ({
+    params: { slug: post.id },
+    props: { post },
+  }));
+}
+
+const { post } = Astro.props;
+const { Content } = await render(post);
+
+const categoryMeta = CATEGORIES.find((c) => c.slug === post.data.category) ?? CATEGORIES[0];
+const canonicalPath = `/${post.id}/`;
+const coverImage = `/images/cat-${post.data.category}.svg`;
+
+const breadcrumbs = [
+  { name: 'Home', url: '/' },
+  { name: 'Blog', url: '/blog/' },
+  { name: categoryMeta.name, url: `/category/${categoryMeta.slug}/` },
+  { name: post.data.h1, url: canonicalPath },
+];
+
+const schemas: Record<string, unknown>[] = [
+  buildBlogPostingSchema({
+    url: canonicalPath,
+    title: post.data.title,
+    description: post.data.description,
+    datePublished: post.data.datePublished,
+    dateModified: post.data.dateModified,
+    category: categoryMeta.name,
+    image: coverImage,
+    lang: post.data.lang,
+  }),
+  buildBreadcrumbSchema(breadcrumbs),
+];
+
+if (post.data.faqs && post.data.faqs.length > 0) {
+  schemas.push(buildFaqSchema(post.data.faqs));
+}
+
+const allPosts = await getCollection('blog');
+const related = allPosts
+  .filter((p) => p.data.category === post.data.category && p.id !== post.id)
+  .slice(0, 3);
+
+const waTrial = getTrialWhatsAppUrl();
+const waSupport = getInquiryWhatsAppUrl();
+---
+
+<BaseLayout
+  title={post.data.title}
+  description={post.data.description}
+  canonicalPath={canonicalPath}
+  lang={post.data.lang}
+  schemas={schemas}
+>
+  <div class="container">
+    <Breadcrumbs items={breadcrumbs} />
+  </div>
+
+  <article>
+    <header class="hero-cosmic">
+      <div class="container" style="max-width: 900px;">
+        <div style="display: flex; flex-wrap: wrap; gap: 0.6rem; align-items: center; margin-bottom: 0.85rem;">
+          <a class="badge-pill" href={`/category/${categoryMeta.slug}/`} style="text-decoration: none;">
+            {categoryMeta.name}
+          </a>
+          <span style="font-size: 0.88rem; color: var(--text-muted);">
+            Published by {SITE.brandName} · Updated {post.data.dateModified}
+          </span>
+        </div>
+
+        <h1>{post.data.h1}</h1>
+
+        <div class="takeaway-box">
+          <span class="takeaway-label">Key Takeaway</span>
+          <p>{post.data.takeaway}</p>
+          <p class="takeaway-audience">{post.data.audience}</p>
+        </div>
+
+        <img
+          src={coverImage}
+          alt={post.data.h1}
+          width="800"
+          height="420"
+          style="border-radius: 14px; border: 1px solid var(--border-subtle); margin-top: 1rem;"
+        />
+      </div>
+    </header>
+
+    <div class="section">
+      <div class="container prose">
+        <Content />
+
+        <aside class="takeaway-box" style="margin-top: 2.5rem;">
+          <span class="takeaway-label">Ready to Test Wow IPTV in Canada?</span>
+          <p>
+            Compare our <a href="/#pricing">Standard ($13.99/mo) and Premium ($16.99/mo) plans</a> for 1 to 5 devices, review the <a href="/installation-guide/">device setup guide</a>, or request a free trial directly on WhatsApp.
+          </p>
+          <div style="display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1rem;">
+            <a class="btn btn-whatsapp" href={waTrial} target="_blank" rel="noopener noreferrer">
+              Get Free Trial via WhatsApp
+            </a>
+            <a class="btn btn-purple" href="/#pricing">View Standard &amp; Premium Plans</a>
+            <a class="btn btn-outline" href={waSupport} target="_blank" rel="noopener noreferrer">
+              Ask Support on WhatsApp
+            </a>
+          </div>
+        </aside>
+      </div>
+    </div>
+
+    {post.data.faqs && post.data.faqs.length > 0 && (
+      <FaqSection heading="Frequently Asked Questions" faqs={post.data.faqs} />
+    )}
+
+    {related.length > 0 && (
+      <section class="section section-alt">
+        <div class="container">
+          <h2>More in {categoryMeta.name}</h2>
+          <div class="card-grid card-grid-3" style="margin-top: 1.25rem;">
+            {related.map((r) => (
+              <article class="card">
+                <h3 style="font-size: 1.05rem;">
+                  <a href={`/${r.id}/`} style="color: #ffffff; text-decoration: none;">{r.data.h1}</a>
+                </h3>
+                <p style="font-size: 0.9rem;">{r.data.takeaway}</p>
+                <a href={`/${r.id}/`} style="margin-top: auto; font-weight: 600;">Read guide →</a>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
+    )}
+  </article>
+</BaseLayout>

@@ -1,0 +1,49 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import { SITE, getInquiryWhatsAppUrl, getTrialWhatsAppUrl } from '../data/site';
+import { buildBreadcrumbSchema, buildWebPageSchema } from '../utils/schema';
+
+const title = 'Refund Policy — Trial & Plan Guidance | Wow IPTV Canada';
+const description =
+  'Understand the Wow IPTV Refund Policy for Standard and Premium plans on wowiptv.online, how free trials prevent mismatches, and how to contact WhatsApp support.';
+
+const takeaway =
+  'Wow IPTV provides free trials via WhatsApp so you can test stream quality on your Canadian internet connection before purchasing, and handles all billing or refund inquiries directly through WhatsApp support.';
+const audience =
+  'Written for Canadian subscribers checking billing eligibility, free-trial testing options, and support escalation before or after ordering.';
+
+const breadcrumbs = [
+  { name: 'Home', url: '/' },
+  { name: 'Refund Policy', url: '/refund-policy/' },
+];
+
+const schemas = [
+  buildWebPageSchema({ url: '/refund-policy/', title, description }),
+  buildBreadcrumbSchema(breadcrumbs),
+];
+---
+
+<BaseLayout title={title} description={description} canonicalPath="/refund-policy/" schemas={schemas}>
+  <div class="container"><Breadcrumbs items={breadcrumbs} /></div>
+  <section class="hero-cosmic">
+    <div class="container" style="max-width: 860px;">
+      <h1>Refund Policy for Wow IPTV Canada Subscriptions</h1>
+      <div class="takeaway-box">
+        <span class="takeaway-label">Key Takeaway</span>
+        <p>{takeaway}</p>
+        <p class="takeaway-audience">{audience}</p>
+      </div>
+    </div>
+  </section>
+  <section class="section">
+    <div class="container prose">
+      <p>Last updated: December 2026</p>
+      <h2>Why Should You Test a Free Trial Before Subscribing?</h2>
+      <p>Because home Wi-Fi routing, player software, and ISP peering differ across Canadian households, we encourage every new customer to <a href={getTrialWhatsAppUrl()} target="_blank" rel="noopener noreferrer">request a free trial on WhatsApp</a> or review our <a href="/free-trial/">Free Trial guide</a> before selecting a Standard or Premium plan.</p>
+      <h2>How Do You Request Billing Help or a Refund Review?</h2>
+      <p>If you experience an unresolved technical issue on a newly activated subscription, contact {SITE.brandName} immediately via our sole support channel on WhatsApp ({SITE.phoneDisplay}) with your activation date and a screenshot of any error. Our team prioritizes diagnosing player/network issues via our <a href="/installation-guide/">Installation Guide</a> or reviewing account adjustments in real time.</p>
+      <p><a class="btn btn-whatsapp" href={getInquiryWhatsAppUrl()} target="_blank" rel="noopener noreferrer">Contact Billing Support on WhatsApp</a></p>
+    </div>
+  </section>
+</BaseLayout>

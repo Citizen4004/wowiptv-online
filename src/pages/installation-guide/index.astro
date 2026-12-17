@@ -1,0 +1,123 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import FaqSection from '../../components/FaqSection.astro';
+import { DEVICE_SUBPAGES, getTrialWhatsAppUrl, getInquiryWhatsAppUrl } from '../../data/site';
+import { buildBreadcrumbSchema, buildWebPageSchema, buildFaqSchema } from '../../utils/schema';
+
+const title = 'IPTV Installation Guide Canada — Setup Any Device | Wow IPTV';
+const description =
+  'Step-by-step IPTV installation guides for Smart TV, Amazon Firestick, Android TV, Apple TV, iPhone, PC, Mac, and MAG/Formuler boxes in Canada.';
+
+const takeaway =
+  'You can install Wow IPTV on any major streaming device in under 10 minutes using Xtream Codes, M3U playlists, or MAG portal URLs—select your specific device sub-page below for exact step-by-step instructions.';
+const audience =
+  'Created for Canadian subscribers configuring Wow IPTV on Smart TVs, Fire Sticks, Android boxes, Apple devices, desktop computers, or MAG/Formuler receivers.';
+
+const breadcrumbs = [
+  { name: 'Home', url: '/' },
+  { name: 'Installation Guide', url: '/installation-guide/' },
+];
+
+const faqs = [
+  {
+    q: 'How long does it take to install Wow IPTV on a TV or streaming stick?',
+    a: 'Most installations take 5 to 10 minutes: install a player app (such as IPTV Smarters Pro, TiviMate, or UHF), enter your Xtream Codes or M3U credentials, and wait 30–60 seconds for channels and EPG to load.',
+  },
+  {
+    q: 'What internet speed should I have in Canada before setting up IPTV?',
+    a: 'Aim for at least 15 Mbps for HD/FHD channels and 25+ Mbps for 4K streams, preferably via 5 GHz Wi-Fi or wired Ethernet.',
+  },
+  {
+    q: 'Can I switch between devices after subscribing?',
+    a: 'Yes, you can load your login on multiple apps, while simultaneous active streams depend on the 1-to-5 device limit of your chosen plan.',
+  },
+];
+
+const schemas = [
+  buildWebPageSchema({ url: '/installation-guide/', title, description }),
+  buildBreadcrumbSchema(breadcrumbs),
+  buildFaqSchema(faqs),
+];
+
+const waTrial = getTrialWhatsAppUrl();
+const waSupport = getInquiryWhatsAppUrl();
+---
+
+<BaseLayout title={title} description={description} canonicalPath="/installation-guide/" schemas={schemas}>
+  <div class="container">
+    <Breadcrumbs items={breadcrumbs} />
+  </div>
+
+  <section class="hero-cosmic">
+    <div class="container" style="max-width: 960px;">
+      <h1>IPTV Canada Installation Guide — Setup on Any Device</h1>
+
+      <div class="takeaway-box">
+        <span class="takeaway-label">Key Takeaway</span>
+        <p>{takeaway}</p>
+        <p class="takeaway-audience">{audience}</p>
+      </div>
+
+      <div style="display: flex; flex-wrap: wrap; gap: 0.75rem;">
+        <a class="btn btn-whatsapp" href={waTrial} target="_blank" rel="noopener noreferrer">
+          Get Free Trial Credentials
+        </a>
+        <a class="btn btn-purple" href="/#pricing">View Plans (1–5 Devices)</a>
+        <a class="btn btn-outline" href={waSupport} target="_blank" rel="noopener noreferrer">
+          WhatsApp Setup Help
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <h2>What Do You Need Before Installing Wow IPTV?</h2>
+      <div class="card-grid card-grid-3" style="margin-top: 1.25rem;">
+        <article class="card">
+          <span class="badge-pill">01 · Credentials</span>
+          <h3 style="margin-top: 0.75rem;">M3U, Xtream or MAG Portal</h3>
+          <p>Delivered directly via WhatsApp after activating a <a href="/free-trial/">free trial</a> or <a href="/#pricing">Standard/Premium plan</a>.</p>
+        </article>
+        <article class="card">
+          <span class="badge-pill">02 · Network</span>
+          <h3 style="margin-top: 0.75rem;">15–25+ Mbps Connection</h3>
+          <p>Use 5 GHz Wi-Fi or wired Ethernet for consistent peak-hour playback across Canadian ISPs.</p>
+        </article>
+        <article class="card">
+          <span class="badge-pill">03 · Player App</span>
+          <h3 style="margin-top: 0.75rem;">Compatible IPTV Player</h3>
+          <p>Choose your exact device guide below to see the best player and step-by-step setup instructions.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" aria-labelledby="device-guides-heading">
+    <div class="container">
+      <h2 id="device-guides-heading">Choose Your Device Installation Sub-Page</h2>
+      <p style="max-width: 760px;">
+        Each dedicated device sub-page below covers recommended apps, required speeds, exact remote steps, and troubleshooting tips.
+      </p>
+
+      <div class="card-grid card-grid-3" style="margin-top: 1.75rem;">
+        {DEVICE_SUBPAGES.map((dev) => (
+          <article class="card">
+            <span class="badge-pill" style="align-self: flex-start;">{dev.name}</span>
+            <h3 style="margin-top: 0.75rem;">
+              <a href={`/installation-guide/${dev.slug}/`} style="color: #ffffff; text-decoration: none;">{dev.h1}</a>
+            </h3>
+            <p style="font-size: 0.92rem;"><strong>Recommended App:</strong> {dev.recommendedApp}</p>
+            <p style="font-size: 0.9rem;">{dev.takeaway}</p>
+            <a href={`/installation-guide/${dev.slug}/`} style="margin-top: auto; font-weight: 600;">
+              Open {dev.name} Setup Guide →
+            </a>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <FaqSection heading="Installation Guide FAQ" faqs={faqs} />
+</BaseLayout>

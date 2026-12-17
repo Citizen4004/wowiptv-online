@@ -1,0 +1,95 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import FaqSection from '../../components/FaqSection.astro';
+import { DEVICE_SUBPAGES, getTrialWhatsAppUrl, getInquiryWhatsAppUrl } from '../../data/site';
+import { buildBreadcrumbSchema, buildWebPageSchema, buildFaqSchema } from '../../utils/schema';
+
+export function getStaticPaths() {
+  return DEVICE_SUBPAGES.map((device) => ({
+    params: { device: device.slug },
+    props: { device },
+  }));
+}
+
+const { device } = Astro.props;
+const canonicalPath = `/installation-guide/${device.slug}/`;
+const breadcrumbs = [
+  { name: 'Home', url: '/' },
+  { name: 'Installation Guide', url: '/installation-guide/' },
+  { name: device.name, url: canonicalPath },
+];
+
+const schemas = [
+  buildWebPageSchema({ url: canonicalPath, title: device.title, description: device.metaDescription }),
+  buildBreadcrumbSchema(breadcrumbs),
+  buildFaqSchema(device.faqs),
+];
+
+const otherDevices = DEVICE_SUBPAGES.filter((d) => d.slug !== device.slug).slice(0, 4);
+const waTrial = getTrialWhatsAppUrl();
+const waSupport = getInquiryWhatsAppUrl();
+---
+
+<BaseLayout title={device.title} description={device.metaDescription} canonicalPath={canonicalPath} schemas={schemas}>
+  <div class="container">
+    <Breadcrumbs items={breadcrumbs} />
+  </div>
+
+  <section class="hero-cosmic">
+    <div class="container" style="max-width: 900px;">
+      <span class="eyebrow-pill">{device.name} Setup Tutorial</span>
+      <h1>{device.h1}</h1>
+
+      <div class="takeaway-box">
+        <span class="takeaway-label">Key Takeaway</span>
+        <p>{device.takeaway}</p>
+        <p class="takeaway-audience">{device.audience}</p>
+      </div>
+
+      <div style="display: flex; flex-wrap: wrap; gap: 0.75rem;">
+        <a class="btn btn-whatsapp" href={waTrial} target="_blank" rel="noopener noreferrer">
+          Get Free Trial on WhatsApp
+        </a>
+        <a class="btn btn-purple" href="/#pricing">View Standard &amp; Premium Plans</a>
+        <a class="btn btn-outline" href="/installation-guide/">All Device Guides</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container prose">
+      <h2>What Do You Need to Set Up IPTV on {device.name}?</h2>
+      <ul>
+        <li><strong>Recommended Player:</strong> {device.recommendedApp}</li>
+        <li><strong>Recommended Canadian Internet Speed:</strong> {device.minSpeed}</li>
+        <li><strong>Credentials:</strong> Your Xtream Codes, M3U URL, or MAG Portal from Wow IPTV (<a href="/free-trial/">start with a free trial</a> or <a href="/#pricing">choose a plan</a>).</li>
+      </ul>
+
+      <h2>How Do You Install Wow IPTV on {device.name} Step by Step?</h2>
+      <ol>
+        {device.steps.map((step) => (
+          <li>{step}</li>
+        ))}
+      </ol>
+
+      <div class="takeaway-box" style="margin-top: 1.75rem;">
+        <span class="takeaway-label">Performance Tip</span>
+        <p>{device.proTip}</p>
+      </div>
+
+      <p style="margin-top: 1.5rem;">
+        Want deeper optimization tips? Read our detailed guide on <a href={`/${device.relatedPostSlug}/`}>{device.name} IPTV configuration</a> or browse the <a href="/category/devices-setup/">Devices &amp; Setup blog hub</a>. Still stuck? <a href={waSupport} target="_blank" rel="noopener noreferrer">Message support on WhatsApp</a>.
+      </p>
+
+      <h2>Other Device Installation Guides</h2>
+      <ul>
+        {otherDevices.map((d) => (
+          <li><a href={`/installation-guide/${d.slug}/`}>{d.h1}</a></li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
+  <FaqSection heading={`${device.name} IPTV Setup FAQ`} faqs={device.faqs} />
+</BaseLayout>

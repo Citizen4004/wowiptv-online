@@ -1,0 +1,53 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import { SITE, getInquiryWhatsAppUrl } from '../data/site';
+import { buildBreadcrumbSchema, buildWebPageSchema } from '../utils/schema';
+
+const title = 'DMCA & Copyright Policy — Intellectual Property | Wow IPTV';
+const description =
+  'Read the Wow IPTV DMCA and Canadian Copyright Policy for wowiptv.online, including takedown notice requirements and intermediary compliance details.';
+
+const takeaway =
+  'Wow IPTV respects intellectual property rights under Canadian copyright legislation and the DMCA, providing a clear notice procedure for rights holders to report allegedly infringing third-party streams.';
+const audience =
+  'Intended for copyright owners, authorized representatives, and subscribers reviewing compliance policies on wowiptv.online.';
+
+const breadcrumbs = [
+  { name: 'Home', url: '/' },
+  { name: 'DMCA Policy', url: '/dmca-policy/' },
+];
+
+const schemas = [
+  buildWebPageSchema({ url: '/dmca-policy/', title, description }),
+  buildBreadcrumbSchema(breadcrumbs),
+];
+---
+
+<BaseLayout title={title} description={description} canonicalPath="/dmca-policy/" schemas={schemas}>
+  <div class="container"><Breadcrumbs items={breadcrumbs} /></div>
+  <section class="hero-cosmic">
+    <div class="container" style="max-width: 860px;">
+      <h1>DMCA &amp; Copyright Policy — Wow IPTV Canada</h1>
+      <div class="takeaway-box">
+        <span class="takeaway-label">Key Takeaway</span>
+        <p>{takeaway}</p>
+        <p class="takeaway-audience">{audience}</p>
+      </div>
+    </div>
+  </section>
+  <section class="section">
+    <div class="container prose">
+      <p>Last updated: December 2026</p>
+      <h2>What Must a Valid Copyright Takedown Notice Include?</h2>
+      <p>Rights holders or authorized agents reporting copyright concerns involving {SITE.domain} should include:</p>
+      <ul>
+        <li>Identification of the copyrighted work claimed to have been infringed.</li>
+        <li>Specific identification of the stream name, URL, or material to locate and review.</li>
+        <li>Contact information (name, organization, telephone, and email) plus a good-faith statement and authorized signature.</li>
+      </ul>
+      <h2>How Do You Submit a Notice or Compliance Question?</h2>
+      <p>Direct interactive communication is handled via <a href={getInquiryWhatsAppUrl()} target="_blank" rel="noopener noreferrer">WhatsApp Support ({SITE.phoneDisplay})</a>, and written copyright records may reference {SITE.email}. Also review our <a href="/privacy-policy/">Privacy Policy</a> and <a href="/terms-conditions/">Terms &amp; Conditions</a>.</p>
+    </div>
+  </section>
+</BaseLayout>

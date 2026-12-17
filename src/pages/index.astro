@@ -1,0 +1,279 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PricingSection from '../components/PricingSection.astro';
+import FaqSection from '../components/FaqSection.astro';
+import { SITE, DEVICE_SUBPAGES, getTrialWhatsAppUrl, getInquiryWhatsAppUrl } from '../data/site';
+import { buildWebPageSchema, buildPricingServiceSchema, buildFaqSchema } from '../utils/schema';
+
+const title = 'Best IPTV Canada Subscription & Plans | Wow IPTV Online';
+const description =
+  'Compare Wow IPTV Canada plans from $13.99/mo: +17K to +33K live channels, +100K to +120K VOD, 4K streaming, 1–5 devices, EPG & instant WhatsApp setup.';
+
+const takeaway =
+  'Wow IPTV delivers Canadian and international live TV, sports, and on-demand movies across Smart TVs, Firestick, Apple TV, and Android devices with instant WhatsApp activation and Standard or Premium plans for 1 to 5 screens.';
+const audience =
+  'Built for Canadian households seeking a reliable cable alternative with transparent 1-to-12 month pricing and 24-hour free trial testing.';
+
+const homeFaqs = [
+  {
+    q: 'What is the difference between the Standard and Premium Wow IPTV plans?',
+    a: 'The Standard plan includes +17K Worldwide Channels, +100K Movies and TV Shows, and FHD & HD quality starting at $13.99/month (1 device). The Premium plan expands to +33K Worldwide Channels, +120K Movies and TV Shows, and 4K, FHD & HD streams starting at $16.99/month (1 device).',
+  },
+  {
+    q: 'How many devices can I connect on one Wow IPTV subscription?',
+    a: 'You can subscribe for 1, 2, 3, 4, or 5 simultaneous devices on either the Standard or Premium tier using the multi-device pricing table above.',
+  },
+  {
+    q: 'How do I get a free trial or subscribe to Wow IPTV?',
+    a: 'Click any "Order via WhatsApp" or "Get Free Trial" button to open a pre-filled WhatsApp message to +1 (209) 755-9199 for instant activation without web forms.',
+  },
+  {
+    q: 'Which devices and playlist formats are supported?',
+    a: 'Every plan includes M3U & MAG Format plus Xtream Codes compatibility for Samsung/LG Smart TVs, Amazon Fire Stick, Android TV, Apple TV, iPhone, iPad, Windows, Mac, Formuler, and MAG boxes.',
+  },
+  {
+    q: 'Does Wow IPTV include an electronic TV Guide (EPG) and updates?',
+    a: 'Yes. Both Standard and Premium subscriptions include a TV Guide (EPG), AntiFreeze Technology, 99% Uptime Servers, and free channel and VOD updates.',
+  },
+  {
+    q: 'What internet speed do I need in Canada for 4K or HD IPTV?',
+    a: 'A steady 15 Mbps connection handles FHD & HD channels cleanly, while 25+ Mbps over 5 GHz Wi-Fi or wired Ethernet is recommended for 4K live sports.',
+  },
+];
+
+const schemas = [
+  buildWebPageSchema({ url: '/', title, description }),
+  buildPricingServiceSchema(),
+  buildFaqSchema(homeFaqs),
+];
+
+const allPosts = await getCollection('blog');
+const featuredSlugs = ['iptv-toronto', 'iptv-montreal', 'iptv-edmonton', 'iptv-brampton', 'is-iptv-legal-in-canada', 'how-to-install-iptv-canada'];
+const featuredPosts = featuredSlugs
+  .map((s) => allPosts.find((p) => p.id === s))
+  .filter((p): p is NonNullable<typeof p> => Boolean(p));
+
+const trialWa = getTrialWhatsAppUrl();
+const supportWa = getInquiryWhatsAppUrl();
+---
+
+<BaseLayout title={title} description={description} canonicalPath="/" schemas={schemas}>
+  <section class="hero-cosmic">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow-pill">🇨🇦 Serving Viewers Coast to Coast in Canada</span>
+        <h1>Best IPTV Canada — Reliable IPTV Subscription Service</h1>
+        <p class="hero-sub">Standard &amp; Premium Plans Built for Canadian Households</p>
+
+        <div class="takeaway-box">
+          <span class="takeaway-label">Key Takeaway</span>
+          <p>{takeaway}</p>
+          <p class="takeaway-audience">{audience}</p>
+        </div>
+
+        <div style="display: flex; flex-wrap: wrap; gap: 0.85rem; margin-bottom: 1.1rem;">
+          <a class="btn btn-whatsapp" href={trialWa} target="_blank" rel="noopener noreferrer">
+            Request Free Trial via WhatsApp
+          </a>
+          <a class="btn btn-purple" href="#pricing">
+            Compare Standard &amp; Premium Plans
+          </a>
+          <a class="btn btn-outline" href="/installation-guide/">
+            Device Setup Guides
+          </a>
+        </div>
+        <p style="font-size: 0.9rem; color: var(--text-muted); margin: 0;">
+          Instant Activation · 1 to 5 Devices · M3U &amp; MAG Format · 99% Uptime Servers
+        </p>
+      </div>
+
+      <div>
+        <img
+          src="/images/hero-devices.svg"
+          alt="Wow IPTV streaming interface showing 4K live channels, VOD library, and remote control"
+          width="560"
+          height="400"
+          fetchpriority="high"
+        />
+      </div>
+    </div>
+  </section>
+
+  <PricingSection />
+
+  <section class="section" aria-labelledby="steps-heading">
+    <div class="container">
+      <div class="section-header">
+        <h2 id="steps-heading">How Do You Start Watching Wow IPTV in Canada in 4 Steps?</h2>
+        <p>
+          Activation takes minutes over WhatsApp—pick your Standard or Premium tier, receive your M3U or Xtream credentials, and load them onto your preferred player.
+        </p>
+      </div>
+
+      <div class="card-grid card-grid-4">
+        <article class="card">
+          <span class="badge-pill">Step 01</span>
+          <h3 style="margin-top: 0.85rem;">Pick Standard or Premium</h3>
+          <p>Choose between 1, 3, 6, or 12 months and select 1 to 5 simultaneous devices for your household.</p>
+        </article>
+        <article class="card">
+          <span class="badge-pill">Step 02</span>
+          <h3 style="margin-top: 0.85rem;">Order via WhatsApp</h3>
+          <p>Tap any plan button to message {SITE.brandName} directly at {SITE.phoneDisplay} with your exact plan pre-filled.</p>
+        </article>
+        <article class="card">
+          <span class="badge-pill">Step 03</span>
+          <h3 style="margin-top: 0.85rem;">Receive M3U / MAG Login</h3>
+          <p>Get instant activation details formatted for Xtream Codes, M3U playlists, or MAG portals.</p>
+        </article>
+        <article class="card">
+          <span class="badge-pill">Step 04</span>
+          <h3 style="margin-top: 0.85rem;">Stream on Any Screen</h3>
+          <p>Follow our <a href="/installation-guide/">installation guide</a> to start watching live TV, EPG, and VOD in minutes.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" aria-labelledby="devices-heading">
+    <div class="container hero-grid">
+      <div>
+        <h2 id="devices-heading">Which Devices Work With Wow IPTV Canada?</h2>
+        <p>
+          Wow IPTV supports every major living-room and portable platform through standard M3U, Xtream Codes, and MAG formats—so you never need proprietary hardware.
+        </p>
+        <ul class="feature-list">
+          {DEVICE_SUBPAGES.map((dev) => (
+            <li>
+              <span class="feature-check" aria-hidden="true">✓</span>
+              <span>
+                <a href={`/installation-guide/${dev.slug}/`}><strong>{dev.name} Setup Guide</strong></a> — {dev.recommendedApp}
+              </span>
+            </li>
+          ))}
+        </ul>
+        <a class="btn btn-purple" href="/installation-guide/">Explore All Device Guides</a>
+      </div>
+      <div>
+        <img
+          src="/images/devices-showcase.svg"
+          alt="Supported devices including Smart TV, Fire Stick, Apple TV, Android TV, iOS, PC, Mac, and MAG"
+          width="640"
+          height="320"
+          loading="lazy"
+        />
+      </div>
+    </div>
+  </section>
+
+  <section id="why-us" class="section" aria-labelledby="why-heading">
+    <div class="container">
+      <div class="section-header">
+        <h2 id="why-heading">Why Choose Wow IPTV for Canadian Streaming?</h2>
+        <p>
+          Every feature below is included on both Standard and Premium subscriptions—giving Canadian viewers predictable stability during peak evening viewing.
+        </p>
+      </div>
+
+      <div class="card-grid card-grid-3">
+        <article class="card">
+          <h3>4K, FHD &amp; HD Quality</h3>
+          <p>Standard delivers FHD &amp; HD channels, while Premium unlocks full 4K Ultra HD feeds alongside FHD &amp; HD streams.</p>
+        </article>
+        <article class="card">
+          <h3>+17K to +33K Live Channels</h3>
+          <p>Access +17K Worldwide Channels on Standard or +33K Worldwide Channels on Premium across news, sports, and entertainment.</p>
+        </article>
+        <article class="card">
+          <h3>+100K to +120K Movies &amp; Shows</h3>
+          <p>Stream +100K (Standard) or +120K (Premium) on-demand titles with free live channel and VOD updates included.</p>
+        </article>
+        <article class="card">
+          <h3>AntiFreeze &amp; 99% Uptime Servers</h3>
+          <p>Engineered with AntiFreeze Technology and 99% Uptime Servers to keep live broadcasts steady during busy game nights.</p>
+        </article>
+        <article class="card">
+          <h3>TV Guide (EPG) &amp; M3U/MAG</h3>
+          <p>Full Electronic Program Guide support and flexible M3U &amp; MAG format compatibility across 1 to 5 screens.</p>
+        </article>
+        <article class="card">
+          <h3>Direct WhatsApp Support</h3>
+          <p>Reach real support directly on WhatsApp at {SITE.phoneDisplay} for activation, device setup, or troubleshooting.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" aria-labelledby="vod-heading">
+    <div class="container hero-grid">
+      <div>
+        <img
+          src="/images/vod-showcase.svg"
+          alt="On-demand movies and TV series library included with Wow IPTV"
+          width="600"
+          height="320"
+          loading="lazy"
+        />
+      </div>
+      <div>
+        <h2 id="vod-heading">What Movies &amp; TV Series Are Included On Demand?</h2>
+        <p>
+          Alongside live television, every subscription unlocks +100K (Standard) or +120K (Premium) Movies and TV Shows with free ongoing updates—organized inside your favorite player's VOD menu.
+        </p>
+        <div style="display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.25rem;">
+          <a class="btn btn-whatsapp" href={trialWa} target="_blank" rel="noopener noreferrer">
+            Test VOD With a Free Trial
+          </a>
+          <a class="btn btn-outline" href="/free-trial/">How Free Trials Work</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  {featuredPosts.length > 0 && (
+    <section class="section" aria-labelledby="blog-preview-heading">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="blog-preview-heading">Canadian IPTV Guides, Local Setup Tips &amp; Troubleshooting</h2>
+          <p>
+            Read our in-depth guides for Toronto, Montreal, Edmonton, Brampton, legal questions, and device setup—or browse all 155 guides in our <a href="/blog/">Blog Hub</a>.
+          </p>
+        </div>
+        <div class="card-grid card-grid-3">
+          {featuredPosts.map((post) => (
+            <article class="card">
+              <span class="badge-pill" style="align-self: flex-start;">{post.data.category}</span>
+              <h3 style="margin-top: 0.75rem;">
+                <a href={`/${post.id}/`} style="color: #ffffff; text-decoration: none;">{post.data.h1}</a>
+              </h3>
+              <p style="font-size: 0.93rem;">{post.data.takeaway}</p>
+              <a href={`/${post.id}/`} style="margin-top: auto; font-weight: 600;">
+                Read {post.data.keyword} guide →
+              </a>
+            </article>
+          ))}
+        </div>
+      </div>
+    </section>
+  )}
+
+  <section class="section section-alt" aria-labelledby="cta-banner-heading">
+    <div class="container" style="text-align: center; max-width: 780px;">
+      <h2 id="cta-banner-heading">Ready to Test Wow IPTV on Your Own Screen?</h2>
+      <p>
+        Message our support team on WhatsApp to request a free trial or activate your Standard or Premium plan on 1 to 5 devices today.
+      </p>
+      <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 0.85rem; margin-top: 1.5rem;">
+        <a class="btn btn-whatsapp" href={trialWa} target="_blank" rel="noopener noreferrer">
+          Get Free Trial on WhatsApp
+        </a>
+        <a class="btn btn-outline" href={supportWa} target="_blank" rel="noopener noreferrer">
+          Ask a Question on WhatsApp
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <FaqSection heading="Wow IPTV Canada FAQ — Common Questions Answered" faqs={homeFaqs} />
+</BaseLayout>

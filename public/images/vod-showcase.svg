@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 320" width="600" height="320" role="img" aria-label="On-demand movies and TV series library">
+  <rect width="600" height="320" rx="18" fill="#12121C" stroke="#583EA7" stroke-opacity="0.5"/>
+  <text x="300" y="44" fill="#FFFFFF" font-family="Roboto, sans-serif" font-size="18" font-weight="700" text-anchor="middle">+100K to +120K Movies &amp; TV Series On Demand</text>
+  <rect x="36" y="74" width="160" height="210" rx="12" fill="#241B4B" stroke="#6EC1E4" stroke-opacity="0.4"/>
+  <text x="116" y="168" fill="#FFFFFF" font-family="Roboto, sans-serif" font-size="16" font-weight="700" text-anchor="middle">4K &amp; FHD</text>
+  <text x="116" y="192" fill="#6EC1E4" font-family="Roboto, sans-serif" font-size="12" text-anchor="middle">Cinema Releases</text>
+  <rect x="220" y="74" width="160" height="210" rx="12" fill="#1E2847" stroke="#6EC1E4" stroke-opacity="0.4"/>
+  <text x="300" y="168" fill="#FFFFFF" font-family="Roboto, sans-serif" font-size="16" font-weight="700" text-anchor="middle">Full Series</text>
+  <text x="300" y="192" fill="#6EC1E4" font-family="Roboto, sans-serif" font-size="12" text-anchor="middle">EN &amp; FR Seasons</text>
+  <rect x="404" y="74" width="160" height="210" rx="12" fill="#291D46" stroke="#6EC1E4" stroke-opacity="0.4"/>
+  <text x="484" y="168" fill="#FFFFFF" font-family="Roboto, sans-serif" font-size="16" font-weight="700" text-anchor="middle">Free Updates</text>
+  <text x="484" y="192" fill="#6EC1E4" font-family="Roboto, sans-serif" font-size="12" text-anchor="middle">Live TV + VODs</text>
+</svg>
