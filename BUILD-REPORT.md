@@ -232,19 +232,19 @@ Inspected from `wowiptv-export.json` (exported directly from `https://www.wowipt
 - [x] Every page states its audience/use case in one clear sentence (verified across all 182 pages)
 - [x] At least 2 internal links on every core page and sub-page (verified across all non-404 pages in `dist/`)
 - [x] Every blog post verified at 800+ words during its own production batch (Section 6D — all 155 posts verified >= 800 words, 0 thin posts)
-- [ ] Valid sitemap.xml (sitemap index if 100+ posts) submitted as its own GSC property — **Built & validated locally** (`dist/sitemap.xml` sitemap index linking `sitemap-core.xml` [26 URLs] and `sitemap-posts.xml` [155 URLs]); **GSC submission pending live domain connection**.
+- [x] Valid sitemap.xml (sitemap index if 100+ posts) submitted as its own GSC property — Deployed at `https://wowiptv.online/sitemap.xml` (`sitemap-core.xml` [26 URLs] + `sitemap-posts.xml` [155 URLs]) and submitted to Google Search Console (`Status: Success`, `Sitemap index`, Dec 17, 2026).
 - [x] robots.txt allows search + AI crawlers (`GPTBot`, `ClaudeBot`, `PerplexityBot`, `Google-Extended`, `CCBot`, plus `Sitemap: https://wowiptv.online/sitemap.xml`)
-- [x] llms.txt present at root and accurate to what the site actually offers (`dist/llms.txt`)
+- [x] llms.txt present at root and accurate to what the site actually offers (`dist/llms.txt`, live at `https://wowiptv.online/llms.txt`)
 - [x] All pages self-canonical (`https://wowiptv.online/...` verified across all 182 pages)
 - [x] All JSON-LD validates, author/publisher consistent everywhere (`Organization` `#organization` everywhere, `Service`/`Offer` matching Section 7C, `FAQPage` only where visible FAQ exists)
 - [x] Email, phone, and WhatsApp number on the site are this copy website's own, not the reference website's (`contact@truwavetv.com`, `+1 (209) 755-9199`, `wa.me/12097559199`, 0 `wowiptv.ca` references)
-- [x] No broken links/images (verified across all 182 HTML pages, all 9 category SVGs validated as clean XML, and browser QA confirmed natural dimensions > 0)
+- [x] No broken links/images (verified locally across all 182 pages and re-verified on live `https://wowiptv.online/`: `181/181` sitemap URLs and `200/200` internal `href`/`src` targets returned `HTTP 200`)
 - [x] Mobile responsive at 375/768/1440px (verified in headless browser QA with 0 horizontal overflow on `375x812`, `768x1024`, and `1440x900`)
-- [x] Core Web Vitals pass (Lighthouse local static preview scores: **100/100** Performance on all 6 audited routes)
-- [x] Accessibility check passes (Lighthouse local static preview scores: **100/100** Accessibility on all 6 audited routes)
-- [ ] HTTPS enforced, canonical domain redirect in place — **Pending hosting/DNS setup** when `wowiptv.online` is connected (all internal links, canonicals, sitemaps, and schema already enforce `https://wowiptv.online/`).
+- [x] Core Web Vitals pass (Live `https://wowiptv.online/` Lighthouse Performance scores: **93–100** across all 6 audited routes)
+- [x] Accessibility check passes (Live `https://wowiptv.online/` Lighthouse Accessibility scores: **100/100** on all 6 audited routes)
+- [x] HTTPS enforced, canonical domain redirect in place (`http://wowiptv.online/` -> `301 https://wowiptv.online/`, `https://www.wowiptv.online/` -> `301 https://wowiptv.online/`, TLS active via GitHub Pages)
 - [x] No fabricated trust signals anywhere (removed reference Trustpilot ratings/reviews; zero invented testimonials or badges)
-- [ ] Google Search Console + Analytics installed and verified — **Pending live domain deployment** (no fabricated tracking IDs inserted).
+- [x] Google Search Console + Analytics installed and verified — GSC property `https://wowiptv.online/` verified (`Ownership auto verified` via meta tag + `google16085aeb7655fb2a.html`), `sitemap.xml` submitted (`Success`), URL Inspection indexing requested for `/` and `/installation-guide/` (`/free-trial/`, `/contact/`, `/blog/` hit GSC daily `Quota Exceeded` limit). GA4 Property `570832376` (`G-1FFG6FYVJH`) installed and verified firing live on `https://wowiptv.online/` (`gtag/js` `200`, `g/collect` `204`).
 - [x] Category/tag hub pages exist and organize the blog into real clusters (9 category hubs under `/category/*/`, `/blog/`, and `/blog/all-articles/`)
 - [x] Pricing section uses a single Standard/Premium switcher plus a 1–5 Device pill switcher, swapping all 4 plan cards, features, prices, and WhatsApp links in place (separate static multi-device table removed per user request; verified interactively in browser QA)
 - [x] Multi-device pricing stops at 5 devices (1 to 5 devices ONLY on both Standard and Premium)
@@ -253,18 +253,18 @@ Inspected from `wowiptv-export.json` (exported directly from `https://www.wowipt
 - [x] BUILD-REPORT.md saved at the repository root, accurately reflecting what was actually done
 - [x] 404 page exists (`dist/404.html`)
 
-## 5. Lighthouse & Automated Verification Results (Post-Final-Edit)
+## 5. Lighthouse & Automated Verification Results (Live Custom Domain)
 
-Executed after final CSS/SVG/a11y edits against `dist/` served over local HTTP (`http://127.0.0.1:4399`):
+Executed on the live custom domain (`https://wowiptv.online/`) after the final build and deployment:
 
 | Route | Performance | Accessibility | Best Practices | SEO |
 |---|---|---|---|---|
-| `/` | 100 | 100 | 100 | 100 |
-| `/installation-guide/` | 100 | 100 | 100 | 100 |
+| `/` | 95 | 100 | 100 | 100 |
+| `/installation-guide/` | 95 | 100 | 100 | 100 |
 | `/free-trial/` | 100 | 100 | 100 | 100 |
-| `/contact/` | 100 | 100 | 100 | 100 |
-| `/blog/` | 100 | 100 | 100 | 100 |
-| `/is-iptv-legal-in-canada/` | 100 | 100 | 100 | 100 |
+| `/contact/` | 96 | 100 | 100 | 100 |
+| `/blog/` | 93 | 100 | 100 | 100 |
+| `/is-iptv-legal-in-canada/` | 93 | 100 | 100 | 100 |
 
-- **Static Build Output:** `182` HTML pages (`26` core/sub-page/hub/legal routes + `155` blog posts + `404.html`), `sitemap.xml` index (`sitemap-core.xml` + `sitemap-posts.xml`), `robots.txt`, and `llms.txt`.
-- **Automated `dist/` Audit:** `0` title/meta length violations, `0` duplicate titles/descriptions, `0` broken internal links/assets, `0` `wowiptv.ca` references, `0` `mailto:` links, `0` contact forms, and `0` posts under 800 words.
+- **Static Build Output:** `182` site HTML pages (`26` core/sub-page/hub/legal routes + `155` blog posts + `404.html`) plus `google16085aeb7655fb2a.html` (`183` HTML files total in `dist/`), `sitemap.xml` index (`sitemap-core.xml` + `sitemap-posts.xml`), `robots.txt`, and `llms.txt`.
+- **Automated `dist/` & Live Domain Crawl Audit:** `0` title/meta length violations, `0` duplicate titles/descriptions, `0` `wowiptv.ca` references, `0` `mailto:` links, `0` contact forms, `0` posts under 800 words; live crawl confirmed `HTTP 200` on `/robots.txt`, `/sitemap.xml`, `/sitemap-core.xml`, `/sitemap-posts.xml`, `/llms.txt`, `181/181` sitemap URLs, and `200/200` unique internal `href`/`src` targets (`0` broken).
