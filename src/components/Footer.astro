@@ -1,5 +1,5 @@
 ---
-import { SITE, getInquiryWhatsAppUrl, getTrialWhatsAppUrl } from '../data/site';
+import { SITE, CATEGORIES, getInquiryWhatsAppUrl, getTrialWhatsAppUrl } from '../data/site';
 
 const waSupport = getInquiryWhatsAppUrl();
 const waTrial = getTrialWhatsAppUrl();
@@ -37,13 +37,11 @@ const waTrial = getTrialWhatsAppUrl();
       </div>
 
       <div>
-        <h2 style="font-size: 1.05rem; margin-bottom: 0.9rem;">Popular Categories</h2>
+        <h2 style="font-size: 1.05rem; margin-bottom: 0.9rem;">Topic Hubs</h2>
         <ul class="footer-links">
-          <li><a href="/category/best-iptv-canada/">Best IPTV Canada</a></li>
-          <li><a href="/category/devices-setup/">Devices &amp; Setup</a></li>
-          <li><a href="/category/apps-players/">Apps &amp; Players</a></li>
-          <li><a href="/category/fix-iptv-problems/">Fix IPTV Problems</a></li>
-          <li><a href="/category/iptv-quebec/">IPTV Québec</a></li>
+          {CATEGORIES.map((cat) => (
+            <li><a href={`/category/${cat.slug}/`}>{cat.name}</a></li>
+          ))}
         </ul>
       </div>
 

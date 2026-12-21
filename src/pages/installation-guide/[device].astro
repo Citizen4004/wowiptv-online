@@ -3,6 +3,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import FaqSection from '../../components/FaqSection.astro';
 import { DEVICE_SUBPAGES, getTrialWhatsAppUrl, getInquiryWhatsAppUrl } from '../../data/site';
+import { DEVICE_GUIDE_DETAILS } from '../../data/hubEnrichments';
 import { buildBreadcrumbSchema, buildWebPageSchema, buildFaqSchema } from '../../utils/schema';
 
 export function getStaticPaths() {
@@ -13,6 +14,8 @@ export function getStaticPaths() {
 }
 
 const { device } = Astro.props;
+const details = DEVICE_GUIDE_DETAILS[device.slug];
+const allFaqs = [...device.faqs, ...(details?.extraFaqs ?? [])];
 const canonicalPath = `/installation-guide/${device.slug}/`;
 const breadcrumbs = [
   { name: 'Home', url: '/' },
@@ -23,10 +26,10 @@ const breadcrumbs = [
 const schemas = [
   buildWebPageSchema({ url: canonicalPath, title: device.title, description: device.metaDescription }),
   buildBreadcrumbSchema(breadcrumbs),
-  buildFaqSchema(device.faqs),
+  buildFaqSchema(allFaqs),
 ];
 
-const otherDevices = DEVICE_SUBPAGES.filter((d) => d.slug !== device.slug).slice(0, 4);
+const otherDevices = DEVICE_SUBPAGES.filter((d) => d.slug !== device.slug);
 const waTrial = getTrialWhatsAppUrl();
 const waSupport = getInquiryWhatsAppUrl();
 ---
@@ -58,7 +61,7 @@ const waSupport = getInquiryWhatsAppUrl();
   </section>
 
   <section class="section">
-    <div class="container prose">
+    <div class="container prose" style="max-width: 920px;">
       <h2>What Do You Need to Set Up IPTV on {device.name}?</h2>
       <ul>
         <li><strong>Recommended Player:</strong> {device.recommendedApp}</li>
@@ -78,6 +81,51 @@ const waSupport = getInquiryWhatsAppUrl();
         <p>{device.proTip}</p>
       </div>
 
+      {details && (
+        <>
+          <h2>{details.appsHeading}</h2>
+          <p>{details.appsIntro}</p>
+          <div class="table-scroll" style="margin-top: 1.25rem;">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  {details.appsHeaders.map((h) => (
+                    <th>{h}</th>
+                  ))}
+                </tr>
+              </thead>
+              <tbody>
+                {details.appsRows.map((row) => (
+                  <tr>
+                    {row.map((cell, idx) => (
+                      <td>{idx === 0 ? <strong>{cell}</strong> : cell}</td>
+                    ))}
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+
+          <h2>{details.tuningHeading}</h2>
+          <p>{details.tuningIntro}</p>
+          <ul>
+            {details.tuningTips.map((tip) => (
+              <li>{tip}</li>
+            ))}
+          </ul>
+
+          <h2>{details.fixesHeading}</h2>
+          <p>{details.fixesIntro}</p>
+          <ul>
+            {details.fixes.map((item) => (
+              <li>
+                <strong>{item.issue}:</strong> {item.fix}
+              </li>
+            ))}
+          </ul>
+        </>
+      )}
+
       <p style="margin-top: 1.5rem;">
         Want deeper optimization tips? Read our detailed guide on <a href={`/${device.relatedPostSlug}/`}>{device.name} IPTV configuration</a> or browse the <a href="/category/devices-setup/">Devices &amp; Setup blog hub</a>. Still stuck? <a href={waSupport} target="_blank" rel="noopener noreferrer">Message support on WhatsApp</a>.
       </p>
@@ -91,5 +139,5 @@ const waSupport = getInquiryWhatsAppUrl();
     </div>
   </section>
 
-  <FaqSection heading={`${device.name} IPTV Setup FAQ`} faqs={device.faqs} />
+  <FaqSection heading={`${device.name} IPTV Setup FAQ`} faqs={allFaqs} />
 </BaseLayout>
