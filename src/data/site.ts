@@ -2,7 +2,7 @@ export const SITE = {
   brandName: 'Wow IPTV',
   domain: 'wowiptv.online',
   url: 'https://wowiptv.online',
-  email: 'contact@truwavetv.com',
+  email: 'contact@iptvsubscription.store',
   phoneDisplay: '+1 (209) 755-9199',
   phoneE164: '+1-209-755-9199',
   whatsappDigits: '12097559199',
