@@ -9,7 +9,7 @@ category: "learn-iptv"
 origin: "new"
 lang: "en-CA"
 datePublished: "2026-12-17"
-dateModified: "2026-12-17"
+dateModified: "2026-12-22"
 faqs:
   - q: "What is the best EPG source for IPTV in Canada?"
     a: "Your IPTV provider's built-in Xtream Codes feed or dedicated .xml.gz XMLTV URL is almost always the most accurate source because its tvg-id tags are already matched to Canadian national and regional stations. Third-party XMLTV files or media-server guides in Plex and Jellyfin work well as backups when you maintain a custom M3U playlist."
@@ -99,7 +99,7 @@ Follow these practical habits for trouble-free multi-device viewing across Canad
 - **Hide categories you never watch:** In TiviMate or Kodi, disabling dozens of foreign groups stops your device from rendering thousands of unnecessary programme blocks every time you open the TV guide.
 - **Avoid rapid repeated refreshes:** Hammering an EPG server every hour can trigger rate limits (`HTTP 429` errors) that leave your guide empty until the block clears. One daily refresh plus an update on app start (or once every 24 hours) is plenty.
 - **Label East and West feeds clearly:** When keeping both CTV Toronto and CTV Vancouver in your favourites, check their `tvg-id` mapping once so your PVR recordings or reminders fire at the intended local broadcast hour.
-- **Use a provider with maintained Canadian EPG mapping:** Spending weekends repairing broken community grabbers quickly loses its appeal. Wow IPTV maintains pre-mapped EPG feeds across its **Standard** (`$13.99/mo` 1-device, `+17K` channels, `+100K` VOD in FHD & HD) and **Premium** (`$16.99/mo` 1-device, `+33K` channels, `+120K` VOD in 4K, FHD & HD) plans for 1 to 5 devices—compare tiers on our [pricing page](/#pricing), check our [setup walkthroughs](/installation-guide/), or reach out on our [contact page](/contact/) and message us on WhatsApp at **+1 (209) 755-9199** if you need help verifying your XMLTV link.
+- **Use a provider with maintained Canadian EPG mapping:** Spending weekends repairing broken community grabbers quickly loses its appeal. Wow IPTV maintains pre-mapped EPG feeds across its **Standard** (`US$13.99/mo` 1-device, `+17K` channels, `+100K` VOD in FHD & HD) and **Premium** (`US$16.99/mo` 1-device, `+33K` channels, `+120K` VOD in 4K, FHD & HD) plans for 1 to 5 devices—compare tiers on our [pricing page](/#pricing), check our [setup walkthroughs](/installation-guide/), or reach out on our [contact page](/contact/) and message us on WhatsApp at **+1 (209) 755-9199** if you need help verifying your XMLTV link.
 
 ## Frequently Asked Questions
 

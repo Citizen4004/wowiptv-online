@@ -9,7 +9,7 @@ category: "apps-players"
 origin: "new"
 lang: "en-CA"
 datePublished: "2026-12-17"
-dateModified: "2026-12-17"
+dateModified: "2026-12-22"
 faqs:
   - q: "Can VLC Media Player open any IPTV subscription?"
     a: "VLC can open any IPTV subscription that provides a standard M3U or M3U8 playlist URL or a local playlist file. If your provider only issues an Xtream Codes server URL, username, and password, you must either convert or request the direct M3U export link or use a dedicated Xtream-compatible player."
@@ -97,7 +97,7 @@ You should switch from VLC to a dedicated IPTV app as soon as you want a cable-s
 
 For desktop viewers who want a free upgrade without leaving Windows or macOS, **Kodi** paired with the open-source [PVR IPTV Simple Client](https://github.com/kodi-pvr/pvr.iptvsimple) reads the same M3U playlist alongside an XMLTV guide URL to build a traditional channel grid. On Android TV, Google TV, and Fire TV Stick devices, dedicated apps such as TiviMate or IPTV Smarters Pro add multi-view screens, favourites lists, and catch-up playback—all covered in our step-by-step [installation guide](/installation-guide/).
 
-Whichever player you prefer, make sure your subscription's screen allowance matches how your household actually watches. Wow IPTV offers **Standard** ($13.99/mo for 1 device, including 17,000+ live channels and 100,000+ VOD titles in FHD and HD) and **Premium** ($16.99/mo for 1 device, including 33,000+ live channels and 120,000+ VOD titles in 4K, FHD, and HD), with flexible **1 to 5 device** configurations across our [pricing plans](/#pricing). If you want help choosing the right M3U setup or multi-device count for your Canadian home, reach us via our [contact page](/contact/) or message our team directly on WhatsApp at `+1 (209) 755-9199`.
+Whichever player you prefer, make sure your subscription's screen allowance matches how your household actually watches. Wow IPTV offers **Standard** (US$13.99/mo for 1 device, including 17,000+ live channels and 100,000+ VOD titles in FHD and HD) and **Premium** (US$16.99/mo for 1 device, including 33,000+ live channels and 120,000+ VOD titles in 4K, FHD, and HD), with flexible **1 to 5 device** configurations across our [pricing plans](/#pricing). If you want help choosing the right M3U setup or multi-device count for your Canadian home, reach us via our [contact page](/contact/) or message our team directly on WhatsApp at `+1 (209) 755-9199`.
 
 ## Frequently Asked Questions
 

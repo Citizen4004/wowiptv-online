@@ -9,7 +9,7 @@ category: "devices-setup"
 origin: "new"
 lang: "en-CA"
 datePublished: "2026-12-17"
-dateModified: "2026-12-17"
+dateModified: "2026-12-22"
 faqs:
   - q: "What is the working IPTV Smarters Pro Downloader code for Firestick?"
     a: "A widely used Downloader directory code is 250931, which loads the TROYPOINT Toolbox where IPTV Smarters Pro and common streaming utilities are indexed, or you can enter the direct URL from the official Smarters IPTV website. Always verify the destination domain on-screen before pressing Install."
@@ -83,7 +83,7 @@ To keep your playback smooth across Bell, Rogers, Telus, Videotron, or regional 
 
 * **Connect over 5 GHz Wi-Fi or Ethernet:** An inexpensive USB OTG Ethernet adapter for Firestick eliminates neighbour Wi-Fi interference during live 4K NHL, CFL, or NBA broadcasts.
 * **Follow a verified onboarding walkthrough:** Step-by-step screenshots and EPG tuning tips are available in our [installation guide](/installation-guide/).
-* **Match your subscription tier to your screen:** With **Wow IPTV**, the **Standard** plan (**$13.99/mo** for 1 device) includes **+17K channels** and **+100K VOD** in **FHD & HD**, while the **Premium** plan (**$16.99/mo** for 1 device) expands to **+33K channels** and **+120K VOD** in **4K, FHD & HD**.
+* **Match your subscription tier to your screen:** With **Wow IPTV**, the **Standard** plan (**US$13.99/mo** for 1 device) includes **+17K channels** and **+100K VOD** in **FHD & HD**, while the **Premium** plan (**US$16.99/mo** for 1 device) expands to **+33K channels** and **+120K VOD** in **4K, FHD & HD**.
 * **Scale across multiple household TVs:** Both Standard and Premium plans can be configured for **1 to 5 devices**, so you can pair IPTV Smarters Pro in the bedroom with TiviMate or a smart TV in the living room. You can test stream stability first through our [free trial](/free-trial/), compare full multi-device packages under [pricing plans](/#pricing), reach our support team on the [contact page](/contact/), or order directly via WhatsApp at **+1 (209) 755-9199**.
 
 ## Frequently Asked Questions

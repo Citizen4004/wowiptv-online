@@ -26,6 +26,8 @@ const blog = defineCollection({
     lang: z.enum(['en-CA', 'fr-CA']).default('en-CA'),
     datePublished: z.string().default('2026-12-17'),
     dateModified: z.string().default('2026-12-17'),
+    noIndex: z.boolean().optional().default(false),
+    mergedInto: z.string().optional(),
     faqs: z
       .array(
         z.object({

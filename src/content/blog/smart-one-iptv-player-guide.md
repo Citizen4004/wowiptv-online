@@ -9,7 +9,7 @@ category: "apps-players"
 origin: "new"
 lang: "en-CA"
 datePublished: "2026-12-17"
-dateModified: "2026-12-17"
+dateModified: "2026-12-22"
 faqs:
   - q: "Is Smart One IPTV free, or do I have to pay to activate it?"
     a: "Smart One IPTV gives you a 14-day free trial after installation on your TV. Once the trial ends, you must pay a developer licence fee of roughly €2.50–€2.55 per year or €10.00–€12.99 for a one-time lifetime activation per TV MAC address."
@@ -49,8 +49,8 @@ It is important to separate the **player fee** from your **content subscription*
 
 If you still need a channel and VOD source to load into the player, Wow IPTV offers two scalable plans across **1 to 5 devices**, ordered directly through WhatsApp at `+1 (209) 755-9199`:
 
-* **Standard Plan (`$13.99/mo` for 1 device):** Includes **+17K live channels** and **+100K VOD titles** in **FHD & HD** quality—well suited for everyday Canadian news, entertainment, and standard HD viewing.
-* **Premium Plan (`$16.99/mo` for 1 device):** Expands access to **+33K live channels** and **+120K VOD titles** with **4K, FHD & HD** streams for high-bitrate sports and 4K smart TV panels.
+* **Standard Plan (`US$13.99/mo` for 1 device):** Includes **+17K live channels** and **+100K VOD titles** in **FHD & HD** quality—well suited for everyday Canadian news, entertainment, and standard HD viewing.
+* **Premium Plan (`US$16.99/mo` for 1 device):** Expands access to **+33K live channels** and **+120K VOD titles** with **4K, FHD & HD** streams for high-bitrate sports and 4K smart TV panels.
 
 You can compare multi-device configurations on our [pricing overview](/#pricing) before selecting a playlist.
 

@@ -9,7 +9,7 @@ category: "devices-setup"
 origin: "new"
 lang: "en-CA"
 datePublished: "2026-12-17"
-dateModified: "2026-12-17"
+dateModified: "2026-12-22"
 faqs:
   - q: "Do mobile IPTV apps include Canadian live channels out of the box?"
     a: "No. Mobile IPTV players downloaded from Google Play or the Apple App Store are empty media containers with no channels or VOD libraries built in. You must enter an Xtream Codes login or M3U playlist URL from an IPTV provider before live TV or movies appear."
@@ -18,7 +18,7 @@ faqs:
   - q: "How much mobile data does watching IPTV on a phone use in Canada?"
     a: "Expect roughly 0.7 GB per hour for SD streams, 1.5 to 3 GB per hour for 720p/1080p HD and FHD channels, and 7 GB or more per hour for 4K UHD feeds. Lowering stream resolution to 720p or 1080p while off Wi-Fi helps preserve monthly Rogers, Bell, or Telus data buckets."
   - q: "Can I watch IPTV on my phone and my living-room TV at the same time?"
-    a: "Only if your subscription allows multiple concurrent connections. A 1-device plan lets you switch between your phone and TV one at a time, whereas Wow IPTV Standard ($13.99/mo base) and Premium ($16.99/mo base) can be configured across 1 to 5 devices via WhatsApp at +1 (209) 755-9199."
+    a: "Only if your subscription allows multiple concurrent connections. A 1-device plan lets you switch between your phone and TV one at a time, whereas Wow IPTV Standard (US$13.99/mo base) and Premium (US$16.99/mo base) can be configured across 1 to 5 devices via WhatsApp at +1 (209) 755-9199."
 ---
 
 ## Can You Watch IPTV on an Android Phone or iPhone in Canada?
@@ -108,8 +108,8 @@ Choosing the right mobile IPTV plan comes down to whether you watch exclusively 
 
 **Wow IPTV** offers two clear tiers that work seamlessly on Android phones, iPhones, and living-room TVs:
 
-* **Wow IPTV Standard ($13.99/mo for 1 device):** Includes **+17K live channels** and **+100K VOD** titles in **FHD & HD**—an ideal match for smartphone screens, commuting over 5G/LTE, and everyday 1080p viewing without paying for 4K bandwidth you cannot use on a small handset.
-* **Wow IPTV Premium ($16.99/mo for 1 device):** Unlocks **+33K live channels** and **+120K VOD** titles in **4K, FHD & HD**—perfect if you stream HD on your phone during the week and cast or watch 4K sports and cinema on a big screen at home.
+* **Wow IPTV Standard (US$13.99/mo for 1 device):** Includes **+17K live channels** and **+100K VOD** titles in **FHD & HD**—an ideal match for smartphone screens, commuting over 5G/LTE, and everyday 1080p viewing without paying for 4K bandwidth you cannot use on a small handset.
+* **Wow IPTV Premium (US$16.99/mo for 1 device):** Unlocks **+33K live channels** and **+120K VOD** titles in **4K, FHD & HD**—perfect if you stream HD on your phone during the week and cast or watch 4K sports and cinema on a big screen at home.
 * **Flexible 1 to 5 device coverage:** Both Standard and Premium scale from **1 to 5 concurrent devices**, letting Canadian households watch on an Android phone, an iPhone, and a living-room TV at the exact same time.
 
 Want to test stream speed on your own cellular network or home Wi-Fi first? Request a test line via our [free trial](/free-trial/) page, compare multi-device tiers under [pricing plans](/#pricing), check our [contact page](/contact/), or message us directly on WhatsApp at **+1 (209) 755-9199** to order and receive your Xtream Codes login.
@@ -130,4 +130,4 @@ Expect roughly 0.7 GB per hour for SD streams, 1.5 to 3 GB per hour for 720p/108
 
 ### Can I watch IPTV on my phone and my living-room TV at the same time?
 
-Only if your subscription allows multiple concurrent connections. A 1-device plan lets you switch between your phone and TV one at a time, whereas Wow IPTV Standard ($13.99/mo base) and Premium ($16.99/mo base) can be configured across 1 to 5 devices via WhatsApp at +1 (209) 755-9199.
+Only if your subscription allows multiple concurrent connections. A 1-device plan lets you switch between your phone and TV one at a time, whereas Wow IPTV Standard (US$13.99/mo base) and Premium (US$16.99/mo base) can be configured across 1 to 5 devices via WhatsApp at +1 (209) 755-9199.

@@ -9,7 +9,7 @@ category: "learn-iptv"
 origin: "new"
 lang: "en-CA"
 datePublished: "2026-12-17"
-dateModified: "2026-12-17"
+dateModified: "2026-12-22"
 faqs:
   - q: "What does EPG stand for in IPTV?"
     a: "EPG stands for Electronic Program Guide. In IPTV, it is the on-screen menu and timeline grid that displays current and upcoming television programmes, episode descriptions, categories, and broadcast times for each live channel."
@@ -87,7 +87,7 @@ If your player still displays blank slots after refreshing and clearing cache, t
 
 A reliable IPTV service maintains a dedicated, regularly synchronised XMLTV server where Canadian English, French-language, American, and international channels carry accurate `tvg-id` mappings and up-to-date schedule windows. Poorly maintained playlists often reuse mismatched channel IDs or skip regional Canadian affiliates altogether, leaving half your favourites blank even when the video works.
 
-When comparing services, look for clean category grouping, automatic Xtream Codes EPG delivery, compressed guide downloads, and multi-day schedule depth. At Wow IPTV, both plans bundle live TV, on-demand titles, and integrated EPG support across 1 to 5 devices—from the **Standard** plan ($13.99/mo for 1 device, featuring +17K channels and +100K VOD in FHD & HD) to the **Premium** plan ($16.99/mo for 1 device, featuring +33K channels and +120K VOD in 4K, FHD & HD)—which you can review on our [pricing section](/#pricing) or order directly via WhatsApp at `+1 (209) 755-9199`. You can also explore more foundational guides in our [Learn IPTV hub](/category/learn-iptv/) to get the most out of your home setup.
+When comparing services, look for clean category grouping, automatic Xtream Codes EPG delivery, compressed guide downloads, and multi-day schedule depth. At Wow IPTV, both plans bundle live TV, on-demand titles, and integrated EPG support across 1 to 5 devices—from the **Standard** plan (US$13.99/mo for 1 device, featuring +17K channels and +100K VOD in FHD & HD) to the **Premium** plan (US$16.99/mo for 1 device, featuring +33K channels and +120K VOD in 4K, FHD & HD)—which you can review on our [pricing section](/#pricing) or order directly via WhatsApp at `+1 (209) 755-9199`. You can also explore more foundational guides in our [Learn IPTV hub](/category/learn-iptv/) to get the most out of your home setup.
 
 ## Frequently Asked Questions
 

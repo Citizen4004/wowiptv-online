@@ -9,7 +9,7 @@ category: "sports-channels"
 origin: "mirrored"
 lang: "en-CA"
 datePublished: "2026-12-17"
-dateModified: "2026-12-17"
+dateModified: "2026-12-22"
 faqs:
   - q: "Can you watch baseball on IPTV in Canada?"
     a: "Yes. You can watch baseball on IPTV in Canada using a stable broadband connection (at least 10 to 15 Mbps per HD stream), a dedicated streaming device or smart TV running an IPTV player app, and a subscription carrying Canadian and North American sports channels with an accurate program guide."
@@ -31,7 +31,7 @@ Choosing a structured tier before Opening Day prevents most mid-season headaches
 
 | Setup Feature | Wow IPTV Standard | Wow IPTV Premium |
 | :--- | :--- | :--- |
-| **Starting Price (1 Device)** | $13.99/mo | $16.99/mo |
+| **Starting Price (1 Device)** | US$13.99/mo | US$16.99/mo |
 | **Multi-Device Options** | 1 to 5 simultaneous devices | 1 to 5 simultaneous devices |
 | **Live Channel Catalogue** | +17,000 live channels | +33,000 live channels |
 | **On-Demand Library (VOD)** | +100,000 movies & series | +120,000 movies & series |
@@ -117,7 +117,7 @@ Run through this quick pre-season checklist on the exact television and network 
 2. **Verify 60 fps Playback and Audio Sync:** Watch a live spring training or pre-season broadcast to confirm pitch trajectories look crisp without micro-stutter and commentary matches the crack of the bat.
 3. **Check Your Hardware and Player App:** Dedicated devices such as an Amazon Fire TV Stick 4K, Google TV / Android TV box, or Apple TV 4K outperform older smart TV processors. Follow our [installation guide](/installation-guide/) to configure hardware decoding and EPG time offsets accurately.
 4. **Use a Desktop Diagnostic Check:** If a channel stutters on your living-room TV, test the same stream URL in [VLC media player](https://www.videolan.org/vlc/) on a wired laptop to quickly determine whether the issue stems from Wi-Fi interference or the remote feed.
-5. **Confirm Device Count and Support Access:** Choose your 1-to-5 device Standard (`$13.99/mo` 1-device base) or Premium (`$16.99/mo` 1-device base) plan via WhatsApp at `+1 (209) 755-9199`, or visit our [contact page](/contact/) and browse more [Canadian sports channels guides](/category/sports-channels/) for league-specific channel tips.
+5. **Confirm Device Count and Support Access:** Choose your 1-to-5 device Standard (`US$13.99/mo` 1-device base) or Premium (`US$16.99/mo` 1-device base) plan via WhatsApp at `+1 (209) 755-9199`, or visit our [contact page](/contact/) and browse more [Canadian sports channels guides](/category/sports-channels/) for league-specific channel tips.
 
 ## Frequently Asked Questions
 

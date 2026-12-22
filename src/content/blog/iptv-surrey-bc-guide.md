@@ -9,7 +9,9 @@ category: "iptv-by-city"
 origin: "new"
 lang: "en-CA"
 datePublished: "2026-12-17"
-dateModified: "2026-12-17"
+dateModified: "2026-12-22"
+noIndex: true
+mergedInto: "iptv-vancouver-bc-guide"
 faqs:
   - q: "Is IPTV legal to use in Surrey, BC?"
     a: "Yes. IPTV as a streaming technology is legal in Surrey and across British Columbia when you use legitimate player apps and services that operate within Canadian copyright and broadcasting rules. Avoid unverified pirate streams and always test services responsibly."

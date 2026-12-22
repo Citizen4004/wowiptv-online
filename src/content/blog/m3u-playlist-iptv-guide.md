@@ -9,7 +9,7 @@ category: "learn-iptv"
 origin: "new"
 lang: "en-CA"
 datePublished: "2026-12-17"
-dateModified: "2026-12-17"
+dateModified: "2026-12-22"
 faqs:
   - q: "What is the difference between M3U and M3U8 for IPTV?"
     a: "An M3U file is a plain-text playlist that can use legacy ANSI or UTF-8 character encoding, whereas an M3U8 file strictly uses UTF-8 encoding so accented characters and multilingual channel names display properly. In IPTV, .m3u8 also commonly identifies an HTTP Live Streaming (HLS) manifest for an individual video stream rather than an entire channel directory."
@@ -105,7 +105,7 @@ Follow these security basics whenever you handle an M3U playlist:
 - **Keep local `.m3u` backups out of shared cloud folders:** Do not leave a file named `iptv.m3u` in a publicly shared Google Drive, GitHub repository, or unlocked USB drive.
 - **Match concurrent streams to your household size:** Running simultaneous TVs on one single-screen link triggers automated anti-sharing blocks; choose a multi-device subscription if two or more rooms watch at once.
 
-If you want a reliable Canadian-friendly playlist without hunting through broken public links, Wow IPTV offers **Standard** (`$13.99/mo` for 1 device, `+17K` channels and `+100K` VOD in FHD & HD) and **Premium** (`$16.99/mo` for 1 device, `+33K` channels and `+120K` VOD in 4K, FHD & HD), scalable from **1 to 5 devices**. You can compare options on our [IPTV pricing plans](/#pricing) page or message us directly on WhatsApp at **+1 (209) 755-9199** for setup help.
+If you want a reliable Canadian-friendly playlist without hunting through broken public links, Wow IPTV offers **Standard** (`US$13.99/mo` for 1 device, `+17K` channels and `+100K` VOD in FHD & HD) and **Premium** (`US$16.99/mo` for 1 device, `+33K` channels and `+120K` VOD in 4K, FHD & HD), scalable from **1 to 5 devices**. You can compare options on our [IPTV pricing plans](/#pricing) page or message us directly on WhatsApp at **+1 (209) 755-9199** for setup help.
 
 ## Frequently Asked Questions
 

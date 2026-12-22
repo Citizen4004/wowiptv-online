@@ -9,7 +9,7 @@ category: "sports-channels"
 origin: "new"
 lang: "en-CA"
 datePublished: "2026-12-17"
-dateModified: "2026-12-17"
+dateModified: "2026-12-22"
 faqs:
   - q: "Which Portuguese TV channels should an IPTV Portugal lineup include in Canada?"
     a: "A complete Portuguese IPTV lineup for Canada should feature public broadcaster channels RTP1, RTP2, RTP3, and RTP Internacional, alongside commercial networks SIC, SIC Notícias, SIC Internacional, TVI, TVI Internacional, CNN Portugal, and dedicated sports networks such as Sport TV and Benfica TV."
@@ -18,7 +18,7 @@ faqs:
   - q: "How does the time difference between Portugal and Canada affect live Portuguese TV?"
     a: "Mainland Portugal (WET/WEST) runs 5 hours ahead of Toronto and Montreal and 8 hours ahead of Vancouver for most of the year. That means evening Liga Portugal kickoffs air mid-afternoon in Canada, while late-night Portuguese programmes can be caught via on-demand VOD or catch-up feeds."
   - q: "How much does Wow IPTV cost for Portuguese channels in Canada?"
-    a: "Wow IPTV offers a Standard plan at $13.99/mo for 1 device (+17K channels, +100K VOD, FHD & HD) and a Premium plan at $16.99/mo for 1 device (+33K channels, +120K VOD, 4K, FHD & HD), with flexible 1 to 5 device configurations ordered via WhatsApp at +1 (209) 755-9199."
+    a: "Wow IPTV offers a Standard plan at US$13.99/mo for 1 device (+17K channels, +100K VOD, FHD & HD) and a Premium plan at US$16.99/mo for 1 device (+33K channels, +120K VOD, 4K, FHD & HD), with flexible 1 to 5 device configurations ordered via WhatsApp at +1 (209) 755-9199."
 ---
 
 ## Which Portuguese TV Channels Can You Stream via IPTV Portugal in Canada?
@@ -78,11 +78,11 @@ Taking ten minutes to position your router properly and pick capable hardware en
 
 ## How Does Wow IPTV Compare to Canadian Cable Multicultural Packs?
 
-Traditional Canadian cable and fibre television bundles frequently lock Portuguese channels behind a mandatory English or French base tier plus per-receiver box rentals, pushing monthly costs well above what most households want to spend for a handful of international networks. **Wow IPTV** replaces long-term contracts and hardware leases with transparent monthly pricing starting at `$13.99/mo` (Standard) and `$16.99/mo` (Premium) for 1 device, scaling across 1 to 5 devices.
+Traditional Canadian cable and fibre television bundles frequently lock Portuguese channels behind a mandatory English or French base tier plus per-receiver box rentals, pushing monthly costs well above what most households want to spend for a handful of international networks. **Wow IPTV** replaces long-term contracts and hardware leases with transparent monthly pricing starting at `US$13.99/mo` (Standard) and `US$16.99/mo` (Premium) for 1 device, scaling across 1 to 5 devices.
 
 | Comparison Metric | Canadian Cable + Portuguese Theme Add-On | Wow IPTV Standard | Wow IPTV Premium |
 | :--- | :--- | :--- | :--- |
-| **Starting Price (1 Device)** | High base tier + add-on fee + box rental | **$13.99/mo** | **$16.99/mo** |
+| **Starting Price (1 Device)** | High base tier + add-on fee + box rental | **US$13.99/mo** | **US$16.99/mo** |
 | **Multi-Screen Options** | Extra monthly equipment fees per TV | **1 to 5 devices** | **1 to 5 devices** |
 | **Live Channel Library** | Limited to licensed international packages | **+17,000 live channels** | **+33,000 live channels** |
 | **On-Demand Library (VOD)** | Narrow network catch-up windows | **+100,000 movies & series** | **+120,000 movies & series** |
@@ -100,7 +100,7 @@ Follow this practical five-step setup checklist:
 - **1. Check Your Connection Speed:** Confirm your living-room TV box reaches at least 25 Mbps (for FHD/HD) or 50 Mbps (for 4K) over Ethernet or 5 GHz Wi-Fi.
 - **2. Install a Compatible IPTV Player:** Follow our step-by-step [installation guide](/installation-guide/) to set up a trusted player on Google TV, Android TV, Fire TV, Apple TV, Samsung, LG, or mobile devices.
 - **3. Test Portuguese Feeds During a Trial:** Request a [free trial](/free-trial/) and check RTP1, RTP Internacional, SIC, TVI, news feeds, and live Sport TV channels during both daytime Lisbon broadcasts and Canadian evening hours.
-- **4. Select Your Plan and Device Count:** Choose **Standard** (`$13.99/mo` 1-device, `+17K` channels, `+100K` VOD, FHD & HD) or **Premium** (`$16.99/mo` 1-device, `+33K` channels, `+120K` VOD, 4K, FHD & HD) across 1 to 5 devices by messaging WhatsApp at `+1 (209) 755-9199`.
+- **4. Select Your Plan and Device Count:** Choose **Standard** (`US$13.99/mo` 1-device, `+17K` channels, `+100K` VOD, FHD & HD) or **Premium** (`US$16.99/mo` 1-device, `+33K` channels, `+120K` VOD, 4K, FHD & HD) across 1 to 5 devices by messaging WhatsApp at `+1 (209) 755-9199`.
 - **5. Create a Portugal Favourites Group:** Pin your top 10 to 15 entertainment, news, and football channels into a single Favourites folder so parents and grandparents can switch stations effortlessly—and bookmark our [contact page](/contact/) whenever you need fast assistance on WhatsApp (`+1 (209) 755-9199`).
 
 ## Frequently Asked Questions
@@ -119,4 +119,4 @@ Mainland Portugal (WET/WEST) runs 5 hours ahead of Toronto and Montreal and 8 ho
 
 ### How much does Wow IPTV cost for Portuguese channels in Canada?
 
-Wow IPTV offers a Standard plan at $13.99/mo for 1 device (+17K channels, +100K VOD, FHD & HD) and a Premium plan at $16.99/mo for 1 device (+33K channels, +120K VOD, 4K, FHD & HD), with flexible 1 to 5 device configurations ordered via WhatsApp at +1 (209) 755-9199.
+Wow IPTV offers a Standard plan at US$13.99/mo for 1 device (+17K channels, +100K VOD, FHD & HD) and a Premium plan at US$16.99/mo for 1 device (+33K channels, +120K VOD, 4K, FHD & HD), with flexible 1 to 5 device configurations ordered via WhatsApp at +1 (209) 755-9199.

@@ -9,7 +9,7 @@ category: "apps-players"
 origin: "new"
 lang: "en-CA"
 datePublished: "2026-12-17"
-dateModified: "2026-12-17"
+dateModified: "2026-12-22"
 faqs:
   - q: "Does Kodi include live IPTV channels out of the box?"
     a: "No. Kodi is an empty, open-source media player with zero built-in television channels or streams. To watch live TV, you must install the official PVR IPTV Simple Client add-on and connect a valid M3U playlist and XMLTV guide URL from your IPTV provider."
@@ -18,7 +18,7 @@ faqs:
   - q: "Can I use Xtream Codes credentials directly in PVR IPTV Simple Client?"
     a: "Not natively. PVR IPTV Simple Client expects an M3U or M3U8 playlist link alongside an XMLTV EPG URL, so you should enter the M3U and XMLTV URLs supplied with your subscription rather than a standalone server host, username, and password."
   - q: "How many devices can run Kodi with a Wow IPTV subscription in Canada?"
-    a: "Kodi itself has no device limit because it is free open-source software, while your concurrent streams depend on your subscription. Wow IPTV Standard ($13.99/mo for 1 device) and Premium ($16.99/mo for 1 device) plans can be scaled across 1 to 5 devices for multi-room Canadian homes."
+    a: "Kodi itself has no device limit because it is free open-source software, while your concurrent streams depend on your subscription. Wow IPTV Standard (US$13.99/mo for 1 device) and Premium (US$16.99/mo for 1 device) plans can be scaled across 1 to 5 devices for multi-room Canadian homes."
 ---
 
 ## How Do Kodi and IPTV Work Together with PVR IPTV Simple Client?
@@ -105,8 +105,8 @@ Your Kodi setup is only as reliable as the M3U playlist and XMLTV feed behind it
 
 With **Wow IPTV**, both plans supply M3U playlist and XMLTV guide compatibility tailored to Kodi's PVR IPTV Simple Client:
 
-* **Standard Plan — $13.99/mo (1 device):** Includes **+17K channels** and **+100K VOD** titles in **FHD & HD**, ideal for a living-room Fire TV Stick, Raspberry Pi media centre, or bedroom Kodi setup.
-* **Premium Plan — $16.99/mo (1 device):** Unlocks **+33K channels** and **+120K VOD** titles in **4K, FHD & HD**, built for 4K home-theatre PCs, Nvidia Shield TVs, and sports fans demanding crisp 60 fps feeds.
+* **Standard Plan — US$13.99/mo (1 device):** Includes **+17K channels** and **+100K VOD** titles in **FHD & HD**, ideal for a living-room Fire TV Stick, Raspberry Pi media centre, or bedroom Kodi setup.
+* **Premium Plan — US$16.99/mo (1 device):** Unlocks **+33K channels** and **+120K VOD** titles in **4K, FHD & HD**, built for 4K home-theatre PCs, Nvidia Shield TVs, and sports fans demanding crisp 60 fps feeds.
 * **Flexible Multi-Device Scaling (1 to 5 devices):** Configure either Standard or Premium across **1 to 5 devices** so you can run Kodi on a downstairs projector while family members watch on tablets or smart TVs upstairs.
 
 Before committing to a full month, you can request a quick [free trial](/free-trial/) to test M3U import speed and EPG alignment directly inside Kodi. Compare package options anytime on our [pricing plans](/#pricing), check device walkthroughs in our [installation guide](/installation-guide/), or reach out on our [contact page](/contact/) and order directly via WhatsApp at **+1 (209) 755-9199**.
@@ -127,4 +127,4 @@ Not natively. PVR IPTV Simple Client expects an M3U or M3U8 playlist link alongs
 
 ### How many devices can run Kodi with a Wow IPTV subscription in Canada?
 
-Kodi itself has no device limit because it is free open-source software, while your concurrent streams depend on your subscription. Wow IPTV Standard ($13.99/mo for 1 device) and Premium ($16.99/mo for 1 device) plans can be scaled across 1 to 5 devices for multi-room Canadian homes.
+Kodi itself has no device limit because it is free open-source software, while your concurrent streams depend on your subscription. Wow IPTV Standard (US$13.99/mo for 1 device) and Premium (US$16.99/mo for 1 device) plans can be scaled across 1 to 5 devices for multi-room Canadian homes.

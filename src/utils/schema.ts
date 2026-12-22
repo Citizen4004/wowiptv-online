@@ -15,6 +15,7 @@ export function buildOrganizationSchema() {
     '@type': 'Organization',
     '@id': `${SITE.url}/#organization`,
     name: SITE.brandName,
+    legalName: SITE.legalName,
     url: `${SITE.url}/`,
     logo: {
       '@type': 'ImageObject',
@@ -50,7 +51,7 @@ export function buildWebSiteSchema() {
       '@type': 'SearchAction',
       target: {
         '@type': 'EntryPoint',
-        urlTemplate: `${SITE.url}/blog/?q={search_term_string}`,
+        urlTemplate: `${SITE.url}/blog/all-articles/?q={search_term_string}`,
       },
       'query-input': 'required name=search_term_string',
     },
@@ -112,7 +113,7 @@ export function buildBlogPostingSchema(opts: {
     dateModified: opts.dateModified,
     articleSection: opts.category,
     inLanguage: opts.lang ?? SITE.defaultLang,
-    image: opts.image ? `${SITE.url}${opts.image}` : `${SITE.url}/images/hero-devices.svg`,
+    image: opts.image ? `${SITE.url}${opts.image}` : `${SITE.url}/images/og-cover.png`,
     author: { '@id': `${SITE.url}/#organization` },
     publisher: { '@id': `${SITE.url}/#organization` },
   };
@@ -142,7 +143,7 @@ export function buildPricingServiceSchema() {
         offers.push({
           '@type': 'Offer',
           name: `${plan.name} Plan — ${row.duration} (${devices} ${unit})`,
-          price: priceStr.replace('$', ''),
+          price: priceStr.replace(/[^0-9.]/g, ''),
           priceCurrency: 'USD',
           availability: 'https://schema.org/InStock',
           description: plan.features.join(', '),

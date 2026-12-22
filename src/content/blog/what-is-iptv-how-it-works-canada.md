@@ -9,7 +9,7 @@ category: "learn-iptv"
 origin: "mirrored"
 lang: "en-CA"
 datePublished: "2026-12-17"
-dateModified: "2026-12-17"
+dateModified: "2026-12-22"
 faqs:
   - q: "What does IPTV stand for and how is it different from Netflix or Crave?"
     a: "IPTV stands for Internet Protocol Television, which delivers live TV channels and on-demand video over an internet connection rather than coaxial cable or satellite. Unlike standalone streaming apps such as Netflix or Crave that only offer curated on-demand catalogues, IPTV mirrors a full live television channel grid alongside video-on-demand libraries."
@@ -120,8 +120,8 @@ As a Canadian consumer, practical due diligence protects both your wallet and yo
 
 In 2026, traditional Canadian cable packages with sports and multi-room boxes commonly run $85 to $140+ CAD per month, while stacking four standalone SVOD apps easily tops $60 to $80 per month. By comparison, structured IPTV plans offer predictable flat-rate access across household screens:
 
-- **Wow IPTV Standard Plan:** Starts at **$13.99/mo for 1 device**, covering **+17,000 live channels** and **+100,000 VOD titles** in **FHD and HD** resolutions, scalable from **1 to 5 devices**.
-- **Wow IPTV Premium Plan:** Starts at **$16.99/mo for 1 device**, expanding access to **+33,000 live channels** and **+120,000 VOD titles** in **4K, FHD, and HD** resolutions across **1 to 5 devices**.
+- **Wow IPTV Standard Plan:** Starts at **US$13.99/mo for 1 device**, covering **+17,000 live channels** and **+100,000 VOD titles** in **FHD and HD** resolutions, scalable from **1 to 5 devices**.
+- **Wow IPTV Premium Plan:** Starts at **US$16.99/mo for 1 device**, expanding access to **+33,000 live channels** and **+120,000 VOD titles** in **4K, FHD, and HD** resolutions across **1 to 5 devices**.
 
 You can compare full device configurations on our [Wow IPTV pricing plans](/#pricing) section, or order directly and get setup help through WhatsApp at **`+1 (209) 755-9199`** via our [support and contact page](/contact/).
 

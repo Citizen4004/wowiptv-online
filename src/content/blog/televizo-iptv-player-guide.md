@@ -9,7 +9,7 @@ category: "apps-players"
 origin: "new"
 lang: "en-CA"
 datePublished: "2026-12-17"
-dateModified: "2026-12-17"
+dateModified: "2026-12-22"
 faqs:
   - q: "Does the Televizo IPTV player include any TV channels or VOD?"
     a: "No. Televizo is strictly a standalone media player with no built-in channels, playlists, or video-on-demand libraries. You must supply your own Xtream Codes login or M3U playlist URL from an active IPTV service."
@@ -78,8 +78,8 @@ For broader device tips covering Fire TV, Apple TV, and smart TVs, visit our com
 
 If you still need reliable playlist credentials to load into Televizo, Wow IPTV offers two straightforward tiers across 1 to 5 simultaneous devices:
 
-* **Standard Plan (`$13.99/mo` for 1 device):** Includes **+17K live channels** and **+100K VOD titles** in **FHD & HD** quality—plenty for everyday Canadian news, dramas, and mobile viewing.
-* **Premium Plan (`$16.99/mo` for 1 device):** Unlocks **+33K live channels** and **+120K VOD titles** in **4K, FHD & HD**, ideal for 4K living-room TVs and major live sports broadcasts.
+* **Standard Plan (`US$13.99/mo` for 1 device):** Includes **+17K live channels** and **+100K VOD titles** in **FHD & HD** quality—plenty for everyday Canadian news, dramas, and mobile viewing.
+* **Premium Plan (`US$16.99/mo` for 1 device):** Unlocks **+33K live channels** and **+120K VOD titles** in **4K, FHD & HD**, ideal for 4K living-room TVs and major live sports broadcasts.
 
 Both tiers scale cleanly from **1 to 5 devices** and are ordered directly via WhatsApp at `+1 (209) 755-9199`. You can compare device counts and plan details on our [pricing section](/#pricing).
 

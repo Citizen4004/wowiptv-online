@@ -9,12 +9,12 @@ category: "devices-setup"
 origin: "mirrored"
 lang: "en-CA"
 datePublished: "2026-12-17"
-dateModified: "2026-12-17"
+dateModified: "2026-12-22"
 faqs:
   - q: "What is the best IPTV app for a smart TV in Canada?"
     a: "On Android TV and Google TV models (Sony, TCL, Hisense), TiviMate and IPTV Smarters Pro offer the smoothest electronic programme guide (EPG) navigation and playlist caching. On Samsung Tizen and LG webOS televisions, DuplexPlay, SmartOne IPTV, and IBO Player are the most reliable options available through the built-in app stores."
   - q: "How much does an IPTV subscription cost per month in Canada?"
-    a: "Monthly IPTV plans in Canada typically range from $13.99 to $16.99 per month for a single connection. For example, Wow IPTV offers a Standard plan at $13.99/mo (1 device, +17K channels, +100K VOD in FHD and HD) and a Premium plan at $16.99/mo (1 device, +33K channels, +120K VOD in 4K, FHD, and HD), with flexible options covering 1 to 5 devices."
+    a: "Monthly IPTV plans in Canada typically range from US$13.99 to US$16.99 per month for a single connection. For example, Wow IPTV offers a Standard plan at US$13.99/mo (1 device, +17K channels, +100K VOD in FHD and HD) and a Premium plan at US$16.99/mo (1 device, +33K channels, +120K VOD in 4K, FHD, and HD), with flexible options covering 1 to 5 devices."
   - q: "Is using an IPTV player on a smart TV legal in Canada?"
     a: "IPTV player apps themselves are legal media players—much like a web browser—designed to load playlists and streams. Under Canada's Copyright Act, legality depends on whether the underlying channel feeds and content streams hold proper Canadian distribution rights."
   - q: "Can I install IPTV Smarters Pro directly on a Samsung or LG TV?"
@@ -107,8 +107,8 @@ Most IPTV subscriptions enforce a **simultaneous connection limit**, meaning a s
 
 If your household regularly watches different channels in separate rooms, compare connection tiers on our [pricing overview](/#pricing) or review more setup guides in the [devices and setup category](/category/devices-setup/). Wow IPTV offers two core tiers scalable from **1 to 5 devices**:
 
-- **Standard Plan ($13.99/mo for 1 device):** Includes **+17K live channels** and **+100K VOD titles** in **FHD & HD** quality—ideal for households streaming standard Canadian sports, news, and entertainment on everyday smart TVs.
-- **Premium Plan ($16.99/mo for 1 device):** Expands access to **+33K live channels** and **+120K VOD titles** in **4K, FHD & HD**, tailored for 4K QLED/OLED screens and households needing broader international coverage.
+- **Standard Plan (US$13.99/mo for 1 device):** Includes **+17K live channels** and **+100K VOD titles** in **FHD & HD** quality—ideal for households streaming standard Canadian sports, news, and entertainment on everyday smart TVs.
+- **Premium Plan (US$16.99/mo for 1 device):** Expands access to **+33K live channels** and **+120K VOD titles** in **4K, FHD & HD**, tailored for 4K QLED/OLED screens and households needing broader international coverage.
 
 Orders and multi-device adjustments are handled directly via WhatsApp at **+1 (209) 755-9199**, or you can reach our team anytime through the [contact page](/contact/) for device-specific recommendations.
 
@@ -120,7 +120,7 @@ On Android TV and Google TV models (Sony, TCL, Hisense), TiviMate and IPTV Smart
 
 ### How much does an IPTV subscription cost per month in Canada?
 
-Monthly IPTV plans in Canada typically range from $13.99 to $16.99 per month for a single connection. For example, Wow IPTV offers a Standard plan at $13.99/mo (1 device, +17K channels, +100K VOD in FHD and HD) and a Premium plan at $16.99/mo (1 device, +33K channels, +120K VOD in 4K, FHD, and HD), with flexible options covering 1 to 5 devices.
+Monthly IPTV plans in Canada typically range from US$13.99 to US$16.99 per month for a single connection. For example, Wow IPTV offers a Standard plan at US$13.99/mo (1 device, +17K channels, +100K VOD in FHD and HD) and a Premium plan at US$16.99/mo (1 device, +33K channels, +120K VOD in 4K, FHD, and HD), with flexible options covering 1 to 5 devices.
 
 ### Is using an IPTV player on a smart TV legal in Canada?
 

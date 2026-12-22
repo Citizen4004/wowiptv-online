@@ -9,7 +9,7 @@ category: "learn-iptv"
 origin: "mirrored"
 lang: "en-CA"
 datePublished: "2026-12-17"
-dateModified: "2026-12-17"
+dateModified: "2026-12-22"
 faqs:
   - q: "What are IPTV codes?"
     a: "IPTV codes are the login credentials issued by a streaming provider so a media player app can authenticate your account and load live channels, on-demand titles, and program guide data. They are usually delivered as an M3U playlist URL, an Xtream Codes API login (server URL, username, and password), or a registered MAC address paired with a portal URL."
@@ -140,7 +140,7 @@ Many IPTV players and set-top boxes lock adult categories or specific channel gr
 - **Reset a forgotten local app PIN:** If you created a custom parental PIN inside the player app and forgot it, go to your device's **Apps** menu, clear data (or uninstall and reinstall the player), and re-enter your Xtream Codes or M3U credentials. Because your subscription lives on the server, wiping the local app clears the forgotten PIN without losing your service.
 - **Server-side channel locks:** If a provider disabled adult or regional categories at the account level before issuing your credentials, no local app reset will reveal them—you will need to ask your provider to update your bouquet settings.
 
-For Canadian viewers looking for dependable streams without dead public links or guesswork, compare Wow IPTV's [pricing plans](/#pricing): the **Standard** plan (`$13.99/mo` for 1 device) includes +17K live channels and +100K VOD in FHD & HD, while the **Premium** plan (`$16.99/mo` for 1 device) expands to +33K live channels and +120K VOD in 4K, FHD & HD—both scaling from 1 to 5 devices and activated directly via WhatsApp at `+1 (209) 755-9199` (or reach us through our [contact page](/contact/)).
+For Canadian viewers looking for dependable streams without dead public links or guesswork, compare Wow IPTV's [pricing plans](/#pricing): the **Standard** plan (`US$13.99/mo` for 1 device) includes +17K live channels and +100K VOD in FHD & HD, while the **Premium** plan (`US$16.99/mo` for 1 device) expands to +33K live channels and +120K VOD in 4K, FHD & HD—both scaling from 1 to 5 devices and activated directly via WhatsApp at `+1 (209) 755-9199` (or reach us through our [contact page](/contact/)).
 
 ## Frequently Asked Questions
 

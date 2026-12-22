@@ -9,7 +9,7 @@ category: "sports-channels"
 origin: "new"
 lang: "en-CA"
 datePublished: "2026-12-17"
-dateModified: "2026-12-17"
+dateModified: "2026-12-22"
 faqs:
   - q: "Which Canadian local channels should be in a complete IPTV Canada channel list?"
     a: "A complete Canadian IPTV directory should carry regional feeds for CBC, CTV, Global, Citytv, and Ici Radio-Canada Télé, alongside public-interest networks such as APTN and CPAC, provincial educational stations like TVO, and major US border affiliates (ABC, CBS, NBC, FOX, and PBS)."
@@ -18,7 +18,7 @@ faqs:
   - q: "Are French-language Quebec channels included in Canadian IPTV categories?"
     a: "Yes. Quality Canadian IPTV directories include a dedicated French-language category featuring Ici Radio-Canada Télé, TVA, Noovo, Télé-Québec, RDI, LCN, RDS, RDS2, and TVA Sports for viewers in Quebec, Eastern Ontario, and New Brunswick."
   - q: "What is the difference between Wow IPTV Standard and Premium channel lineups?"
-    a: "Wow IPTV Standard costs $13.99/mo for 1 device with +17K live channels and +100K VOD titles in FHD and HD, while Wow IPTV Premium costs $16.99/mo for 1 device with +33K live channels and +120K VOD titles in 4K, FHD, and HD, both supporting 1 to 5 devices via WhatsApp at +1 (209) 755-9199."
+    a: "Wow IPTV Standard costs US$13.99/mo for 1 device with +17K live channels and +100K VOD titles in FHD and HD, while Wow IPTV Premium costs US$16.99/mo for 1 device with +33K live channels and +120K VOD titles in 4K, FHD, and HD, both supporting 1 to 5 devices via WhatsApp at +1 (209) 755-9199."
 ---
 
 ## What Channels Are Included in a Complete IPTV Canada Channel List?
@@ -96,11 +96,11 @@ Follow this five-step audit and organization checklist:
 
 ## How Does Wow IPTV's Canadian Channel Lineup Compare to Cable?
 
-Wow IPTV replaces multi-tier cable contracts and hardware rental fees with two flat-rate plans—Standard at `$13.99/mo` and Premium at `$16.99/mo` for 1 device—delivering comprehensive Canadian, US, and international live TV plus on-demand libraries. Households can scale from 1 to 5 devices and arrange activation directly through WhatsApp at `+1 (209) 755-9199`.
+Wow IPTV replaces multi-tier cable contracts and hardware rental fees with two flat-rate plans—Standard at `US$13.99/mo` and Premium at `US$16.99/mo` for 1 device—delivering comprehensive Canadian, US, and international live TV plus on-demand libraries. Households can scale from 1 to 5 devices and arrange activation directly through WhatsApp at `+1 (209) 755-9199`.
 
 | Feature | Traditional Canadian Cable + Sports & French Packs | Wow IPTV Standard | Wow IPTV Premium |
 | :--- | :--- | :--- | :--- |
-| **Starting Monthly Price (1 Device)** | Often $95–$140+/mo with boxes & theme packs | **$13.99/mo** | **$16.99/mo** |
+| **Starting Monthly Price (1 Device)** | Often $95–$140+/mo with boxes & theme packs | **US$13.99/mo** | **US$16.99/mo** |
 | **Live Channel Directory** | 150–300 tier-locked channels | **+17,000 live channels** | **+33,000 live channels** |
 | **On-Demand Library (VOD)** | Limited network catch-up & rentals | **+100,000 movies & series** | **+120,000 movies & series** |
 | **Video Resolution Tiers** | 720p / 1080i (4K packages cost extra) | **FHD & HD** | **4K, FHD & HD** |
@@ -125,4 +125,4 @@ Yes. Quality Canadian IPTV directories include a dedicated French-language categ
 
 ### What is the difference between Wow IPTV Standard and Premium channel lineups?
 
-Wow IPTV Standard costs $13.99/mo for 1 device with +17K live channels and +100K VOD titles in FHD and HD, while Wow IPTV Premium costs $16.99/mo for 1 device with +33K live channels and +120K VOD titles in 4K, FHD, and HD, both supporting 1 to 5 devices via WhatsApp at +1 (209) 755-9199.
+Wow IPTV Standard costs US$13.99/mo for 1 device with +17K live channels and +100K VOD titles in FHD and HD, while Wow IPTV Premium costs US$16.99/mo for 1 device with +33K live channels and +120K VOD titles in 4K, FHD, and HD, both supporting 1 to 5 devices via WhatsApp at +1 (209) 755-9199.

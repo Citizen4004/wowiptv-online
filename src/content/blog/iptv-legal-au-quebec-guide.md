@@ -9,7 +9,7 @@ category: "iptv-quebec"
 origin: "new"
 lang: "fr-CA"
 datePublished: "2026-12-17"
-dateModified: "2026-12-17"
+dateModified: "2026-12-22"
 faqs:
   - q: "La technologie IPTV est-elle légale au Québec et au Canada ?"
     a: "Oui, la technologie IPTV (télévision par protocole Internet) est parfaitement légale au Québec et dans tout le Canada. Ce protocole sert simplement à acheminer des flux vidéo par Internet et est utilisé par les grands télécommunicateurs canadiens. C'est uniquement la diffusion ou la retransmission d'œuvres protégées sans l'autorisation des titulaires de droits qui contrevient à la Loi sur le droit d'auteur."
@@ -70,7 +70,7 @@ Du côté des options officielles accessibles au Québec, plusieurs plateformes 
 * **Télévision québécoise et contenu francophone gratuit** : [ICI TOU.TV](https://ici.tou.tv/) (Radio-Canada), TVA+ et Télé-Québec offrent gratuitement une grande partie de leurs émissions en direct et en rattrapage, avec des volets payants abordables pour les catalogues élargis.
 * **Sports professionnels en direct** : [RDS](https://www.rds.ca/) (via RDS Direct) et TVA Sports Direct permettent de suivre le hockey de la LNH, la NFL, la MLS et le tennis en toute légalité sans abonnement complet au câble, complétés par Sportsnet ou TSN selon les ligues suivies.
 * **Télévision IP des télécommunicateurs** : des offres comme Bell Télé Fibe, Vidéotron Helix et TELUS Optik TV reposent sur une infrastructure IP gérée et entièrement licenciée au Canada.
-* **Comparaison de modèles de service et transparence** : lorsque vous comparez des solutions de lecteurs et d'accès compatibles avec vos écrans, exigez la même clarté sur le nombre de connexions simultanées, la résolution vidéo réelle et l'accompagnement technique. À titre de repère sur les paliers transparents du marché, Wow IPTV propose un forfait **Standard** à 13,99 $/mois pour 1 appareil (+17 000 chaînes, +100 000 titres VOD en FHD et HD) et un forfait **Premium** à 16,99 $/mois pour 1 appareil (+33 000 chaînes, +120 000 titres VOD en 4K, FHD et HD), configurables de 1 à 5 appareils, avec commande directe via WhatsApp au `+1 (209) 755-9199`. Peu importe le lecteur ou le service choisi, il demeure de votre responsabilité de vérifier que les contenus consultés respectent les droits d'auteur applicables au Canada.
+* **Comparaison de modèles de service et transparence** : lorsque vous comparez des solutions de lecteurs et d'accès compatibles avec vos écrans, exigez la même clarté sur le nombre de connexions simultanées, la résolution vidéo réelle et l'accompagnement technique. À titre de repère sur les paliers transparents du marché, Wow IPTV propose un forfait **Standard** à 13,99 $ US/mois pour 1 appareil (+17 000 chaînes, +100 000 titres VOD en FHD et HD) et un forfait **Premium** à 16,99 $ US/mois pour 1 appareil (+33 000 chaînes, +120 000 titres VOD en 4K, FHD et HD), configurables de 1 à 5 appareils, avec commande directe via WhatsApp au `+1 (209) 755-9199`. Peu importe le lecteur ou le service choisi, il demeure de votre responsabilité de vérifier que les contenus consultés respectent les droits d'auteur applicables au Canada.
 
 À l'opposé, recourir à des vendeurs clandestins de boîtiers Android modifiés ou d'abonnements non autorisés comporte trois risques majeurs souvent sous-estimés :
 

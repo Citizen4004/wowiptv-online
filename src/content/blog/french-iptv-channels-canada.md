@@ -9,7 +9,7 @@ category: "sports-channels"
 origin: "mirrored"
 lang: "en-CA"
 datePublished: "2026-12-17"
-dateModified: "2026-12-17"
+dateModified: "2026-12-22"
 faqs:
   - q: "Can I get Canadian French channels on IPTV anywhere in Canada?"
     a: "Yes. IPTV delivers channels over your home internet connection rather than regional cable footprints, so viewers in Ontario, New Brunswick, Western Canada, and Quebec can access national networks like Ici Radio-Canada Télé, TVA, Noovo, RDS, and TFO on any compatible streaming device."
@@ -108,8 +108,8 @@ If you are setting up a bilingual household across one or more screens, follow o
 
 When comparing subscription tiers on [Wow IPTV pricing](/#pricing), the difference comes down to channel catalogue size, VOD volume, and 4K support:
 
-- **Wow IPTV Standard ($13.99/mo for 1 device):** Includes **+17,000 live channels** and **+100,000 VOD titles** in **FHD and HD**, available for **1 to 5 devices**—well suited to 1080p TVs, French Canadian news, RDS/TVA Sports, and everyday family viewing.
-- **Wow IPTV Premium ($16.99/mo for 1 device):** Expands access to **+33,000 live channels** and **+120,000 VOD titles** with **4K, FHD, and HD** support across **1 to 5 devices**, ideal for 4K living-room setups and households wanting deeper international French and VOD options.
+- **Wow IPTV Standard (US$13.99/mo for 1 device):** Includes **+17,000 live channels** and **+100,000 VOD titles** in **FHD and HD**, available for **1 to 5 devices**—well suited to 1080p TVs, French Canadian news, RDS/TVA Sports, and everyday family viewing.
+- **Wow IPTV Premium (US$16.99/mo for 1 device):** Expands access to **+33,000 live channels** and **+120,000 VOD titles** with **4K, FHD, and HD** support across **1 to 5 devices**, ideal for 4K living-room setups and households wanting deeper international French and VOD options.
 
 Both plans can be tested beforehand and ordered directly via WhatsApp at `+1 (209) 755-9199`, letting you verify Quebec EPG accuracy, VFQ VOD tags, and peak-hour RDS stability on your own hardware before committing.
 

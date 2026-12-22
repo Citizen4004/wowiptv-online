@@ -9,7 +9,9 @@ category: "iptv-by-city"
 origin: "new"
 lang: "en-CA"
 datePublished: "2026-12-17"
-dateModified: "2026-12-17"
+dateModified: "2026-12-22"
+noIndex: true
+mergedInto: "iptv-ontario-province-guide"
 faqs:
   - q: "Is IPTV legal to use in Guelph and Ontario?"
     a: "Yes. IPTV is simply a method of delivering television over an internet connection, and it is legal in Guelph and across Canada when used with legitimate apps and services that comply with Canadian broadcasting and copyright laws. Avoid unverified pirated streams and test any provider responsibly."

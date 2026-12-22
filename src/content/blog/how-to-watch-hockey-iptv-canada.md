@@ -9,7 +9,7 @@ category: "sports-channels"
 origin: "mirrored"
 lang: "en-CA"
 datePublished: "2026-12-17"
-dateModified: "2026-12-17"
+dateModified: "2026-12-22"
 faqs:
   - q: "Can you watch hockey on IPTV in Canada?"
     a: "Yes. IPTV players running on Fire TV, Apple TV, Android TV, or Smart TVs can stream live Canadian and US hockey channels in HD, 1080p60, or 4K provided your home internet meets Canada's 50/10 Mbps broadband baseline and your streaming box uses wired Ethernet or clean 5 GHz Wi-Fi."
@@ -110,7 +110,7 @@ Work through these recovery steps in order from fastest to deepest:
 4. **Force-stop and clear app cache at intermission (30 seconds):** Long-running streams can fill memory on budget sticks; clearing the player cache (never "Clear Data", which wipes your playlist) frees RAM before overtime.
 5. **Check for ISP evening throttling:** If wired Ethernet still buffers every Saturday at `8:30 p.m.` while daytime streams play cleanly, test a nearby Canadian VPN endpoint (Toronto, Montreal, or Vancouver) to see whether your ISP's evening peering is congested.
 
-If your hardware and home network are already dialled in and you want a reliable feed built for high-motion sports, Wow IPTV offers **Standard** (`$13.99/mo` for 1 device, `+17K` channels, `+100K` VOD in FHD & HD) and **Premium** (`$16.99/mo` for 1 device, `+33K` channels, `+120K` VOD in 4K, FHD & HD) across 1 to 5 devices—compare tiers on our [pricing plans](/#pricing), browse more setup tips in our [sports channels hub](/category/sports-channels/), or message us directly on WhatsApp at **+1 (209) 755-9199** to get set up before the next puck drop.
+If your hardware and home network are already dialled in and you want a reliable feed built for high-motion sports, Wow IPTV offers **Standard** (`US$13.99/mo` for 1 device, `+17K` channels, `+100K` VOD in FHD & HD) and **Premium** (`US$16.99/mo` for 1 device, `+33K` channels, `+120K` VOD in 4K, FHD & HD) across 1 to 5 devices—compare tiers on our [pricing plans](/#pricing), browse more setup tips in our [sports channels hub](/category/sports-channels/), or message us directly on WhatsApp at **+1 (209) 755-9199** to get set up before the next puck drop.
 
 ## Frequently Asked Questions
 

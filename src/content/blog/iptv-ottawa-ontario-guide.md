@@ -9,7 +9,7 @@ category: "iptv-by-city"
 origin: "new"
 lang: "en-CA"
 datePublished: "2026-12-17"
-dateModified: "2026-12-17"
+dateModified: "2026-12-22"
 faqs:
   - q: "Is IPTV legal to use in Ottawa and Ontario?"
     a: "Yes. IPTV as a streaming protocol is legal in Ottawa and across Canada, provided you use legitimate applications and services that operate within Canadian copyright and broadcasting rules. Avoid unverified pirated streams and always test services responsibly."
@@ -93,8 +93,8 @@ For most Ottawa homes, these hardware and playlist habits pay off immediately:
 
 When comparing [Wow IPTV plans and pricing](/#pricing), choose based on screen resolution and simultaneous devices:
 
-- **Wow IPTV Standard ($13.99/mo for 1 device):** Includes **+17,000 live channels** and **+100,000 VOD titles** in **FHD and HD**, available from **1 to 5 devices**. It is a strong fit for 1080p televisions, Ottawa/Gatineau local broadcasts, and 60 fps TSN and RDS hockey.
-- **Wow IPTV Premium ($16.99/mo for 1 device):** Expands access to **+33,000 live channels** and **+120,000 VOD titles** in **4K, FHD, and HD** across **1 to 5 devices**, suited to 4K living-room displays and bilingual households wanting broader international channels and VOD depth.
+- **Wow IPTV Standard (US$13.99/mo for 1 device):** Includes **+17,000 live channels** and **+100,000 VOD titles** in **FHD and HD**, available from **1 to 5 devices**. It is a strong fit for 1080p televisions, Ottawa/Gatineau local broadcasts, and 60 fps TSN and RDS hockey.
+- **Wow IPTV Premium (US$16.99/mo for 1 device):** Expands access to **+33,000 live channels** and **+120,000 VOD titles** in **4K, FHD, and HD** across **1 to 5 devices**, suited to 4K living-room displays and bilingual households wanting broader international channels and VOD depth.
 
 Both tiers can be verified first with a [free trial](/free-trial/) and ordered directly via WhatsApp at `+1 (209) 755-9199`, making it straightforward to test Ottawa English/French channel availability and evening stability on your own ISP before subscribing.
 

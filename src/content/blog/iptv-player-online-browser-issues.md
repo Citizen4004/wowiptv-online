@@ -9,7 +9,7 @@ category: "fix-iptv-problems"
 origin: "new"
 lang: "en-CA"
 datePublished: "2026-12-17"
-dateModified: "2026-12-17"
+dateModified: "2026-12-22"
 faqs:
   - q: "Why does my IPTV player online show a CORS policy error?"
     a: "A Cross-Origin Resource Sharing (CORS) error appears when the web player you loaded runs on one domain while your playlist (.m3u8) or video segments (.ts or .m4s) sit on a separate server that does not send the Access-Control-Allow-Origin HTTP header. Because browsers enforce this rule on the server response, you cannot fix a missing server CORS header from inside the browser alone—you either need a first-party web portal hosted by your provider or a native player such as VLC."
@@ -100,8 +100,8 @@ For Windows and macOS users, [VLC media player](https://www.videolan.org/vlc/) f
 
 When pairing a clean player with Wow IPTV, matching your plan to the screens you actually use keeps multi-device streaming simple:
 
-* **Standard Plan (`$13.99/mo` for 1 device):** Includes **+17,000 live channels** and **+100,000 VOD titles** in **FHD and HD**—well suited to laptops, browser fallback viewing, and everyday HD televisions.
-* **Premium Plan (`$16.99/mo` for 1 device):** Includes **+33,000 live channels** and **+120,000 VOD titles** in **4K, FHD, and HD**, ideal when you want native 4K HEVC sports and movies on a dedicated TV or desktop app.
+* **Standard Plan (`US$13.99/mo` for 1 device):** Includes **+17,000 live channels** and **+100,000 VOD titles** in **FHD and HD**—well suited to laptops, browser fallback viewing, and everyday HD televisions.
+* **Premium Plan (`US$16.99/mo` for 1 device):** Includes **+33,000 live channels** and **+120,000 VOD titles** in **4K, FHD, and HD**, ideal when you want native 4K HEVC sports and movies on a dedicated TV or desktop app.
 * **Multi-device flexibility (1 to 5 devices):** You can scale from 1 to 5 simultaneous connections so a family member can watch on the living-room TV while you keep a stream open on your laptop.
 
 Want to test how your connection and preferred player handle Canadian sports, news, and on-demand titles before committing? You can request a [free trial](/free-trial/), review full multi-device tiers on our [pricing section](/#pricing), or reach our team directly via [our contact page](/contact/) or WhatsApp at `+1 (209) 755-9199` for plan orders and setup guidance.

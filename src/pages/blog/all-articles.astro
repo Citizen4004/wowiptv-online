@@ -5,7 +5,7 @@ import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import { CATEGORIES, getTrialWhatsAppUrl } from '../../data/site';
 import { buildBreadcrumbSchema, buildWebPageSchema } from '../../utils/schema';
 
-const posts = await getCollection('blog');
+const posts = (await getCollection('blog')).filter((p) => !p.data.noIndex);
 
 const title = 'All IPTV Canada Blog Articles & Full Archive | Wow IPTV';
 const description =

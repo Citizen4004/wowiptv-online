@@ -14,7 +14,7 @@ const takeaway =
 const audience =
   'Designed for Canadian viewers researching IPTV legality, hardware, player apps, and ISP troubleshooting before or after subscribing.';
 
-const posts = await getCollection('blog');
+const posts = (await getCollection('blog')).filter((p) => !p.data.noIndex);
 const countsByCategory = new Map<string, number>();
 for (const p of posts) {
   countsByCategory.set(p.data.category, (countsByCategory.get(p.data.category) ?? 0) + 1);
@@ -114,3 +114,11 @@ const waTrial = getTrialWhatsAppUrl();
     </div>
   </section>
 </BaseLayout>
+
+<script>
+  const params = new URLSearchParams(window.location.search);
+  const q = params.get('q');
+  if (q && q.trim()) {
+    window.location.replace(`/blog/all-articles/?q=${encodeURIComponent(q.trim())}`);
+  }
+</script>

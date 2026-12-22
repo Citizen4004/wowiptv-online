@@ -9,7 +9,7 @@ category: "apps-players"
 origin: "new"
 lang: "en-CA"
 datePublished: "2026-12-17"
-dateModified: "2026-12-17"
+dateModified: "2026-12-22"
 faqs:
   - q: "Does the UHF IPTV player include live Canadian TV channels or VOD?"
     a: "No. UHF is strictly an empty media player with no built-in channels, playlists, or on-demand libraries. You must add your own M3U8 link, Xtream Codes credentials, or local media server such as Plex, Jellyfin, or Emby before anything plays."
@@ -18,7 +18,7 @@ faqs:
   - q: "Can I use UHF Multi-View with a 1-device IPTV subscription?"
     a: "Each simultaneous channel window in Multi-View generally opens its own active stream connection to your IPTV provider. If you plan to watch two to four games side by side, choose a multi-device subscription configured for 2 to 5 devices so streams do not drop."
   - q: "How much does a compatible IPTV plan cost for UHF in Canada?"
-    a: "Player upgrades in the App Store are separate from your stream subscription. For example, Wow IPTV offers Standard ($13.99/mo for 1 device, +17K channels, +100K VOD in FHD & HD) and Premium ($16.99/mo for 1 device, +33K channels, +120K VOD in 4K, FHD & HD), scalable across 1 to 5 devices via WhatsApp at +1 (209) 755-9199."
+    a: "Player upgrades in the App Store are separate from your stream subscription. For example, Wow IPTV offers Standard (US$13.99/mo for 1 device, +17K channels, +100K VOD in FHD & HD) and Premium (US$16.99/mo for 1 device, +33K channels, +120K VOD in 4K, FHD & HD), scalable across 1 to 5 devices via WhatsApp at +1 (209) 755-9199."
 ---
 
 ## What Is the UHF IPTV Player and Why Do Canadian Apple Users Prefer It?
@@ -97,7 +97,7 @@ Use these practical Canadian tuning tips before puck drop:
 * **Count your connections when using Multi-View:** Opening two, three, or four live channels in UHF Multi-View typically uses one active stream slot per window. If two family members watch in separate rooms while one television runs Multi-View, make sure your IPTV plan covers enough concurrent devices.
 * **Prioritize Ethernet on Apple TV 4K:** On the Apple TV 4K (Wi-Fi + Ethernet model), plug in a Cat6 cable directly to your Bell, Rogers, Telus, or Videotron gateway—or place your 5 GHz / Wi-Fi 6 node within clear line of sight—to maintain stable throughput for 4K HDR streams.
 * **Use UHF's built-in VPN client if evening routing slows down:** If your ISP shapes high-bandwidth video traffic between 7:00 p.m. and 11:00 p.m. local time, configuring WireGuard inside UHF keeps encrypted routing fast without slowing down other household devices.
-* **Match your plan tier to Apple TV 4K capabilities:** With **Wow IPTV**, the **Standard** plan (**$13.99/mo** for 1 device) includes **+17K channels** and **+100K VOD** in **FHD & HD**, while the **Premium** plan (**$16.99/mo** for 1 device) steps up to **+33K channels** and **+120K VOD** in **4K, FHD & HD**—making Premium the natural match for Apple TV 4K screens and Multi-View setups.
+* **Match your plan tier to Apple TV 4K capabilities:** With **Wow IPTV**, the **Standard** plan (**US$13.99/mo** for 1 device) includes **+17K channels** and **+100K VOD** in **FHD & HD**, while the **Premium** plan (**US$16.99/mo** for 1 device) steps up to **+33K channels** and **+120K VOD** in **4K, FHD & HD**—making Premium the natural match for Apple TV 4K screens and Multi-View setups.
 * **Scale across 1 to 5 devices and test first:** Both Standard and Premium packages can be configured for **1 to 5 devices** depending on your household size. You can request a quick test on our [free trial](/free-trial/) page, compare full packages under [pricing plans](/#pricing), reach out via our [contact page](/contact/), or order directly through WhatsApp at **+1 (209) 755-9199**.
 
 ## Frequently Asked Questions
@@ -116,4 +116,4 @@ Each simultaneous channel window in Multi-View generally opens its own active st
 
 ### How much does a compatible IPTV plan cost for UHF in Canada?
 
-Player upgrades in the App Store are separate from your stream subscription. For example, Wow IPTV offers Standard ($13.99/mo for 1 device, +17K channels, +100K VOD in FHD & HD) and Premium ($16.99/mo for 1 device, +33K channels, +120K VOD in 4K, FHD & HD), scalable across 1 to 5 devices via WhatsApp at +1 (209) 755-9199.
+Player upgrades in the App Store are separate from your stream subscription. For example, Wow IPTV offers Standard (US$13.99/mo for 1 device, +17K channels, +100K VOD in FHD & HD) and Premium (US$16.99/mo for 1 device, +33K channels, +120K VOD in 4K, FHD & HD), scalable across 1 to 5 devices via WhatsApp at +1 (209) 755-9199.

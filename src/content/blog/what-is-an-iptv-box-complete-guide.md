@@ -9,7 +9,7 @@ category: "devices-setup"
 origin: "mirrored"
 lang: "en-CA"
 datePublished: "2026-12-17"
-dateModified: "2026-12-17"
+dateModified: "2026-12-22"
 faqs:
   - q: "Is an IPTV box legal to own and use in Canada?"
     a: "Yes. Owning and using an IPTV box or streaming media player is completely legal in Canada because the hardware itself is neutral; legality depends on whether the streaming service holds proper broadcasting or copyright licences under Canada's Copyright Act."
@@ -118,8 +118,8 @@ Canadian media regulations split cleanly between broadcast oversight and copyrig
 As a consumer, stick with transparent, reputable services, avoid "fully loaded" boxes pre-stuffed with sketchy third-party piracy repositories that pose both legal and malware risks, and verify that any subscription tier matches your household's needs.
 
 For households comparing transparent service options across 1 to 5 devices, Wow IPTV offers two clear plans ordered directly via WhatsApp (`+1 (209) 755-9199`):
-- **Standard Plan ($13.99/mo for 1 device):** Includes +17K live channels and +100K VOD titles in FHD & HD.
-- **Premium Plan ($16.99/mo for 1 device):** Includes +33K live channels and +120K VOD titles with 4K, FHD & HD support.
+- **Standard Plan (US$13.99/mo for 1 device):** Includes +17K live channels and +100K VOD titles in FHD & HD.
+- **Premium Plan (US$16.99/mo for 1 device):** Includes +33K live channels and +120K VOD titles with 4K, FHD & HD support.
 
 ## How Do You Set Up an IPTV Box for the First Time?
 

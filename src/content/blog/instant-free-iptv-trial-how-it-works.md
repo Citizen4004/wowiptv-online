@@ -9,7 +9,7 @@ category: "pricing-plans"
 origin: "new"
 lang: "en-CA"
 datePublished: "2026-12-17"
-dateModified: "2026-12-17"
+dateModified: "2026-12-22"
 faqs:
   - q: "How fast does an instant free IPTV trial activate on WhatsApp?"
     a: "Most WhatsApp-provisioned trials deliver temporary Xtream Codes or M3U credentials within a few minutes during support hours. Once you enter the server URL, username, and password into your player app, live channels and the Electronic Program Guide load immediately."
@@ -18,7 +18,7 @@ faqs:
   - q: "What internet speed do Canadians need to test a 4K IPTV trial?"
     a: "The Government of Canada's universal broadband target is 50 Mbps download and 10 Mbps upload. A single 1080p stream needs roughly 15 to 25 Mbps, whereas multi-room households testing 4K sports feeds should aim for an unlimited 50 to 150 Mbps connection."
   - q: "What happens when a Wow IPTV free trial ends?"
-    a: "Temporary trial credentials expire automatically without charging your card. If playback meets your expectations, you can activate a Standard plan ($13.99/mo for 1 device, +17K channels, +100K VOD) or Premium plan ($16.99/mo for 1 device, +33K channels, +120K VOD) for 1 to 5 devices via WhatsApp at +1 (209) 755-9199."
+    a: "Temporary trial credentials expire automatically without charging your card. If playback meets your expectations, you can activate a Standard plan (US$13.99/mo for 1 device, +17K channels, +100K VOD) or Premium plan (US$16.99/mo for 1 device, +33K channels, +120K VOD) for 1 to 5 devices via WhatsApp at +1 (209) 755-9199."
 ---
 
 ## How Does an Instant Free IPTV Trial Work via WhatsApp?
@@ -75,7 +75,7 @@ Choosing between tiers comes down to channel depth, Video on Demand library size
 
 | Plan Feature | Wow IPTV Standard | Wow IPTV Premium |
 | :--- | :--- | :--- |
-| **Starting Price (1 Device)** | `$13.99/mo` | `$16.99/mo` |
+| **Starting Price (1 Device)** | `US$13.99/mo` | `US$16.99/mo` |
 | **Live TV Channels** | `+17,000` live channels | `+33,000` live channels |
 | **On-Demand Library (VOD)** | `+100,000` movies & series | `+120,000` movies & series |
 | **Supported Video Quality** | FHD & HD | 4K, FHD & HD |
@@ -112,4 +112,4 @@ The Government of Canada's universal broadband target is 50 Mbps download and 10
 
 ### What happens when a Wow IPTV free trial ends?
 
-Temporary trial credentials expire automatically without charging your card. If playback meets your expectations, you can activate a Standard plan ($13.99/mo for 1 device, +17K channels, +100K VOD) or Premium plan ($16.99/mo for 1 device, +33K channels, +120K VOD) for 1 to 5 devices via WhatsApp at +1 (209) 755-9199.
+Temporary trial credentials expire automatically without charging your card. If playback meets your expectations, you can activate a Standard plan (US$13.99/mo for 1 device, +17K channels, +100K VOD) or Premium plan (US$16.99/mo for 1 device, +33K channels, +120K VOD) for 1 to 5 devices via WhatsApp at +1 (209) 755-9199.

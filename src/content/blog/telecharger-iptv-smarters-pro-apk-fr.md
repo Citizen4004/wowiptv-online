@@ -9,7 +9,7 @@ category: "iptv-quebec"
 origin: "new"
 lang: "fr-CA"
 datePublished: "2026-12-17"
-dateModified: "2026-12-17"
+dateModified: "2026-12-22"
 faqs:
   - q: "Où télécharger le fichier APK officiel d'IPTV Smarters Pro sans virus ?"
     a: "La façon la plus sûre consiste à passer d'abord par le Google Play Store s'il est offert sur votre appareil, ou à récupérer le fichier APK directement depuis le site officiel du développeur (iptvsmarters.com) via Downloader ou votre navigateur. Évitez les sites miroirs anonymes et les versions dites « modées » ou débloquées qui contiennent souvent des logiciels publicitaires."
@@ -88,7 +88,7 @@ Remplissez ensuite les quatre champs fournis par votre service IPTV :
 
 Après l'ajout de l'utilisateur, ouvrez **Paramètres** (icône d'engrenage en haut à droite) dans IPTV Smarters Pro pour adapter trois réglages clés au contexte québécois. D'abord, passez **Format de diffusion** sur `MPEGTS (.ts)` pour les chaînes en direct (ou `HLS (.m3u8)` si votre fournisseur ou votre routeur tolère mieux les segments adaptatifs). Ensuite, sous **Paramètres du lecteur**, activez le **Décodeur matériel (Hardware Decoder)** sur Firestick 4K et boîtiers récents afin de soulager le processeur lors des diffusions 1080p et 4K. Enfin, vérifiez le **Décalage horaire EPG** pour que l'horaire des émissions s'affiche correctement à l'heure de l'Est (HE / UTC-5 ou UTC-4 selon la saison).
 
-La fluidité finale dépend toujours autant de la capacité des serveurs aux heures de pointe que du lecteur lui-même. Si vous cherchez un service compatible Xtream Codes conçu pour le public canadien, vous pouvez comparer [nos forfaits et tarifs Wow IPTV](/#pricing) : l'offre **Standard** débute à **13,99 $/mois** pour 1 appareil (+17 000 chaînes et +100 000 titres VOD en FHD et HD), et l'offre **Premium** à **16,99 $/mois** pour 1 appareil (+33 000 chaînes et +120 000 titres VOD en 4K, FHD et HD), toutes deux configurables de **1 à 5 appareils simultanés**. Vous pouvez également demander un [essai gratuit](/free-trial/) ou passer commande et obtenir de l'aide de configuration directement par WhatsApp au `+1 (209) 755-9199`, ou consulter [notre page de contact](/contact/).
+La fluidité finale dépend toujours autant de la capacité des serveurs aux heures de pointe que du lecteur lui-même. Si vous cherchez un service compatible Xtream Codes conçu pour le public canadien, vous pouvez comparer [nos forfaits et tarifs Wow IPTV](/#pricing) : l'offre **Standard** débute à **13,99 $ US/mois** pour 1 appareil (+17 000 chaînes et +100 000 titres VOD en FHD et HD), et l'offre **Premium** à **16,99 $ US/mois** pour 1 appareil (+33 000 chaînes et +120 000 titres VOD en 4K, FHD et HD), toutes deux configurables de **1 à 5 appareils simultanés**. Vous pouvez également demander un [essai gratuit](/free-trial/) ou passer commande et obtenir de l'aide de configuration directement par WhatsApp au `+1 (209) 755-9199`, ou consulter [notre page de contact](/contact/).
 
 ## Questions fréquentes
 

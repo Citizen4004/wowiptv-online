@@ -29,7 +29,7 @@ export const CATEGORY_HUB_GUIDES: Record<string, CategoryHubGuide> = {
   'best-iptv-canada': {
     overviewHeading: 'How Should Canadians Compare IPTV Providers Before Subscribing?',
     overviewAnswer:
-      'Start by testing peak-evening stability during live NHL or NBA games on a 24-hour free trial, verifying clear multi-device pricing (1 to 5 simultaneous screens), and confirming player compatibility (M3U, Xtream Codes, and MAG). Wow IPTV separates its Standard plan (+17K channels, FHD/HD, from $13.99 USD) from its Premium plan (+33K channels, 4K/FHD/HD, from $16.99 USD) so households only pay for the tier and screen count they use.',
+      'Start by testing peak-evening stability during live NHL or NBA games on a 24-hour free trial, verifying clear multi-device pricing (1 to 5 simultaneous screens), and confirming player compatibility (M3U, Xtream Codes, and MAG). Wow IPTV separates its Standard plan (+17K channels, FHD/HD, from US$13.99) from its Premium plan (+33K channels, 4K/FHD/HD, from US$16.99) so households only pay for the tier and screen count they use.',
     tableHeading: 'Canadian IPTV Evaluation Checklist: What Separates Reliable Plans From Thin Ones?',
     tableIntro:
       'Use these concrete benchmarks when evaluating any Canadian IPTV subscription instead of relying on anonymous reseller claims.',
@@ -50,7 +50,7 @@ export const CATEGORY_HUB_GUIDES: Record<string, CategoryHubGuide> = {
     faqs: [
       {
         q: 'What is the main difference between Wow IPTV Standard and Premium plans?',
-        a: 'Standard includes +17K worldwide channels and +100K movies and TV shows in FHD & HD (from $13.99 USD for 1 month / 1 device), while Premium expands the lineup to +33K channels and +120K VOD titles with 4K UHD streams (from $16.99 USD).',
+        a: 'Standard includes +17K worldwide channels and +100K movies and TV shows in FHD & HD (from US$13.99 for 1 month / 1 device), while Premium expands the lineup to +33K channels and +120K VOD titles with 4K UHD streams (from US$16.99).',
       },
       {
         q: 'Can I test Wow IPTV on my Canadian ISP before paying for 6 or 12 months?',
@@ -66,16 +66,16 @@ export const CATEGORY_HUB_GUIDES: Record<string, CategoryHubGuide> = {
   'pricing-plans': {
     overviewHeading: 'How Does IPTV Subscription Pricing Work in Canada?',
     overviewAnswer:
-      'Most IPTV providers price subscriptions by two variables: service tier (channel volume and 4K access) and simultaneous device count (1 to 5 screens), with steep per-month discounts on 3-month, 6-month, and 12-month terms. At Wow IPTV, 1-device Standard drops from $13.99 for 1 month to $5.42/mo on a 12-month term ($64.99), while 1-device Premium drops from $16.99 to $6.67/mo ($79.99).',
+      'Most IPTV providers price subscriptions by two variables: service tier (channel volume and 4K access) and simultaneous device count (1 to 5 screens), with steep per-month discounts on 3-month, 6-month, and 12-month terms. At Wow IPTV, 1-device Standard drops from US$13.99 for 1 month to US$5.42/mo on a 12-month term (US$64.99), while 1-device Premium drops from US$16.99 to US$6.67/mo (US$79.99).',
     tableHeading: 'Standard vs. Premium 1-Device Pricing & Savings Breakdown',
     tableIntro:
       'Both plans include instant activation, free updates, AntiFreeze Technology, EPG TV guide, M3U & MAG format support, and 99% uptime servers.',
     tableHeaders: ['Billing Duration', 'Standard (1 Device)', 'Premium 4K (1 Device)', 'Effective Discount'],
     tableRows: [
-      ['1 Month', '$13.99 USD', '$16.99 USD', 'Starting tier'],
-      ['3 Months', '$28.99 USD ($9.66/mo)', '$34.99 USD ($11.66/mo)', 'Save 25%'],
-      ['6 Months', '$44.99 USD ($7.50/mo)', '$54.99 USD ($9.17/mo)', 'Save 45%'],
-      ['12 Months (Best Value)', '$64.99 USD ($5.42/mo)', '$79.99 USD ($6.67/mo)', 'Save 60%'],
+      ['1 Month', 'US$13.99', 'US$16.99', 'Starting tier'],
+      ['3 Months', 'US$28.99 (US$9.66/mo)', 'US$34.99 (US$11.66/mo)', 'Save 25%'],
+      ['6 Months', 'US$44.99 (US$7.50/mo)', 'US$54.99 (US$9.17/mo)', 'Save 45%'],
+      ['12 Months (Best Value)', 'US$64.99 (US$5.42/mo)', 'US$79.99 (US$6.67/mo)', 'Save 60%'],
     ],
     checklistHeading: 'How to Pick the Right Duration and Screen Count',
     checklist: [
@@ -236,7 +236,7 @@ export const CATEGORY_HUB_GUIDES: Record<string, CategoryHubGuide> = {
     faqs: [
       {
         q: 'Should sports fans pick the Standard or Premium Wow IPTV plan?',
-        a: 'If you watch on a 4K TV and want 4K sports channels plus backup feeds across +33K channels, Premium (from $16.99 USD) is the better choice. For 1080p HD/FHD viewing across +17K channels, Standard (from $13.99 USD) covers core networks.',
+        a: 'If you watch on a 4K TV and want 4K sports channels plus backup feeds across +33K channels, Premium (from US$16.99) is the better choice. For 1080p HD/FHD viewing across +17K channels, Standard (from US$13.99) covers core networks.',
       },
       {
         q: 'Why do NHL or NBA streams sometimes look choppy on European settings?',
@@ -289,7 +289,7 @@ export const CATEGORY_HUB_GUIDES: Record<string, CategoryHubGuide> = {
   'iptv-quebec': {
     overviewHeading: 'Comment choisir et configurer un abonnement IPTV fiable au Québec ?',
     overviewAnswer:
-      'Pour les foyers québécois sur Bell Fibe, Vidéotron Helix, Fizz ou EBOX, un bon service IPTV doit offrir des flux stables en heure de pointe (matchs des Canadiens sur RDS ou TVA Sports, Radio-Canada, TVA, Télé-Québec), un guide horaire (EPG) calibré sur l’heure de l’Est et une assistance directe en français/anglais. Les forfaits Wow IPTV Standard (+17K chaînes, dès 13,99 $ USD) et Premium 4K (+33K chaînes, dès 16,99 $ USD) prennent en charge de 1 à 5 écrans simultanés.',
+      'Pour les foyers québécois sur Bell Fibe, Vidéotron Helix, Fizz ou EBOX, un bon service IPTV doit offrir des flux stables en heure de pointe (matchs des Canadiens sur RDS ou TVA Sports, Radio-Canada, TVA, Télé-Québec), un guide horaire (EPG) calibré sur l’heure de l’Est et une assistance directe en français/anglais. Les forfaits Wow IPTV Standard (+17K chaînes, dès 13,99 $ US) et Premium 4K (+33K chaînes, dès 16,99 $ US) prennent en charge de 1 à 5 écrans simultanés.',
     tableHeading: 'Repères techniques pour le streaming IPTV au Québec',
     tableIntro:
       'Vérifiez ces critères adaptés aux réseaux Internet québécois (fibre optique et câble) avant de vous abonner.',

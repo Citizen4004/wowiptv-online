@@ -9,7 +9,7 @@ category: "learn-iptv"
 origin: "new"
 lang: "en-CA"
 datePublished: "2026-12-17"
-dateModified: "2026-12-17"
+dateModified: "2026-12-22"
 faqs:
   - q: "What are the best free TV channels available in Canada?"
     a: "In major Canadian cities, an over-the-air (OTA) antenna receives free HD broadcasts from CBC, Radio-Canada, CTV, Global, and Citytv, while free apps like CBC Gem, Pluto TV, Tubi, Plex, Samsung TV Plus, and LG Channels add hundreds of live news, movie, and lifestyle streams."
@@ -96,8 +96,8 @@ Stacking standalone Canadian sports and entertainment apps—such as Sportsnet+,
 
 For example, Wow IPTV keeps pricing straightforward across **1 to 5 simultaneous devices**:
 
-- **Standard Plan (`$13.99/mo` for 1 device):** Includes **+17K live channels** and **+100K VOD titles** in **FHD & HD**—ideal for everyday living-room viewing, Canadian channels, and live sports.
-- **Premium Plan (`$16.99/mo` for 1 device):** Expands access to **+33K live channels** and **+120K VOD titles** in **4K, FHD & HD**, tailored for 4K TVs, multi-feed sports coverage, and international programming.
+- **Standard Plan (`US$13.99/mo` for 1 device):** Includes **+17K live channels** and **+100K VOD titles** in **FHD & HD**—ideal for everyday living-room viewing, Canadian channels, and live sports.
+- **Premium Plan (`US$16.99/mo` for 1 device):** Expands access to **+33K live channels** and **+120K VOD titles** in **4K, FHD & HD**, tailored for 4K TVs, multi-feed sports coverage, and international programming.
 
 You can compare tiers on our [pricing page](/#pricing), test stream stability during peak evening hours with a [free trial](/free-trial/), or follow our [installation guide](/installation-guide/) to get set up on Fire TV, Google TV, Apple TV, or smart TVs. For direct orders and human support, message WhatsApp at `+1 (209) 755-9199` or visit our [contact page](/contact/).
 

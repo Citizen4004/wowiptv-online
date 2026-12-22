@@ -9,7 +9,7 @@ category: "apps-players"
 origin: "new"
 lang: "en-CA"
 datePublished: "2026-12-17"
-dateModified: "2026-12-17"
+dateModified: "2026-12-22"
 faqs:
   - q: "Does Jellyfin support IPTV M3U playlists natively without plugins?"
     a: "Yes. Jellyfin includes a built-in M3U Tuner and native XMLTV guide provider right inside the Live TV section of the Admin Dashboard, so you do not need third-party tuner emulators or paid add-ons to stream and record IPTV."
@@ -18,7 +18,7 @@ faqs:
   - q: "Does Jellyfin require a paid licence like Plex Pass for Live TV and DVR?"
     a: "No. Jellyfin is completely free and open-source software, meaning Live TV streaming, XMLTV guide integration, DVR recording, and GPU hardware-accelerated transcoding are all unlocked without any monthly pass or per-user fee."
   - q: "How many IPTV connections do I need for Jellyfin Live TV and DVR recording?"
-    a: "Each active stream or background DVR recording consumes one connection from your provider. If one person watches live hockey while the server records another show, you need at least a 2-device plan; Wow IPTV Standard ($13.99/mo for 1 device) and Premium ($16.99/mo for 1 device) plans can be configured across 1 to 5 devices."
+    a: "Each active stream or background DVR recording consumes one connection from your provider. If one person watches live hockey while the server records another show, you need at least a 2-device plan; Wow IPTV Standard (US$13.99/mo for 1 device) and Premium (US$16.99/mo for 1 device) plans can be configured across 1 to 5 devices."
 ---
 
 ## How Does Jellyfin IPTV Work as a Free Self-Hosted Live TV Server?
@@ -98,7 +98,7 @@ Before importing a massive playlist onto your server, review this quick readines
 1. **Test on one device first:** Request a trial via our [free trial](/free-trial/) page and load the M3U and XMLTV links into Jellyfin to verify channel zapping speed, EPG accuracy, and client Direct Play behaviour.
 2. **Count streams for viewing + DVR:** If two family members stream live TV on separate televisions while Jellyfin records a third channel in the background, size your subscription for at least 3 simultaneous connections.
 3. **Compare standalone players for travel or quick TVs:** If you want a plug-and-play living-room alternative alongside your Jellyfin server, check our [installation guide](/installation-guide/) and [apps and players hub](/category/apps-players/).
-4. **Pick the right Wow IPTV tier:** With **Wow IPTV**, the **Standard** plan (**$13.99/mo** for 1 device) includes **+17K channels** and **+100K VOD** in **FHD & HD**, making it an efficient match for 1080p home servers and reliable DVR captures. For 4K broadcasts and expanded channel variety, the **Premium** plan (**$16.99/mo** for 1 device) delivers **+33K channels** and **+120K VOD** in **4K, FHD & HD**.
+4. **Pick the right Wow IPTV tier:** With **Wow IPTV**, the **Standard** plan (**US$13.99/mo** for 1 device) includes **+17K channels** and **+100K VOD** in **FHD & HD**, making it an efficient match for 1080p home servers and reliable DVR captures. For 4K broadcasts and expanded channel variety, the **Premium** plan (**US$16.99/mo** for 1 device) delivers **+33K channels** and **+120K VOD** in **4K, FHD & HD**.
 5. **Scale across 1 to 5 devices:** Both Standard and Premium plans can be tailored for **1 to 5 devices**—compare full packages under [pricing plans](/#pricing), reach our team on the [contact page](/contact/), or message **+1 (209) 755-9199** on WhatsApp to get your M3U and XMLTV credentials ready.
 
 ## Frequently Asked Questions
@@ -117,4 +117,4 @@ No. Jellyfin is completely free and open-source software, meaning Live TV stream
 
 ### How many IPTV connections do I need for Jellyfin Live TV and DVR recording?
 
-Each active stream or background DVR recording consumes one connection from your provider. If one person watches live hockey while the server records another show, you need at least a 2-device plan; Wow IPTV Standard ($13.99/mo for 1 device) and Premium ($16.99/mo for 1 device) plans can be configured across 1 to 5 devices.
+Each active stream or background DVR recording consumes one connection from your provider. If one person watches live hockey while the server records another show, you need at least a 2-device plan; Wow IPTV Standard (US$13.99/mo for 1 device) and Premium (US$16.99/mo for 1 device) plans can be configured across 1 to 5 devices.

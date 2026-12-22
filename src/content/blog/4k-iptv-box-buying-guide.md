@@ -9,7 +9,7 @@ category: "devices-setup"
 origin: "new"
 lang: "en-CA"
 datePublished: "2026-12-17"
-dateModified: "2026-12-17"
+dateModified: "2026-12-22"
 faqs:
   - q: "What specs do I need for a 4K IPTV box in Canada?"
     a: "Look for hardware HEVC (H.265) and AV1 decoding, at least 2 GB to 4 GB of RAM, 16 GB or more of internal storage, and either a Gigabit Ethernet port or Wi-Fi 6. These specs prevent menu lag, Electronic Program Guide cache crashes, and buffering during high-bitrate 4K sports broadcasts."
@@ -100,7 +100,7 @@ Run through this quick pre-purchase and setup checklist:
 4. **Pick a reliable player app:** Install a proven client such as TiviMate, Kodi, or [VLC Media Player](https://www.videolan.org/vlc/), and enable hardware video decoding in the player's playback settings.
 5. **Match your subscription tier to your 4K hardware:** A 4K IPTV box can only output true Ultra HD if your service delivers 4K streams.
 
-At Wow IPTV, our **Standard** plan (`$13.99/mo` for 1 device) includes +17K channels and +100K VOD in FHD & HD, while our **Premium** plan (`$16.99/mo` for 1 device) unlocks **4K, FHD & HD** across **+33K channels and +120K VOD**. Both plans scale flexibly from 1 to 5 devices and can be ordered directly via WhatsApp at `+1 (209) 755-9199`. You can compare device tiers in our [pricing section](/#pricing), request a [free IPTV trial](/free-trial/) to test 4K HEVC playback on your new box, follow our [step-by-step installation guide](/installation-guide/), or reach out through our [support page](/contact/) if you need help picking hardware.
+At Wow IPTV, our **Standard** plan (`US$13.99/mo` for 1 device) includes +17K channels and +100K VOD in FHD & HD, while our **Premium** plan (`US$16.99/mo` for 1 device) unlocks **4K, FHD & HD** across **+33K channels and +120K VOD**. Both plans scale flexibly from 1 to 5 devices and can be ordered directly via WhatsApp at `+1 (209) 755-9199`. You can compare device tiers in our [pricing section](/#pricing), request a [free IPTV trial](/free-trial/) to test 4K HEVC playback on your new box, follow our [step-by-step installation guide](/installation-guide/), or reach out through our [support page](/contact/) if you need help picking hardware.
 
 ## Frequently Asked Questions
 

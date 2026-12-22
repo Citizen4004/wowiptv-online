@@ -9,7 +9,7 @@ category: "learn-iptv"
 origin: "new"
 lang: "en-CA"
 datePublished: "2026-12-17"
-dateModified: "2026-12-17"
+dateModified: "2026-12-22"
 faqs:
   - q: "What does Internet Protocol television mean in plain terms?"
     a: "Internet Protocol television (IPTV) means delivering live television channels and on-demand video as IP data packets over a broadband or managed telecom network instead of traditional coaxial radio-frequency cable, satellite dishes, or over-the-air antennas."
@@ -94,7 +94,7 @@ Even the cleanest headend architecture cannot compensate for local Wi-Fi interfe
 - **Wired Ethernet or Uncongested 5 GHz Wi-Fi:** Plug stationary streaming boxes directly into your router via Gigabit Ethernet, or lock them onto **5 GHz / Wi-Fi 6** rather than crowded 2.4 GHz bands common in Canadian condos and townhouses.
 - **Router IGMP & QoS Configuration:** If you use a managed IPTV gateway, verify that **IGMP Snooping** is enabled on network switches so multicast video does not flood unrelated Wi-Fi devices; for HLS-based players, enable router QoS prioritisation for your streaming box's MAC address.
 - **Hardware Video Decoding:** Open your IPTV player's playback settings and confirm **Hardware (HW / MediaCodec / VideoToolbox)** decoding is active so dedicated GPU silicon handles H.264 and HEVC decompression without dropped frames.
-- **Test Before Committing:** Always benchmark stream zapping speed and peak-hour evening stability on your own router first. You can compare our Standard (`$13.99/mo` for 1 device, `+17K channels`, `+100K VOD`, `FHD & HD`) and Premium (`$16.99/mo` for 1 device, `+33K channels`, `+120K VOD`, `4K, FHD & HD`) options for 1 to 5 devices on [our pricing page](/#pricing), request a [free trial](/free-trial/) to verify real-world playback, or reach our team on [our support page](/contact/) and via WhatsApp at `+1 (209) 755-9199` when you are ready to order.
+- **Test Before Committing:** Always benchmark stream zapping speed and peak-hour evening stability on your own router first. You can compare our Standard (`US$13.99/mo` for 1 device, `+17K channels`, `+100K VOD`, `FHD & HD`) and Premium (`US$16.99/mo` for 1 device, `+33K channels`, `+120K VOD`, `4K, FHD & HD`) options for 1 to 5 devices on [our pricing page](/#pricing), request a [free trial](/free-trial/) to verify real-world playback, or reach our team on [our support page](/contact/) and via WhatsApp at `+1 (209) 755-9199` when you are ready to order.
 
 ## Frequently Asked Questions
 

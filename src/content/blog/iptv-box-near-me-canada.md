@@ -9,7 +9,7 @@ category: "devices-setup"
 origin: "mirrored"
 lang: "en-CA"
 datePublished: "2026-12-17"
-dateModified: "2026-12-17"
+dateModified: "2026-12-22"
 faqs:
   - q: "Is owning an IPTV box legal in Canada?"
     a: "Yes. Owning and buying a blank media player such as an Apple TV 4K, Google TV streamer, or NVIDIA SHIELD TV Pro is completely legal in Canada. Legal issues arise only when sellers load boxes with unauthorized streams or piracy add-ons to bypass paid broadcasts."
@@ -88,7 +88,7 @@ Keeping the two separate works in three simple steps:
 2. **Install a reputable media player** directly from the official app store—such as [VLC Media Player](https://www.videolan.org/vlc/) or a recommended TV-optimized client covered in our [installation guide](/installation-guide/).
 3. **Connect a flexible subscription plan** that matches the number of screens in your home and lets you test performance before committing long-term.
 
-For households comparing transparent options after buying clean hardware, Wow IPTV offers two straightforward tiers across 1 to 5 devices: the **Standard** plan ($13.99/month for 1 device, featuring +17K channels and +100K VOD titles in FHD & HD) and the **Premium** plan ($16.99/month for 1 device, featuring +33K channels and +120K VOD titles in 4K, FHD & HD). You can review full multi-device options on our [pricing overview](/#pricing), request a test line through our [free trial page](/free-trial/), or message our support team directly on WhatsApp at `+1 (209) 755-9199` (also listed on our [contact page](/contact/)) to get set up on your own device.
+For households comparing transparent options after buying clean hardware, Wow IPTV offers two straightforward tiers across 1 to 5 devices: the **Standard** plan (US$13.99/month for 1 device, featuring +17K channels and +100K VOD titles in FHD & HD) and the **Premium** plan (US$16.99/month for 1 device, featuring +33K channels and +120K VOD titles in 4K, FHD & HD). You can review full multi-device options on our [pricing overview](/#pricing), request a test line through our [free trial page](/free-trial/), or message our support team directly on WhatsApp at `+1 (209) 755-9199` (also listed on our [contact page](/contact/)) to get set up on your own device.
 
 ## Frequently Asked Questions
 

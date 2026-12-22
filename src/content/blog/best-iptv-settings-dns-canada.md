@@ -9,7 +9,7 @@ category: "fix-iptv-problems"
 origin: "mirrored"
 lang: "en-CA"
 datePublished: "2026-12-17"
-dateModified: "2026-12-17"
+dateModified: "2026-12-22"
 faqs:
   - q: "What is the IPTV setting on my router?"
     a: "On most home routers, IPTV-related options appear under WAN, LAN, or IPTV settings as IGMP Proxy, IGMP Snooping, or Quality of Service (QoS). Enable QoS to prioritise your streaming device during busy household hours, while leaving ISP-specific VLAN tags untouched unless your fibre provider requires them."
@@ -94,7 +94,7 @@ Use this network checklist before blaming your IPTV service:
 - **Turn on Router QoS:** Assign high priority to your streaming box's IP or MAC address so cloud backups, game downloads, or video calls cannot starve live TV packets.
 - **Test a Canadian VPN server only when needed:** If streams play cleanly at 2:00 PM but stall every night at 8:30 PM on Ethernet, test a low-latency VPN server in Toronto, Montreal, or Vancouver. If buffering vanishes, your ISP's evening routing was the bottleneck. Keep the VPN off when not required, as encryption adds overhead on older streaming sticks.
 
-If you have tuned every setting above and still want a cleaner, higher-bitrate feed to verify your setup, Wow IPTV offers **Standard** (`$13.99/mo` for 1 device, `+17K` channels, `+100K` VOD in FHD & HD) and **Premium** (`$16.99/mo` for 1 device, `+33K` channels, `+120K` VOD in 4K, FHD & HD) across 1 to 5 devices—compare tiers on our [IPTV pricing plans](/#pricing), explore more troubleshooting walkthroughs in our [fix IPTV problems guides](/category/fix-iptv-problems/), or message us on WhatsApp at **+1 (209) 755-9199** to get started.
+If you have tuned every setting above and still want a cleaner, higher-bitrate feed to verify your setup, Wow IPTV offers **Standard** (`US$13.99/mo` for 1 device, `+17K` channels, `+100K` VOD in FHD & HD) and **Premium** (`US$16.99/mo` for 1 device, `+33K` channels, `+120K` VOD in 4K, FHD & HD) across 1 to 5 devices—compare tiers on our [IPTV pricing plans](/#pricing), explore more troubleshooting walkthroughs in our [fix IPTV problems guides](/category/fix-iptv-problems/), or message us on WhatsApp at **+1 (209) 755-9199** to get started.
 
 ## Frequently Asked Questions
 

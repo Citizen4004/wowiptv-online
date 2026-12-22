@@ -9,7 +9,7 @@ category: "iptv-quebec"
 origin: "mirrored"
 lang: "fr-CA"
 datePublished: "2026-12-17"
-dateModified: "2026-12-17"
+dateModified: "2026-12-22"
 faqs:
   - q: "L'IPTV fonctionne-t-elle partout sur la Côte-Nord ?"
     a: "Oui, la télévision par protocole Internet fonctionne partout sur la Côte-Nord, de Tadoussac à Blanc-Sablon, dès que vous disposez d'une connexion stable atteignant au moins 10 à 15 Mbps en téléchargement pour la HD. La différence entre les secteurs urbains comme Baie-Comeau ou Sept-Îles et les municipalités plus isolées tient uniquement au type d'accès Internet disponible (fibre, câble, LTE/5G fixe, DSL ou satellite)."
@@ -91,8 +91,8 @@ Résultat : de mars à novembre, la Basse-Côte-Nord est à la même heure que M
 
 Pour le choix du forfait, adaptez votre abonnement à votre bande passante et au nombre d'écrans réellement utilisés au foyer ou au chalet. Chez Wow IPTV, deux paliers clairs sont offerts de 1 à 5 appareils simultanés :
 
-* **Forfait Standard (13,99 $/mois pour 1 appareil)** : plus de 17 000 chaînes en direct et plus de 100 000 films et séries en VOD en qualités FHD et HD — le choix le plus judicieux sur la Côte-Nord si vous êtes sur LTE fixe, DSL ou satellite avec une connexion modeste.
-* **Forfait Premium (16,99 $/mois pour 1 appareil)** : plus de 33 000 chaînes en direct et plus de 120 000 titres VOD en 4K, FHD et HD — idéal à Baie-Comeau, Sept-Îles ou sur fibre optique lorsque votre connexion dépasse aisément 50 Mbps.
+* **Forfait Standard (13,99 $ US/mois pour 1 appareil)** : plus de 17 000 chaînes en direct et plus de 100 000 films et séries en VOD en qualités FHD et HD — le choix le plus judicieux sur la Côte-Nord si vous êtes sur LTE fixe, DSL ou satellite avec une connexion modeste.
+* **Forfait Premium (16,99 $ US/mois pour 1 appareil)** : plus de 33 000 chaînes en direct et plus de 120 000 titres VOD en 4K, FHD et HD — idéal à Baie-Comeau, Sept-Îles ou sur fibre optique lorsque votre connexion dépasse aisément 50 Mbps.
 
 Vous pouvez consulter l'ensemble des options multi-écrans sur [notre grille tarifaire](/#pricing), ou contacter directement notre équipe via [notre page de contact](/contact/) et par WhatsApp au `+1 (209) 755-9199` pour commander votre accès ou obtenir de l'aide pour configurer votre décalage horaire EPG.
 

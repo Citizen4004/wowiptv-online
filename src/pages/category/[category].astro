@@ -15,7 +15,7 @@ export function getStaticPaths() {
 }
 
 const { cat } = Astro.props;
-const allPosts = await getCollection('blog');
+const allPosts = (await getCollection('blog')).filter((p) => !p.data.noIndex);
 const catPosts = allPosts
   .filter((p) => p.data.category === cat.slug)
   .sort((a, b) => (a.id === cat.leadPostSlug ? -1 : b.id === cat.leadPostSlug ? 1 : a.data.h1.localeCompare(b.data.h1)));

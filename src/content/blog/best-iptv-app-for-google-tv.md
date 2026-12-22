@@ -9,7 +9,7 @@ category: "apps-players"
 origin: "mirrored"
 lang: "en-CA"
 datePublished: "2026-12-17"
-dateModified: "2026-12-17"
+dateModified: "2026-12-22"
 faqs:
   - q: "What is the best free IPTV app for Google TV?"
     a: "TiviMate offers a free tier on the Google Play Store for a single playlist, while Kodi (with the PVR IPTV Simple Client add-on) and VLC Media Player are completely free, open-source options with no paid unlock required."
@@ -77,7 +77,7 @@ Setting up a Play Store IPTV player takes under five minutes once you have your 
 4. **Sync the Electronic Program Guide:** Wait 20–60 seconds while the player fetches channel groups and programme schedules.
 5. **Tune playback for Canadian networks:** In **Settings > Playback**, enable **Hardware decoding** for video and set **Audio passthrough** only if your TV connects to an HDMI eARC soundbar or AV receiver.
 
-If you are comparing service tiers before loading a player, Wow IPTV offers a **Standard** plan (`$13.99/mo` for 1 device, +17K channels, +100K VOD, FHD & HD) and a **Premium** plan (`$16.99/mo` for 1 device, +33K channels, +120K VOD, 4K, FHD & HD), both scalable across 1 to 5 devices and ordered directly via WhatsApp at `+1 (209) 755-9199`. You can also review full device allowances on our [pricing section](/#pricing) before ordering.
+If you are comparing service tiers before loading a player, Wow IPTV offers a **Standard** plan (`US$13.99/mo` for 1 device, +17K channels, +100K VOD, FHD & HD) and a **Premium** plan (`US$16.99/mo` for 1 device, +33K channels, +120K VOD, 4K, FHD & HD), both scalable across 1 to 5 devices and ordered directly via WhatsApp at `+1 (209) 755-9199`. You can also review full device allowances on our [pricing section](/#pricing) before ordering.
 
 ## Which IPTV App Layout Works Best With the Google TV Remote?
 

@@ -9,7 +9,7 @@ category: "devices-setup"
 origin: "new"
 lang: "en-CA"
 datePublished: "2026-12-17"
-dateModified: "2026-12-17"
+dateModified: "2026-12-22"
 faqs:
   - q: "What is a MAG IPTV box, and does it use Android apps?"
     a: "A MAG IPTV box is a dedicated Linux-based set-top box built by Infomir that connects directly to a provider's Stalker or Ministra portal rather than running an Android app store. You cannot install Android APKs on Linux MAG models such as the MAG544 or MAG524, because the operating system boots straight into an embedded television interface."
@@ -82,8 +82,8 @@ Follow either method below—checking the on-screen menu is safest because it pr
 
 Once you have verified your `00:1A:79` address, send it when ordering or requesting activation so the server binds your hardware cleanly:
 
-- **Standard Plan (`$13.99/mo` for 1 device):** Includes `+17K` live channels and `+100K` VOD titles in FHD and HD—ideal for 1080p Canadian news, regional sports, and everyday family television.
-- **Premium Plan (`$16.99/mo` for 1 device):** Includes `+33K` live channels and `+120K` VOD titles in 4K, FHD, and HD, suited for 4K MAG544 and MAG524 setups on modern UHD televisions.
+- **Standard Plan (`US$13.99/mo` for 1 device):** Includes `+17K` live channels and `+100K` VOD titles in FHD and HD—ideal for 1080p Canadian news, regional sports, and everyday family television.
+- **Premium Plan (`US$16.99/mo` for 1 device):** Includes `+33K` live channels and `+120K` VOD titles in 4K, FHD, and HD, suited for 4K MAG544 and MAG524 setups on modern UHD televisions.
 - **Multi-device flexibility:** Plans scale from **1 to 5 devices**, so you can keep a wired MAG544 in the living room while running Smart TVs, Firesticks, or Apple TVs in bedrooms.
 
 You can review plan tiers on the [pricing section](/#pricing), test stream compatibility with a [free trial](/free-trial/), or place and activate your order directly via WhatsApp at `+1 (209) 755-9199`.

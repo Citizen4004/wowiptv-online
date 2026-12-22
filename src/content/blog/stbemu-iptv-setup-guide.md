@@ -9,7 +9,7 @@ category: "apps-players"
 origin: "new"
 lang: "en-CA"
 datePublished: "2026-12-17"
-dateModified: "2026-12-17"
+dateModified: "2026-12-22"
 faqs:
   - q: "Does StbEmu come with live TV channels or a built-in subscription?"
     a: "No. StbEmu is an empty MAG set-top box emulator with no preloaded channels, Electronic Program Guide, or VOD library. You must connect a valid Stalker or Ministra portal URL and register your virtual MAC address with an IPTV provider before streams load."
@@ -87,7 +87,7 @@ Follow this configuration checklist in order so you do not accidentally overwrit
 | **Profiles > [Name] > Media player** | `Exo` (ExoPlayer) or `VLC` | Handles H.264/HEVC decoding and 60 fps sports smoothness |
 | **Common settings > Network > Enable cache** | Off (during initial setup) | Prevents stale portal errors from sticking after a URL edit |
 
-Before committing to a long-term setup, you can request a [free trial](/free-trial/) to test channel zapping speed and portal compatibility on your home internet connection. Households comparing subscription tiers on [our pricing overview](/#pricing) can choose between **Standard** ($13.99/mo for 1 device, +17K channels, +100K VOD, FHD & HD) and **Premium** ($16.99/mo for 1 device, +33K channels, +120K VOD, 4K, FHD & HD), scalable across 1 to 5 devices and ordered directly via WhatsApp at `+1 (209) 755-9199` or through our [contact page](/contact/).
+Before committing to a long-term setup, you can request a [free trial](/free-trial/) to test channel zapping speed and portal compatibility on your home internet connection. Households comparing subscription tiers on [our pricing overview](/#pricing) can choose between **Standard** (US$13.99/mo for 1 device, +17K channels, +100K VOD, FHD & HD) and **Premium** (US$16.99/mo for 1 device, +33K channels, +120K VOD, 4K, FHD & HD), scalable across 1 to 5 devices and ordered directly via WhatsApp at `+1 (209) 755-9199` or through our [contact page](/contact/).
 
 ## Which Media Player and Network Settings Improve StbEmu Playback in Canada?
 

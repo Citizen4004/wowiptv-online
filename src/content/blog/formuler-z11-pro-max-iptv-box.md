@@ -9,7 +9,7 @@ category: "devices-setup"
 origin: "new"
 lang: "en-CA"
 datePublished: "2026-12-17"
-dateModified: "2026-12-17"
+dateModified: "2026-12-22"
 faqs:
   - q: "Does the Formuler Z11 Pro Max come with IPTV channels pre-installed?"
     a: "No. Like every legitimate streaming receiver, the Formuler Z11 Pro Max ships as empty hardware with MYTVOnline3 installed. You must enter your own M3U playlist or Xtream Codes credentials from an active IPTV subscription to load live TV and VOD."
@@ -60,7 +60,7 @@ In daily Canadian use, four capabilities stand out immediately:
 * **Picture-in-Picture (PiP) and fast zapping:** Dual-stream decoding lets you keep one game running in a corner window while browsing another channel or checking the evening schedule.
 * **Timeshift and series recording:** With a USB 3.0 stick or MicroSD card inserted, you can pause live broadcasts, rewind missed plays, or set recurring recordings without cluttering internal storage.
 
-Remember that MYTVOnline3 is strictly a media player—it includes zero channels out of the box. To populate the guide, pair it with a reliable provider such as Wow IPTV's **Standard plan** ($13.99/mo for 1 device, +17K channels, +100K VOD, FHD & HD) or **Premium plan** ($16.99/mo for 1 device, +33K channels, +120K VOD, 4K, FHD & HD), available across 1 to 5 devices on our [pricing overview](/#pricing). If you want to benchmark channel zapping and 4K clarity on your own home network before committing, start with a [free IPTV trial](/free-trial/) first.
+Remember that MYTVOnline3 is strictly a media player—it includes zero channels out of the box. To populate the guide, pair it with a reliable provider such as Wow IPTV's **Standard plan** (US$13.99/mo for 1 device, +17K channels, +100K VOD, FHD & HD) or **Premium plan** (US$16.99/mo for 1 device, +33K channels, +120K VOD, 4K, FHD & HD), available across 1 to 5 devices on our [pricing overview](/#pricing). If you want to benchmark channel zapping and 4K clarity on your own home network before committing, start with a [free IPTV trial](/free-trial/) first.
 
 ## How Do You Set Up MYTVOnline3 on a Formuler Z11 Pro Max?
 

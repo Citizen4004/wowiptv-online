@@ -9,7 +9,7 @@ category: "apps-players"
 origin: "new"
 lang: "en-CA"
 datePublished: "2026-12-17"
-dateModified: "2026-12-17"
+dateModified: "2026-12-22"
 faqs:
   - q: "Does GSE Smart IPTV come with Canadian channels or movies included?"
     a: "No. GSE Smart IPTV is a standalone media player with no pre-loaded channels, live streams, or VOD catalogues. You must enter an active M3U playlist or Xtream Codes API login from your provider before content loads."
@@ -18,7 +18,7 @@ faqs:
   - q: "Can I install GSE Smart IPTV directly on a Samsung or LG Smart TV?"
     a: "No. Neither Samsung Tizen nor LG webOS offers a native GSE Smart IPTV app in its television store. You can cast streams to compatible TVs from GSE on iOS or Android using AirPlay or Chromecast, or use a dedicated streaming stick."
   - q: "How many devices can I use with one IPTV subscription alongside GSE Smart IPTV?"
-    a: "Your player app and stream subscription are billed separately. For example, Wow IPTV Standard ($13.99/mo for 1 device) and Premium ($16.99/mo for 1 device) plans can be configured across 1 to 5 devices so every screen in your Canadian household can stream simultaneously."
+    a: "Your player app and stream subscription are billed separately. For example, Wow IPTV Standard (US$13.99/mo for 1 device) and Premium (US$16.99/mo for 1 device) plans can be configured across 1 to 5 devices so every screen in your Canadian household can stream simultaneously."
 ---
 
 ## What Is GSE Smart IPTV and Which Devices Support It in Canada?
@@ -87,8 +87,8 @@ Because GSE Smart IPTV includes zero channels out of the box, pairing it with a 
 
 With **Wow IPTV**, every subscription delivers Xtream Codes and M3U details that drop straight into GSE Smart IPTV across your devices:
 
-* **Wow IPTV Standard ($13.99/mo for 1 device):** Includes **+17K live channels** and **+100K VOD** titles in **FHD & HD**—a balanced fit for iPhones, iPads, Android tablets, and secondary bedroom screens.
-* **Wow IPTV Premium ($16.99/mo for 1 device):** Unlocks **+33K live channels** and **+120K VOD** titles in **4K, FHD & HD**—built for 4K Apple TV boxes, Google TV streamers, and large living-room panels.
+* **Wow IPTV Standard (US$13.99/mo for 1 device):** Includes **+17K live channels** and **+100K VOD** titles in **FHD & HD**—a balanced fit for iPhones, iPads, Android tablets, and secondary bedroom screens.
+* **Wow IPTV Premium (US$16.99/mo for 1 device):** Unlocks **+33K live channels** and **+120K VOD** titles in **4K, FHD & HD**—built for 4K Apple TV boxes, Google TV streamers, and large living-room panels.
 * **Flexible multi-screen households:** Both Standard and Premium plans scale from **1 to 5 devices** so you can run GSE on mobile and dedicated players in the living room at the same time.
 
 Want to test how smoothly GSE Smart IPTV loads channels on your own Wi-Fi before committing? Request a test line on our [free trial](/free-trial/) page, compare multi-device options under [pricing plans](/#pricing), reach out via our [contact page](/contact/), or message us directly on WhatsApp at **+1 (209) 755-9199** to activate your plan.
@@ -109,4 +109,4 @@ No. Neither Samsung Tizen nor LG webOS offers a native GSE Smart IPTV app in its
 
 ### How many devices can I use with one IPTV subscription alongside GSE Smart IPTV?
 
-Your player app and stream subscription are billed separately. For example, Wow IPTV Standard ($13.99/mo for 1 device) and Premium ($16.99/mo for 1 device) plans can be configured across 1 to 5 devices so every screen in your Canadian household can stream simultaneously.
+Your player app and stream subscription are billed separately. For example, Wow IPTV Standard (US$13.99/mo for 1 device) and Premium (US$16.99/mo for 1 device) plans can be configured across 1 to 5 devices so every screen in your Canadian household can stream simultaneously.

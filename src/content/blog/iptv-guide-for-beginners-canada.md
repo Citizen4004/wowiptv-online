@@ -9,7 +9,7 @@ category: "learn-iptv"
 origin: "mirrored"
 lang: "en-CA"
 datePublished: "2026-12-17"
-dateModified: "2026-12-17"
+dateModified: "2026-12-22"
 faqs:
   - q: "How do I set up IPTV in Canada for the first time?"
     a: "Install a compatible IPTV player app on your Smart TV, Fire TV Stick, Apple TV, or Android box, open the app, choose Xtream Codes API or M3U Playlist, and enter the server URL, username, and password provided with your subscription. Within 30 seconds, your live channels, on-demand library, and TV guide will load."
@@ -68,7 +68,7 @@ To watch your first live channel, choose a provider that offers a test window, l
 
 ### Step 1: Pick a Plan That Matches Your Screens
 
-Avoid locking into an annual commitment before testing how a service performs on your specific Canadian ISP during prime-time broadcasts. For example, Wow IPTV offers a **Standard** tier (`$13.99/mo` for 1 device, +17,000 live channels and +100,000 VOD titles in FHD and HD) and a **Premium** tier (`$16.99/mo` for 1 device, +33,000 live channels and +120,000 VOD titles in 4K, FHD, and HD), with flexible configurations from **1 to 5 simultaneous devices**. You can compare options on our [pricing overview](/#pricing), request access via our [free trial page](/free-trial/), or message support directly on WhatsApp at `+1 (209) 755-9199` (also listed on our [contact page](/contact/)).
+Avoid locking into an annual commitment before testing how a service performs on your specific Canadian ISP during prime-time broadcasts. For example, Wow IPTV offers a **Standard** tier (`US$13.99/mo` for 1 device, +17,000 live channels and +100,000 VOD titles in FHD and HD) and a **Premium** tier (`US$16.99/mo` for 1 device, +33,000 live channels and +120,000 VOD titles in 4K, FHD, and HD), with flexible configurations from **1 to 5 simultaneous devices**. You can compare options on our [pricing overview](/#pricing), request access via our [free trial page](/free-trial/), or message support directly on WhatsApp at `+1 (209) 755-9199` (also listed on our [contact page](/contact/)).
 
 ### Step 2: Log In and Watch Your First Channel
 
@@ -93,7 +93,7 @@ For most Canadian households, IPTV offers dramatically lower monthly costs and b
 
 | Factor | Traditional Canadian Cable / Satellite | App-Based IPTV Streaming |
 | :--- | :--- | :--- |
-| **Typical Monthly Cost** | $75–$140+/mo with box rentals and fees | From $13.99/mo (1-device Standard) to $16.99/mo (1-device Premium) |
+| **Typical Monthly Cost** | $75–$140+/mo with box rentals and fees | From US$13.99/mo (1-device Standard) to US$16.99/mo (1-device Premium) |
 | **Hardware & Installation** | Proprietary boxes, technician visit or self-install kit | Uses existing Smart TV, Fire Stick, Apple TV, or phone |
 | **Contracts & Cancellation** | Often tied to 12- or 24-month promotional bundles | Month-to-month flexibility across 1 to 5 devices |
 | **Channel & VOD Selection** | Tiered theme packs and regional add-ons | Unified live channels, sports, international, and VOD catalogue |

@@ -9,7 +9,7 @@ category: "learn-iptv"
 origin: "new"
 lang: "en-CA"
 datePublished: "2026-12-17"
-dateModified: "2026-12-17"
+dateModified: "2026-12-22"
 faqs:
   - q: "Does iptv-org host or stream copyrighted television channels?"
     a: "No. The iptv-org project is a plain-text directory of URLs hosted on GitHub that only indexes publicly available free-to-air and free ad-supported streaming TV feeds. It does not host video files, transcode broadcasts, or distribute paid subscription channels."
@@ -87,14 +87,14 @@ Comparing open-source public playlists side by side with a dedicated managed ser
 
 | Feature | IPTV-org (Free Open-Source Playlists) | Managed IPTV (e.g., Wow IPTV) |
 | :--- | :--- | :--- |
-| **Monthly Cost** | Free (open-source community index) | Standard `$13.99/mo` or Premium `$16.99/mo` (1 device) |
+| **Monthly Cost** | Free (open-source community index) | Standard `US$13.99/mo` or Premium `US$16.99/mo` (1 device) |
 | **Channel Selection** | Public FTA, municipal, and FAST streams worldwide | Standard `+17K` channels / Premium `+33K` channels |
 | **On-Demand Library (VOD)** | None (live streams only) | Standard `+100K` VOD / Premium `+120K` VOD |
 | **Stream Resolution** | Varies by public broadcaster (SD to 1080p) | Standard FHD & HD / Premium 4K, FHD & HD |
 | **Multi-Device Support** | Unlimited (public URLs), no unified sync | Flexible household plans covering 1 to 5 devices |
 | **EPG & Reliability** | Volunteer-checked; frequent dead or geo-blocked feeds | Curated channel lineup with structured EPG |
 
-For Canadians who want dependable live sports, domestic channels, and a deep film and series catalogue without troubleshooting broken links every evening, a managed setup saves substantial time. Wow IPTV offers two straightforward tiers—Standard (`$13.99/mo` for 1 device, `+17K` channels, `+100K` VOD in FHD & HD) and Premium (`$16.99/mo` for 1 device, `+33K` channels, `+120K` VOD in 4K, FHD & HD)—configurable across 1 to 5 devices. You can review full plan details on our [pricing overview](/#pricing), request a [free trial](/free-trial/) to test playback on your Canadian ISP before committing, or reach our team via our [contact page](/contact/) and WhatsApp at `+1 (209) 755-9199`.
+For Canadians who want dependable live sports, domestic channels, and a deep film and series catalogue without troubleshooting broken links every evening, a managed setup saves substantial time. Wow IPTV offers two straightforward tiers—Standard (`US$13.99/mo` for 1 device, `+17K` channels, `+100K` VOD in FHD & HD) and Premium (`US$16.99/mo` for 1 device, `+33K` channels, `+120K` VOD in 4K, FHD & HD)—configurable across 1 to 5 devices. You can review full plan details on our [pricing overview](/#pricing), request a [free trial](/free-trial/) to test playback on your Canadian ISP before committing, or reach our team via our [contact page](/contact/) and WhatsApp at `+1 (209) 755-9199`.
 
 ## Frequently Asked Questions
 

@@ -9,7 +9,9 @@ category: "iptv-by-city"
 origin: "new"
 lang: "en-CA"
 datePublished: "2026-12-17"
-dateModified: "2026-12-17"
+dateModified: "2026-12-22"
+noIndex: true
+mergedInto: "iptv-ontario-province-guide"
 faqs:
   - q: "Is IPTV legal to use in St. Catharines and Ontario?"
     a: "Yes. IPTV as a streaming delivery method is legal in St. Catharines and across Canada when used with legitimate media players and services that respect Canadian copyright and broadcasting rules. Avoid unverified pre-loaded boxes and always evaluate services responsibly."

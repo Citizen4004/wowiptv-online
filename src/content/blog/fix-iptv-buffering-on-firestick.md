@@ -9,7 +9,7 @@ category: "fix-iptv-problems"
 origin: "mirrored"
 lang: "en-CA"
 datePublished: "2026-12-17"
-dateModified: "2026-12-17"
+dateModified: "2026-12-22"
 faqs:
   - q: "Why does my Firestick keep buffering IPTV?"
     a: "Most Firestick buffering stems from weak Wi-Fi reception behind a metal-backed television, low available RAM or storage under 1 GB, underpowered TV USB ports, or evening ISP routing congestion rather than the IPTV stream itself."
@@ -98,7 +98,7 @@ When voltage sags under load, Fire OS drops CPU clock speeds or briefly resets t
 * **Set a Medium (3–5 second) buffer:** Tiny 1-second buffers starve on the slightest evening jitter, while huge 15-second buffers can crash 1 GB sticks. Stick to a balanced 3-to-5-second cushion—and explore our [fix IPTV problems guides](/category/fix-iptv-problems/) for deeper player-specific tuning.
 * **Benchmark against Canadian broadband standards:** The [Canadian Radio-television and Telecommunications Commission (CRTC)](https://crtc.gc.ca/eng/archive/2016/2016-496.htm) sets Canada's universal service target at **50 Mbps download and 10 Mbps upload** with unlimited data. If your Firestick tests below 25 Mbps at 8:00 PM while other household devices upload cloud backups or download game patches, prioritize the stick in your router's Quality of Service (QoS) settings.
 * **Test for peak-hour routing congestion with WireGuard:** If live evening sports stutter while daytime channels play flawlessly, test a lightweight **WireGuard** VPN node in Toronto, Montreal, or Vancouver. Because WireGuard demands far less CPU than legacy OpenVPN, it runs smoothly on 2 GB Firesticks without choking playback.
-* **Check your active connection limit:** Watching on two Firesticks simultaneously with a single-screen subscription triggers instant kick-offs and endless buffering loops. Wow IPTV supports **1 to 5 simultaneous devices** across both **Standard** (`$13.99/mo` for 1 device, `+17K` channels, `+100K` VOD, FHD & HD) and **Premium** (`$16.99/mo` for 1 device, `+33K` channels, `+120K` VOD, 4K, FHD & HD) plans—compare tiers on our [pricing page](/#pricing), verify local compatibility first with a [free trial](/free-trial/), or reach our team via our [support page](/contact/) and WhatsApp at `+1 (209) 755-9199`.
+* **Check your active connection limit:** Watching on two Firesticks simultaneously with a single-screen subscription triggers instant kick-offs and endless buffering loops. Wow IPTV supports **1 to 5 simultaneous devices** across both **Standard** (`US$13.99/mo` for 1 device, `+17K` channels, `+100K` VOD, FHD & HD) and **Premium** (`US$16.99/mo` for 1 device, `+33K` channels, `+120K` VOD, 4K, FHD & HD) plans—compare tiers on our [pricing page](/#pricing), verify local compatibility first with a [free trial](/free-trial/), or reach our team via our [support page](/contact/) and WhatsApp at `+1 (209) 755-9199`.
 
 ### When Should You Replace an Old Firestick?
 

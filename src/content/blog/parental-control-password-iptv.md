@@ -9,7 +9,7 @@ category: "learn-iptv"
 origin: "new"
 lang: "en-CA"
 datePublished: "2026-12-17"
-dateModified: "2026-12-17"
+dateModified: "2026-12-22"
 faqs:
   - q: "What is the default parental control password for IPTV apps?"
     a: "Most IPTV players—including IPTV Smarters Pro, IBO Player, and SmartOne IPTV—use 0000 as the factory default parental control PIN, while some builds accept 1234, 1111, or 9999. If none of those work, either someone customized the PIN locally or your playlist provider enabled a server-side lock."
@@ -99,7 +99,7 @@ Use this quick checklist after setting your parental control password:
 * **Keep `E`-rated sports and news unlocked:** Place TSN, Sportsnet, RDS, CBC, CTV, and Global feeds in a clean **Favourites** group so you never have to type a PIN in front of guests during live broadcasts.
 * **Hide empty or unrated folders completely:** In TiviMate and IBO Player, hiding categories you never watch keeps the guide uncluttered for everyone and removes tempting locked labels from the main menu.
 * **Back up your setup once it is clean:** Export a TiviMate `.tmb` backup file (or write down your Xtream Codes server URL, username, and password in a password manager) *after* organizing your groups and setting your PIN, so a future device swap or reset takes less than two minutes.
-* **Match connections to household rooms:** If kids watch cartoons in one room while parents watch movies in another, choose a multi-device subscription rather than sharing a single stream that logs people out mid-show. At Wow IPTV, both our **Standard** plan ($13.99/month for 1 device, +17K channels, +100K VOD in FHD & HD) and **Premium** plan ($16.99/month for 1 device, +33K channels, +120K VOD in 4K, FHD & HD) scale from **1 to 5 devices**—you can compare options on our [pricing section](/#pricing), browse more tutorials in our [Learn IPTV guides](/category/learn-iptv/), or order and request playlist support directly via WhatsApp at **+1 (209) 755-9199**.
+* **Match connections to household rooms:** If kids watch cartoons in one room while parents watch movies in another, choose a multi-device subscription rather than sharing a single stream that logs people out mid-show. At Wow IPTV, both our **Standard** plan (US$13.99/month for 1 device, +17K channels, +100K VOD in FHD & HD) and **Premium** plan (US$16.99/month for 1 device, +33K channels, +120K VOD in 4K, FHD & HD) scale from **1 to 5 devices**—you can compare options on our [pricing section](/#pricing), browse more tutorials in our [Learn IPTV guides](/category/learn-iptv/), or order and request playlist support directly via WhatsApp at **+1 (209) 755-9199**.
 
 ## Frequently Asked Questions
 

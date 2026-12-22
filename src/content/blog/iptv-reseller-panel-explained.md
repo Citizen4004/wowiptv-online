@@ -9,7 +9,7 @@ category: "pricing-plans"
 origin: "new"
 lang: "en-CA"
 datePublished: "2026-12-17"
-dateModified: "2026-12-17"
+dateModified: "2026-12-22"
 faqs:
   - q: "How do credits work inside an IPTV reseller panel?"
     a: "Credits act as prepaid wholesale currency inside the dashboard. In most setups, one credit covers one month of service on a single connection, while three-month, six-month, twelve-month, or multi-device lines deduct proportionally more credits when generated."
@@ -121,7 +121,7 @@ Use this practical checklist before committing to any IPTV subscription or resel
 * **Accessible trial testing:** Never pay for an annual line blind; test playback stability on your own TV, Fire Stick, or Android box first.
 * **Direct human support:** Make sure you have a fast, responsive support channel when you need playlist adjustments or device troubleshooting.
 
-At Wow IPTV, viewers can skip reseller middlemen altogether with clear, predictable plans built for Canadian households. Our **Standard** plan (`$13.99/mo` for 1 device) includes +17K channels and +100K VOD in FHD & HD, while our **Premium** plan (`$16.99/mo` for 1 device) delivers **+33K channels and +120K VOD in 4K, FHD & HD**. Both plans scale flexibly across **1 to 5 devices** and can be ordered directly via WhatsApp at `+1 (209) 755-9199`. You can compare multi-device tiers in our [pricing overview](/#pricing), request a [free IPTV trial](/free-trial/) to verify live stream stability on your home network, review app tutorials in our [installation guide](/installation-guide/), or reach out via our [support page](/contact/) with any setup questions.
+At Wow IPTV, viewers can skip reseller middlemen altogether with clear, predictable plans built for Canadian households. Our **Standard** plan (`US$13.99/mo` for 1 device) includes +17K channels and +100K VOD in FHD & HD, while our **Premium** plan (`US$16.99/mo` for 1 device) delivers **+33K channels and +120K VOD in 4K, FHD & HD**. Both plans scale flexibly across **1 to 5 devices** and can be ordered directly via WhatsApp at `+1 (209) 755-9199`. You can compare multi-device tiers in our [pricing overview](/#pricing), request a [free IPTV trial](/free-trial/) to verify live stream stability on your home network, review app tutorials in our [installation guide](/installation-guide/), or reach out via our [support page](/contact/) with any setup questions.
 
 ## Frequently Asked Questions
 

@@ -9,7 +9,7 @@ category: "learn-iptv"
 origin: "new"
 lang: "en-CA"
 datePublished: "2026-12-17"
-dateModified: "2026-12-17"
+dateModified: "2026-12-22"
 faqs:
   - q: "What is the difference between an Xtream IPTV login and an M3U URL?"
     a: "An Xtream IPTV login uses three separate fields—a server URL, username, and password—to query your provider's API on demand in lightweight JSON format. An M3U URL downloads your entire channel, movie, and series catalogue as one large plain-text file, which uses more memory on streaming sticks and requires a separate XMLTV link for the TV guide."
@@ -100,7 +100,7 @@ Work through this troubleshooting checklist from top to bottom:
 - **Eliminate hidden spaces and lookalike characters:** On-screen TV keyboards frequently insert a trailing space after autocomplete or make `0`/`O` and `l`/`I` hard to distinguish. Paste credentials using your phone's Fire TV, Google TV, or Apple TV remote app whenever possible.
 - **Check active connections (`max_connections`):** If channels freeze after 10 seconds or return `HTTP 403` errors while your account is still active, another TV, phone, or tablet in the household is likely holding a connection open. Force-close the app on unused screens—or match your connection count to your household.
 - **Switch stream output format (`.ts` vs `.m3u8`):** Inside your app's Xtream playlist parameters, switching output from MPEG-TS (`.ts`) to HLS (`.m3u8`) often eliminates micro-stuttering over home Wi-Fi or Canadian ISP congestion on Bell, Rogers, Telus, Shaw, or Videotron networks.
-- **Refresh data and check your plan capacity:** Clear the app's cache (never "Clear Data" unless you want to re-enter your login) and run **Update Playlist**. If you regularly stream across living-room TVs, bedrooms, and mobile devices at once, Wow IPTV offers multi-device coverage for 1 to 5 devices across its **Standard** (`$13.99/mo` 1-device, `+17K` channels, `+100K` VOD in FHD & HD) and **Premium** (`$16.99/mo` 1-device, `+33K` channels, `+120K` VOD in 4K, FHD & HD) plans—compare tiers on our [pricing page](/#pricing) or reach our support team on the [contact page](/contact/) and via WhatsApp at **+1 (209) 755-9199** to order or verify your credentials.
+- **Refresh data and check your plan capacity:** Clear the app's cache (never "Clear Data" unless you want to re-enter your login) and run **Update Playlist**. If you regularly stream across living-room TVs, bedrooms, and mobile devices at once, Wow IPTV offers multi-device coverage for 1 to 5 devices across its **Standard** (`US$13.99/mo` 1-device, `+17K` channels, `+100K` VOD in FHD & HD) and **Premium** (`US$16.99/mo` 1-device, `+33K` channels, `+120K` VOD in 4K, FHD & HD) plans—compare tiers on our [pricing page](/#pricing) or reach our support team on the [contact page](/contact/) and via WhatsApp at **+1 (209) 755-9199** to order or verify your credentials.
 
 ## Frequently Asked Questions
 

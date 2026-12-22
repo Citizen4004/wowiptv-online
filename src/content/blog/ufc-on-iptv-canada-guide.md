@@ -9,7 +9,7 @@ category: "sports-channels"
 origin: "new"
 lang: "en-CA"
 datePublished: "2026-12-17"
-dateModified: "2026-12-17"
+dateModified: "2026-12-22"
 faqs:
   - q: "What internet speed is best for watching UFC on IPTV in Canada?"
     a: "Aim for at least 25 Mbps of dedicated download speed for a single 1080p60 stream and 50 Mbps or higher for 4K Ultra HD feeds. Households running multiple phones, consoles, or TVs simultaneously should use an unlimited 100 Mbps+ fibre or cable plan."
@@ -76,8 +76,8 @@ Evaluating an IPTV subscription during an actual live evening sports window—ra
 
 Wow IPTV structures two straightforward tiers for Canadian households, scalable from 1 to 5 simultaneous devices depending on how many screens you run on fight night:
 
-- **Standard Plan ($13.99/mo for 1 device):** Includes +17K live channels and +100K VOD titles in crisp FHD & HD—ideal if you primarily watch 1080p60 live sports on one living-room TV or bedroom setup.
-- **Premium Plan ($16.99/mo for 1 device):** Expands access to +33K live channels and +120K VOD titles with full 4K, FHD & HD support—built for viewers with 4K TVs who want maximum international combat backup feeds and UHD event streams.
+- **Standard Plan (US$13.99/mo for 1 device):** Includes +17K live channels and +100K VOD titles in crisp FHD & HD—ideal if you primarily watch 1080p60 live sports on one living-room TV or bedroom setup.
+- **Premium Plan (US$16.99/mo for 1 device):** Expands access to +33K live channels and +120K VOD titles with full 4K, FHD & HD support—built for viewers with 4K TVs who want maximum international combat backup feeds and UHD event streams.
 
 Both plans scale cleanly across 1 to 5 devices, and you can compare full device configurations on our [IPTV pricing section](/#pricing), verify your home setup beforehand with a [free IPTV trial](/free-trial/), or reach our team on our [contact page](/contact/) or directly via WhatsApp at `+1 (209) 755-9199` for rapid activation and setup guidance.
 

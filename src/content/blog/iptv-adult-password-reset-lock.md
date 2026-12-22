@@ -9,7 +9,7 @@ category: "fix-iptv-problems"
 origin: "new"
 lang: "en-CA"
 datePublished: "2026-12-17"
-dateModified: "2026-12-17"
+dateModified: "2026-12-22"
 faqs:
   - q: "What is the default IPTV adult password on most players?"
     a: "There is no universal hardcoded password across all IPTV apps, though pre-configured builds and older set-top boxes commonly use 0000, 1234, or 1111 when a custom PIN has not been set. Modern apps such as TiviMate and IPTV Smarters Pro require you to create your own 4-digit PIN the first time you turn parental controls on."
@@ -110,8 +110,8 @@ Follow this checklist to secure every screen in your household:
 
 Before making a long-term change, you can test playlist layout, EPG organization, and family-friendly category filtering with a [free IPTV trial](/free-trial/) on your preferred player. If you run multiple TVs across your home, compare our [Standard and Premium plans](/#pricing):
 
-* **Standard Plan ($13.99/mo for 1 device):** Includes +17,000 live channels and +100,000 VOD titles in FHD & HD, scalable across 1 to 5 devices.
-* **Premium Plan ($16.99/mo for 1 device):** Expands to +33,000 live channels and +120,000 VOD titles in 4K, FHD & HD across 1 to 5 devices.
+* **Standard Plan (US$13.99/mo for 1 device):** Includes +17,000 live channels and +100,000 VOD titles in FHD & HD, scalable across 1 to 5 devices.
+* **Premium Plan (US$16.99/mo for 1 device):** Expands to +33,000 live channels and +120,000 VOD titles in 4K, FHD & HD across 1 to 5 devices.
 
 Need your playlist provisioned without adult categories, or need fresh Xtream Codes credentials after clearing app data? Reach our support desk directly on WhatsApp at **+1 (209) 755-9199** or visit our [contact page](/contact/) for fast assistance.
 

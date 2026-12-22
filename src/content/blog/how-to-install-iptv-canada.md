@@ -9,7 +9,7 @@ category: "devices-setup"
 origin: "mirrored"
 lang: "en-CA"
 datePublished: "2026-12-17"
-dateModified: "2026-12-17"
+dateModified: "2026-12-22"
 faqs:
   - q: "Should I use Xtream Codes or an M3U URL when installing IPTV?"
     a: "Use Xtream Codes whenever your player app supports it, because entering a server URL, username, and password is less error-prone on a TV remote than typing a long M3U link and automatically pulls in your electronic programme guide (EPG)."
@@ -18,7 +18,7 @@ faqs:
   - q: "Why does my Smart TV buffer even though I have fast fibre internet?"
     a: "Many Samsung Tizen and LG webOS Smart TVs ship with a 100 Mbps Fast Ethernet port and modest Wi-Fi antennas, which can bottleneck high-bitrate 4K streams. Switching to a strong 5 GHz Wi-Fi signal or connecting an external Fire TV Stick 4K Max, Apple TV 4K, or Android TV box usually solves the issue."
   - q: "Can I install IPTV on multiple devices in my Canadian home?"
-    a: "Yes. You can install a player app on as many devices as you own, and plans from Wow IPTV support 1 to 5 simultaneous connections across both Standard ($13.99/mo for 1 device) and Premium ($16.99/mo for 1 device) tiers."
+    a: "Yes. You can install a player app on as many devices as you own, and plans from Wow IPTV support 1 to 5 simultaneous connections across both Standard (US$13.99/mo for 1 device) and Premium (US$16.99/mo for 1 device) tiers."
 ---
 
 ## What Do You Need Before Installing IPTV in Canada?
@@ -108,7 +108,7 @@ Apple and desktop devices run IPTV natively through verified App Store apps or o
 2. **iPhone and iPad (iOS / iPadOS):** Download **Smarters Player Lite**, **GSE Smart IPTV**, or **VLC** from the Apple App Store. Enter your Xtream Codes credentials to browse live TV and VOD on the go, or use AirPlay to cast streams to a compatible television.
 3. **Windows PC and Mac (Windows 10/11 & macOS):** Download the free, open-source **[VLC media player from VideoLAN](https://www.videolan.org/vlc/)** for quick M3U playback: open VLC, press **Ctrl + N** (Windows) or **Cmd + N** (Mac), paste your `.m3u` URL into the Network Stream box, and open the Playlist view (**Ctrl + L** / **Cmd + L**) to browse channels. For a full TV-style EPG interface and VOD posters on desktop, install the Windows or macOS desktop build of **IPTV Smarters**.
 
-If you need help choosing between **Standard** ($13.99/mo for 1 device, +17K channels, +100K VOD in FHD & HD) and **Premium** ($16.99/mo for 1 device, +33K channels, +120K VOD in 4K, FHD & HD) across 1 to 5 devices, you can review all options on our [pricing section](/#pricing) or reach our team directly on WhatsApp at **+1 (209) 755-9199** via the [contact page](/contact/).
+If you need help choosing between **Standard** (US$13.99/mo for 1 device, +17K channels, +100K VOD in FHD & HD) and **Premium** (US$16.99/mo for 1 device, +33K channels, +120K VOD in 4K, FHD & HD) across 1 to 5 devices, you can review all options on our [pricing section](/#pricing) or reach our team directly on WhatsApp at **+1 (209) 755-9199** via the [contact page](/contact/).
 
 ## Frequently Asked Questions
 
@@ -126,4 +126,4 @@ Many Samsung Tizen and LG webOS Smart TVs ship with a 100 Mbps Fast Ethernet por
 
 ### Can I install IPTV on multiple devices in my Canadian home?
 
-Yes. You can install a player app on as many devices as you own, and plans from Wow IPTV support 1 to 5 simultaneous connections across both Standard ($13.99/mo for 1 device) and Premium ($16.99/mo for 1 device) tiers.
+Yes. You can install a player app on as many devices as you own, and plans from Wow IPTV support 1 to 5 simultaneous connections across both Standard (US$13.99/mo for 1 device) and Premium (US$16.99/mo for 1 device) tiers.

@@ -9,12 +9,12 @@ category: "apps-players"
 origin: "new"
 lang: "en-CA"
 datePublished: "2026-12-17"
-dateModified: "2026-12-17"
+dateModified: "2026-12-22"
 faqs:
   - q: "Does a TiviMate Premium subscription include live TV channels or movies?"
     a: "No. TiviMate is strictly an IPTV media player shell and does not include channels, sports feeds, or video-on-demand libraries; you must connect your own playlist credentials from a separate provider."
   - q: "How much does TiviMate Premium cost in Canada?"
-    a: "Official TiviMate Premium pricing through Google Play is roughly $9.99 USD per year (with a 7-day free trial) or about $33.99 to $34.99 USD for a one-time Lifetime licence, converted to CAD at checkout with applicable Canadian taxes."
+    a: "Official TiviMate Premium pricing through Google Play is roughly US$9.99 per year (with a 7-day free trial) or about US$33.99 to US$34.99 for a one-time Lifetime licence, converted to CAD at checkout with applicable Canadian taxes."
   - q: "How many devices can I use on one TiviMate Premium account?"
     a: "A single TiviMate Premium subscription covers up to five simultaneous Android TV, Google TV, or Amazon Fire TV devices, and you can swap or remove old devices anytime from your account."
   - q: "Can I install TiviMate Premium on Apple TV, Roku, Samsung, or LG smart TVs?"
@@ -41,7 +41,7 @@ If you do not yet have a playlist to load inside the player, you can pair TiviMa
 
 ## How Much Does TiviMate Premium Cost in Canada (Yearly vs. Lifetime)?
 
-Official TiviMate Premium pricing through Google Play offers two plans: a **Yearly subscription at roughly $9.99 USD per year** (including a 7-day free trial) or a **one-time Lifetime licence around $33.99 to $34.99 USD**. Both tiers unlock the exact same features across five devices, and Google Play automatically converts the checkout total into Canadian dollars alongside your province's GST, HST, or QST.
+Official TiviMate Premium pricing through Google Play offers two plans: a **Yearly subscription at roughly US$9.99 per year** (including a 7-day free trial) or a **one-time Lifetime licence around US$33.99 to US$34.99**. Both tiers unlock the exact same features across five devices, and Google Play automatically converts the checkout total into Canadian dollars alongside your province's GST, HST, or QST.
 
 For most Canadian cord-cutters, the **Lifetime plan pays for itself just after the third year** and eliminates recurring renewal headaches. Because one licence already covers five televisions or streaming sticks, splitting the cost across a living room, bedroom, and cottage setup makes the per-screen expense negligible compared to renting extra cable boxes every month.
 
@@ -83,7 +83,7 @@ How you pay for and activate TiviMate Premium depends on whether your device inc
 4. On an Android phone or tablet (or Android emulator), install the official [TiviMate Companion app](https://play.google.com/store/apps/details?id=ar.tvplayer.companion), create an account, and complete the Yearly or Lifetime Google Play purchase—or manage your purchase through [tivimate.com](https://tivimate.com/).
 5. Return to your Fire TV, open **TiviMate > Settings > Unlock Premium**, sign in with the exact email and password you registered, and name the device slot (for example, *"Living Room Fire Stick"*).
 
-Once TiviMate Premium is active, load your IPTV service using **Xtream Codes** rather than a raw M3U URL whenever possible—Xtream Codes pulls live channels, EPG schedules, catch-up flags, and VOD libraries automatically. Need a full walkthrough for entering server details or configuring other boxes? Follow our step-by-step [IPTV installation guide](/installation-guide/). If you are pairing TiviMate with Wow IPTV, you can choose between **Standard** (`$13.99/mo` for 1 device, +17K channels, +100K VOD, FHD & HD) and **Premium** (`$16.99/mo` for 1 device, +33K channels, +120K VOD, 4K, FHD & HD) scaled across 1 to 5 devices and ordered directly via WhatsApp at `+1 (209) 755-9199`.
+Once TiviMate Premium is active, load your IPTV service using **Xtream Codes** rather than a raw M3U URL whenever possible—Xtream Codes pulls live channels, EPG schedules, catch-up flags, and VOD libraries automatically. Need a full walkthrough for entering server details or configuring other boxes? Follow our step-by-step [IPTV installation guide](/installation-guide/). If you are pairing TiviMate with Wow IPTV, you can choose between **Standard** (`US$13.99/mo` for 1 device, +17K channels, +100K VOD, FHD & HD) and **Premium** (`US$16.99/mo` for 1 device, +33K channels, +120K VOD, 4K, FHD & HD) scaled across 1 to 5 devices and ordered directly via WhatsApp at `+1 (209) 755-9199`.
 
 ## Which TiviMate Premium Settings Improve Live Sports and Canadian TV Playback?
 
@@ -104,7 +104,7 @@ No. TiviMate is strictly an IPTV media player shell and does not include channel
 
 ### How much does TiviMate Premium cost in Canada?
 
-Official TiviMate Premium pricing through Google Play is roughly $9.99 USD per year (with a 7-day free trial) or about $33.99 to $34.99 USD for a one-time Lifetime licence, converted to CAD at checkout with applicable Canadian taxes.
+Official TiviMate Premium pricing through Google Play is roughly US$9.99 per year (with a 7-day free trial) or about US$33.99 to US$34.99 for a one-time Lifetime licence, converted to CAD at checkout with applicable Canadian taxes.
 
 ### How many devices can I use on one TiviMate Premium account?
 

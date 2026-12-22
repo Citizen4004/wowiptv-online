@@ -3,7 +3,7 @@ import { getCollection } from 'astro:content';
 import { CATEGORIES, DEVICE_SUBPAGES, PRICING_PLANS, SITE } from '../data/site';
 
 export const GET: APIRoute = async () => {
-  const posts = await getCollection('blog');
+  const posts = (await getCollection('blog')).filter((p) => !p.data.noIndex);
 
   const stdCards = PRICING_PLANS.standard.cards
     .map((c) => `  - ${c.duration} (1 Device): ${c.price}${c.perMonth ? ` (${c.perMonth})` : ''}`)
@@ -18,6 +18,7 @@ export const GET: APIRoute = async () => {
 
 ## Core Information
 - Brand: ${SITE.brandName}
+- Legal Business Name: ${SITE.legalName}
 - Domain: ${SITE.url}/
 - Target Market: ${SITE.targetCountry}
 - Sole Interactive Support & Ordering Channel: WhatsApp ${SITE.phoneDisplay} (https://wa.me/${SITE.whatsappDigits})

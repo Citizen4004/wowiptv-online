@@ -9,7 +9,7 @@ category: "devices-setup"
 origin: "new"
 lang: "en-CA"
 datePublished: "2026-12-17"
-dateModified: "2026-12-17"
+dateModified: "2026-12-22"
 faqs:
   - q: "Can I install IPTV apps on an iPhone or iPad without jailbreaking?"
     a: "Yes. Legitimate media players such as IPTV Smarters Player Lite, UHF, iPlayTV, GSE Smart IPTV, and VLC for iOS are available directly on the official Canadian Apple App Store and require no jailbreaking or sideloading."
@@ -102,7 +102,7 @@ Use these habits to avoid mid-month cellular overages or throttled speeds:
 
 If you watch on an iPhone during your commute, an iPad in the kitchen, and an AirPlay-connected TV in the living room, choosing a plan that supports multiple simultaneous connections prevents awkward "stream limit reached" interruptions when someone else turns on the TV at home.
 
-At Wow IPTV, our **Standard** plan (`$13.99/mo` for 1 device) includes **+17K channels** and **+100K VOD** in **FHD & HD**, while our **Premium** plan (`$16.99/mo` for 1 device) expands your lineup to **+33K channels** and **+120K VOD** in **4K, FHD & HD**. Both plans can be configured for **1 to 5 devices** and ordered directly via WhatsApp at `+1 (209) 755-9199`. You can compare device tiers on our [pricing overview](/#pricing), request a [free IPTV trial](/free-trial/) to test your favourite iOS player before committing, or visit our [contact page](/contact/) if you need help selecting an AirPlay-friendly setup.
+At Wow IPTV, our **Standard** plan (`US$13.99/mo` for 1 device) includes **+17K channels** and **+100K VOD** in **FHD & HD**, while our **Premium** plan (`US$16.99/mo` for 1 device) expands your lineup to **+33K channels** and **+120K VOD** in **4K, FHD & HD**. Both plans can be configured for **1 to 5 devices** and ordered directly via WhatsApp at `+1 (209) 755-9199`. You can compare device tiers on our [pricing overview](/#pricing), request a [free IPTV trial](/free-trial/) to test your favourite iOS player before committing, or visit our [contact page](/contact/) if you need help selecting an AirPlay-friendly setup.
 
 ## Frequently Asked Questions
 

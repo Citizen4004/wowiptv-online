@@ -9,7 +9,7 @@ category: "apps-players"
 origin: "new"
 lang: "en-CA"
 datePublished: "2026-12-17"
-dateModified: "2026-12-17"
+dateModified: "2026-12-22"
 faqs:
   - q: "Does Stremio have an official built-in IPTV or M3U player?"
     a: "No. Stremio is designed around a modular catalogue and add-on architecture for video on demand and web streams, so it does not include an official M3U parser, Xtream Codes client, or traditional live TV guide out of the box."
@@ -18,7 +18,7 @@ faqs:
   - q: "Why does Stremio buffer or feel slow when switching live IPTV channels?"
     a: "Stremio treats live streams like individual catalogue items rather than pre-buffered broadcast feeds, so it lacks instant channel zapping, native Electronic Program Guide (EPG) overlays, and dedicated IPTV hardware-decoder tuning found in apps like TiviMate or IPTV Smarters Pro."
   - q: "How many devices can I use if I pair a dedicated IPTV player with a subscription in Canada?"
-    a: "Dedicated player licences and channel subscriptions are separate. For example, Wow IPTV Standard ($13.99/mo for 1 device) and Premium ($16.99/mo for 1 device) plans can be configured across 1 to 5 devices so your household can run dedicated TV players on living-room screens alongside mobile apps."
+    a: "Dedicated player licences and channel subscriptions are separate. For example, Wow IPTV Standard (US$13.99/mo for 1 device) and Premium (US$16.99/mo for 1 device) plans can be configured across 1 to 5 devices so your household can run dedicated TV players on living-room screens alongside mobile apps."
 ---
 
 ## Can You Use Stremio for IPTV Live Channels in Canada?
@@ -81,7 +81,7 @@ Use this quick decision checklist to match your setup to the right software:
 
 * **Choose a TV-first IPTV player on living-room screens:** If you use Google TV, Nvidia Shield, or an Amazon Fire Stick, dedicated players like TiviMate or IPTV Smarters Pro load full EPG grids, favourites folders, and catch-up archives in seconds. Follow our step-by-step [installation guide](/installation-guide/) to set up your living-room box properly.
 * **Use Xtream Codes API instead of raw M3U files:** Rather than squeezing giant M3U playlists through third-party Stremio web wrappers, logging in directly with Xtream Codes keeps your Live TV, Movies, and Series neatly separated and updates channel lineups automatically.
-* **Pair your player with a stable Canadian-ready stream source:** No app can fix dead public playlists that buffer mid-broadcast. With **Wow IPTV**, you can choose **Wow IPTV Standard** (**$13.99/mo** for 1 device, **+17K channels**, **+100K VOD**, **FHD & HD**) or **Wow IPTV Premium** (**$16.99/mo** for 1 device, **+33K channels**, **+120K VOD**, **4K, FHD & HD**), scalable across **1 to 5 devices** for your whole household.
+* **Pair your player with a stable Canadian-ready stream source:** No app can fix dead public playlists that buffer mid-broadcast. With **Wow IPTV**, you can choose **Wow IPTV Standard** (**US$13.99/mo** for 1 device, **+17K channels**, **+100K VOD**, **FHD & HD**) or **Wow IPTV Premium** (**US$16.99/mo** for 1 device, **+33K channels**, **+120K VOD**, **4K, FHD & HD**), scalable across **1 to 5 devices** for your whole household.
 
 Want to test how cleanly dedicated Xtream Codes apps perform compared to Stremio IPTV addons on your own Canadian internet connection? Request a test line on our [free trial](/free-trial/) page, compare multi-device tiers on our [pricing section](/#pricing), reach us through our [contact page](/contact/), or message us directly on WhatsApp at **+1 (209) 755-9199** to get set up.
 
@@ -101,4 +101,4 @@ Stremio treats live streams like individual catalogue items rather than pre-buff
 
 ### How many devices can I use if I pair a dedicated IPTV player with a subscription in Canada?
 
-Dedicated player licences and channel subscriptions are separate. For example, Wow IPTV Standard ($13.99/mo for 1 device) and Premium ($16.99/mo for 1 device) plans can be configured across 1 to 5 devices so your household can run dedicated TV players on living-room screens alongside mobile apps.
+Dedicated player licences and channel subscriptions are separate. For example, Wow IPTV Standard (US$13.99/mo for 1 device) and Premium (US$16.99/mo for 1 device) plans can be configured across 1 to 5 devices so your household can run dedicated TV players on living-room screens alongside mobile apps.

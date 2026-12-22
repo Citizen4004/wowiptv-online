@@ -9,7 +9,7 @@ category: "fix-iptv-problems"
 origin: "mirrored"
 lang: "en-CA"
 datePublished: "2026-12-17"
-dateModified: "2026-12-17"
+dateModified: "2026-12-22"
 faqs:
   - q: "Is IPTV shut down in Canada?"
     a: "No. IPTV as a streaming technology is not shut down in Canada. However, Canadian Federal Court orders require major ISPs to block specific unauthorized live-sports streaming servers dynamically during major events, which can make an affected service appear completely offline on a home connection."
@@ -100,7 +100,7 @@ An unresponsive provider whose portal domain fails DNS resolution everywhere for
 - **Deleted support channels** or bounced messages where your reseller stops replying altogether.
 - **Constant "playlist expired" loops** despite holding valid receipts showing months left on your term.
 
-If your current provider vanished and you want dependable Canadian uptime backed by active support, compare Wow IPTV's [pricing plans](/#pricing): the **Standard** plan ($13.99/month for 1 device) includes +17K live channels and +100K VOD in FHD & HD, while the **Premium** plan ($16.99/month for 1 device) expands to +33K live channels and +120K VOD in 4K, FHD & HD—both available across 1 to 5 devices and activated directly via WhatsApp at `+1 (209) 755-9199`.
+If your current provider vanished and you want dependable Canadian uptime backed by active support, compare Wow IPTV's [pricing plans](/#pricing): the **Standard** plan (US$13.99/month for 1 device) includes +17K live channels and +100K VOD in FHD & HD, while the **Premium** plan (US$16.99/month for 1 device) expands to +33K live channels and +120K VOD in 4K, FHD & HD—both available across 1 to 5 devices and activated directly via WhatsApp at `+1 (209) 755-9199`.
 
 ### What to Send Support for a First-Reply Fix
 

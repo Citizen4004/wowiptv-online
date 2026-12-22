@@ -9,7 +9,7 @@ category: "devices-setup"
 origin: "mirrored"
 lang: "en-CA"
 datePublished: "2026-12-17"
-dateModified: "2026-12-17"
+dateModified: "2026-12-22"
 faqs:
   - q: "Is there a free IPTV app for Apple TV?"
     a: "Yes. VLC for Apple TV is completely free without ads or in-app upgrades for basic M3U playlists, while UHF and IPTV Smarters offer free tiers with optional paid unlocks for features such as multi-screen viewing, iCloud sync, or DVR recording."
@@ -107,7 +107,7 @@ Keep this pre-purchase checklist handy:
 - **Test with a short trial first:** Request a [free IPTV trial](/free-trial/) and watch a live sports game or 4K movie between 7:00 PM and 11:00 PM local time, when residential Bell, Rogers, and Telus nodes are busiest.
 - **Check App Store vs. IPTV billing separately:** Paying for an app like IPTVX or UHF only unlocks the *player software*; it never includes channels or VOD content.
 - **Match device connections to your household:** If you plan to run an Apple TV in the living room plus an iPad in the bedroom or a Smart TV in the basement simultaneously, verify your subscription covers multiple concurrent connections.
-- **Compare channel depth and 4K availability:** Review [Wow IPTV pricing plans](/#pricing) before choosing a tier—the **Standard Plan** ($13.99/mo for 1 device) includes +17K live channels and +100K VOD titles in FHD and HD, while the **Premium Plan** ($16.99/mo for 1 device) expands to +33K live channels and +120K VOD titles with full **4K**, FHD, and HD support, both configurable across 1 to 5 devices and ordered directly via WhatsApp at **+1 (209) 755-9199**.
+- **Compare channel depth and 4K availability:** Review [Wow IPTV pricing plans](/#pricing) before choosing a tier—the **Standard Plan** (US$13.99/mo for 1 device) includes +17K live channels and +100K VOD titles in FHD and HD, while the **Premium Plan** (US$16.99/mo for 1 device) expands to +33K live channels and +120K VOD titles with full **4K**, FHD, and HD support, both configurable across 1 to 5 devices and ordered directly via WhatsApp at **+1 (209) 755-9199**.
 
 ## Frequently Asked Questions
 

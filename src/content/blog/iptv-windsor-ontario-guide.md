@@ -9,7 +9,9 @@ category: "iptv-by-city"
 origin: "new"
 lang: "en-CA"
 datePublished: "2026-12-17"
-dateModified: "2026-12-17"
+dateModified: "2026-12-22"
+noIndex: true
+mergedInto: "iptv-ontario-province-guide"
 faqs:
   - q: "Is IPTV legal to use in Windsor, Ontario?"
     a: "Yes. IPTV technology and media players such as VLC and Kodi are completely legal in Windsor and across Canada. Viewers should choose authorized, reputable services and avoid unverified pirate add-ons or streams that infringe Canada's Copyright Act."

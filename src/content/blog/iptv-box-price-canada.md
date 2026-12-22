@@ -9,7 +9,7 @@ category: "devices-setup"
 origin: "new"
 lang: "en-CA"
 datePublished: "2026-12-17"
-dateModified: "2026-12-17"
+dateModified: "2026-12-22"
 faqs:
   - q: "What is the average IPTV box price in Canada?"
     a: "In Canada, entry-level 4K streaming sticks cost roughly $40 to $85 CAD, mid-range Google TV boxes sit around $130 CAD, dedicated IPTV boxes from Formuler or BuzzTV run $145 to $330 CAD, and flagship hubs like the Nvidia Shield TV Pro or Apple TV 4K range from $260 to $429 CAD before provincial taxes."
@@ -56,8 +56,8 @@ In Canada, traditional cable and satellite bundles often climb well past $80 to 
 
 At Wow IPTV, for example, plans stay transparent and device-agnostic:
 
-* **Standard Plan (`$13.99/mo` for 1 device):** Includes **+17K live channels** and **+100K VOD titles** in **FHD & HD**, ideal for budget sticks and 1080p televisions.
-* **Premium Plan (`$16.99/mo` for 1 device):** Unlocks **+33K live channels** and **+120K VOD titles** in **4K, FHD & HD**, tailored for Gigabit-connected 4K boxes and large living-room screens.
+* **Standard Plan (`US$13.99/mo` for 1 device):** Includes **+17K live channels** and **+100K VOD titles** in **FHD & HD**, ideal for budget sticks and 1080p televisions.
+* **Premium Plan (`US$16.99/mo` for 1 device):** Unlocks **+33K live channels** and **+120K VOD titles** in **4K, FHD & HD**, tailored for Gigabit-connected 4K boxes and large living-room screens.
 * **Multi-device flexibility:** Both plans scale cleanly from **1 to 5 devices**, so a single household can pair one primary living-room box with secondary bedroom sticks or tablets under one account.
 
 You can compare connection counts and plan tiers in our [pricing overview](/#pricing), or test stream stability on your current hardware with a [free IPTV trial](/free-trial/) before committing. When you are ready to activate or upgrade across 1 to 5 devices, orders are handled directly via WhatsApp at `+1 (209) 755-9199`.
@@ -84,9 +84,9 @@ A complete first-year Canadian IPTV setup—combining retail hardware plus 12 mo
 
 | Setup Profile | Recommended Hardware | Suggested Wow IPTV Tier | Year 1 Total Estimate (Hardware + 12 Months) | Year 2 Ongoing Hardware Cost |
 | :--- | :--- | :--- | :--- | :--- |
-| **Budget Bedroom / Condo Setup** | Fire TV Stick 4K Max (~$79.99 CAD) | Standard (`$13.99/mo`, 1 device) | ~$80 CAD hardware + `$167.88` service | **$0** (hardware owned) |
-| **Balanced Living-Room 4K Setup** | Google TV Streamer 4K (~$129.99 CAD) + HDMI cable (~$15 CAD) | Premium (`$16.99/mo`, 1 device) | ~$145 CAD hardware + `$203.88` service | **$0** (hardware owned) |
-| **Dedicated Receiver Setup** | Formuler Z11 Pro Max (~$220–$260 CAD) | Premium (`$16.99/mo`, 1 device) | ~$240 CAD hardware + `$203.88` service | **$0** (hardware owned) |
+| **Budget Bedroom / Condo Setup** | Fire TV Stick 4K Max (~$79.99 CAD) | Standard (`US$13.99/mo`, 1 device) | ~$80 CAD hardware + `US$167.88` service | **$0** (hardware owned) |
+| **Balanced Living-Room 4K Setup** | Google TV Streamer 4K (~$129.99 CAD) + HDMI cable (~$15 CAD) | Premium (`US$16.99/mo`, 1 device) | ~$145 CAD hardware + `US$203.88` service | **$0** (hardware owned) |
+| **Dedicated Receiver Setup** | Formuler Z11 Pro Max (~$220–$260 CAD) | Premium (`US$16.99/mo`, 1 device) | ~$240 CAD hardware + `US$203.88` service | **$0** (hardware owned) |
 
 *Note: Hardware figures above reflect typical Canadian retail pricing before applicable provincial taxes, while subscription figures reflect 12 months at standard single-device monthly rates.*
 

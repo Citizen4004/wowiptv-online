@@ -9,7 +9,7 @@ category: "devices-setup"
 origin: "new"
 lang: "en-CA"
 datePublished: "2026-12-17"
-dateModified: "2026-12-17"
+dateModified: "2026-12-22"
 faqs:
   - q: "What is the best Android TV box for IPTV in Canada?"
     a: "The NVIDIA Shield TV Pro is the top overall Android TV box for IPTV thanks to its Gigabit Ethernet, dual USB 3.0 ports, and AI 4K upscaling, while the Google TV Streamer (4K) is the best mainstream retail box available across Canada with 4 GB RAM, 32 GB storage, and built-in Gigabit Ethernet."
@@ -99,7 +99,7 @@ Once your box arrives, getting from the initial welcome screen to live channels 
 4. **Pair your IPTV subscription:** Enter your **Xtream Codes API** login (server URL, username, and password) or M3U playlist link. For step-by-step screenshots and player tips, check our [IPTV installation guide](/installation-guide/).
 5. **Optimize player settings:** Enable **Hardware decoding** for video, trim **Past days to keep EPG** to 1–2 days to save storage, and hide unused international channel groups so your guide opens instantly.
 
-If you still need a reliable subscription to pair with your new hardware, Wow IPTV offers two straightforward plans scalable across **1 to 5 devices**: **Standard** at **`$13.99/mo`** for 1 device (+17K channels, +100K VOD, FHD & HD) and **Premium** at **`$16.99/mo`** for 1 device (+33K channels, +120K VOD, 4K, FHD & HD). You can review full multi-device options on our [pricing section](/#pricing), request a [free IPTV trial](/free-trial/) to test your box first, or order directly via WhatsApp at **`+1 (209) 755-9199`**.
+If you still need a reliable subscription to pair with your new hardware, Wow IPTV offers two straightforward plans scalable across **1 to 5 devices**: **Standard** at **`US$13.99/mo`** for 1 device (+17K channels, +100K VOD, FHD & HD) and **Premium** at **`US$16.99/mo`** for 1 device (+33K channels, +120K VOD, 4K, FHD & HD). You can review full multi-device options on our [pricing section](/#pricing), request a [free IPTV trial](/free-trial/) to test your box first, or order directly via WhatsApp at **`+1 (209) 755-9199`**.
 
 ## Frequently Asked Questions
 

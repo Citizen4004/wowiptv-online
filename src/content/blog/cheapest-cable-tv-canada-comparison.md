@@ -9,12 +9,12 @@ category: "learn-iptv"
 origin: "new"
 lang: "en-CA"
 datePublished: "2026-12-17"
-dateModified: "2026-12-17"
+dateModified: "2026-12-22"
 faqs:
   - q: "What is the cheapest cable TV package available in Canada?"
     a: "Under CRTC regulations, every major Canadian television provider must offer a basic package capped at $25 per month before taxes, covering local stations and mandatory public-interest channels. Once set-top box rentals and regional taxes are added, the actual monthly bill typically lands between $35 and $45."
   - q: "How much does IPTV cost per year in Canada compared to basic cable?"
-    a: "A reliable single-device IPTV subscription generally costs between $168 and $204 per year—for example, Wow IPTV Standard at $13.99/mo or Premium at $16.99/mo—without monthly receiver rentals. By contrast, basic cable with a rented box and one sports add-on commonly exceeds $650 to $900 annually."
+    a: "A reliable single-device IPTV subscription generally costs between $168 and $204 per year—for example, Wow IPTV Standard at US$13.99/mo or Premium at US$16.99/mo—without monthly receiver rentals. By contrast, basic cable with a rented box and one sports add-on commonly exceeds $650 to $900 annually."
   - q: "Does the $25 CRTC basic cable package include TSN or Sportsnet?"
     a: "No. Canada's $25 basic tier excludes specialty sports channels such as TSN, Sportsnet, and RDS. Adding live hockey, basketball, or baseball broadcasts requires pick-and-pay selections or themed sports packs that frequently double your monthly TV bill."
   - q: "Can I use my existing Smart TV or Firestick instead of renting a cable box?"
@@ -34,7 +34,7 @@ In practice, almost no household pays a flat $25 multiplied by 12. Once you acco
 | **CRTC "Skinny Basic" Cable (App-Only)** | ~$25.00 / mo | Usually requires carrier home internet; $0 box fee if using TV app | ~$300 / yr (TV portion only) | 23–35 local/mandatory channels; no TSN/Sportsnet |
 | **Skinny Basic + 1 Rented Set-Top Box** | $25.00 + $10–$15 box | Mandatory receiver/PVR fee pushes real bill to $35–$40+/mo | $420 – $480+ / yr | Local broadcasts only; no specialty sports or movies |
 | **Basic Cable + Sports Theme Pack + Box** | $55 – $85+ / mo | Theme packs, PVR fee, and post-promo rate adjustments | $660 – $1,020+ / yr | Adds regional sports and select specialty networks |
-| **Mid-Market IPTV (e.g., Wow IPTV)** | $13.99 – $16.99 / mo (1 device) | Uses your existing Smart TV or Firestick; scales 1 to 5 devices | $167.88 – $203.88 / yr (1 device) | Standard (+17K ch / +100K VOD) or Premium (+33K ch / +120K VOD) |
+| **Mid-Market IPTV (e.g., Wow IPTV)** | US$13.99 – US$16.99 / mo (1 device) | Uses your existing Smart TV or Firestick; scales 1 to 5 devices | $167.88 – $203.88 / yr (1 device) | Standard (+17K ch / +100K VOD) or Premium (+33K ch / +120K VOD) |
 | **Free Ad-Supported Apps + OTA Antenna** | $0 / mo | One-time ~$40–$80 indoor antenna if near a broadcast tower | $0 / yr recurring | CBC Gem, local OTA news, limited live pro sports |
 
 ## Why Does a $25 "Skinny Basic" Cable Package Rarely Stay at $25 a Month?
@@ -57,8 +57,8 @@ Some carriers now let subscribers bypass physical set-top boxes through app-base
 
 To put real numbers on the comparison, look at [Wow IPTV pricing](/#pricing):
 
-- **Standard Plan ($13.99/mo for 1 device):** Includes `+17K` live channels and `+100K` VOD titles in FHD & HD, working out to **$167.88/year** at the single-month rate.
-- **Premium Plan ($16.99/mo for 1 device):** Expands capacity to `+33K` live channels and `+120K` VOD titles in 4K, FHD & HD, totalling **$203.88/year** at the single-month rate.
+- **Standard Plan (US$13.99/mo for 1 device):** Includes `+17K` live channels and `+100K` VOD titles in FHD & HD, working out to **$167.88/year** at the single-month rate.
+- **Premium Plan (US$16.99/mo for 1 device):** Expands capacity to `+33K` live channels and `+120K` VOD titles in 4K, FHD & HD, totalling **$203.88/year** at the single-month rate.
 - **Multi-device scaling (1 to 5 devices):** Instead of paying $12+ per month per extra rented cable box, you choose the exact connection count your household needs—whether one living-room TV or up to five simultaneous screens across bedrooms and tablets.
 
 Equally important is setup simplicity. Rather than booking a technician visit, you install a compatible player on your Smart TV, Fire TV Stick, Apple TV, or Android box using our step-by-step [installation guide](/installation-guide/), then confirm stream performance on your own home connection with a [free trial](/free-trial/) before committing. Support and plan orders are handled directly via WhatsApp at `+1 (209) 755-9199`, without long call-centre hold times.
@@ -95,7 +95,7 @@ Under CRTC regulations, every major Canadian television provider must offer a ba
 
 ### How much does IPTV cost per year in Canada compared to basic cable?
 
-A reliable single-device IPTV subscription generally costs between $168 and $204 per year—for example, Wow IPTV Standard at $13.99/mo or Premium at $16.99/mo—without monthly receiver rentals. By contrast, basic cable with a rented box and one sports add-on commonly exceeds $650 to $900 annually.
+A reliable single-device IPTV subscription generally costs between $168 and $204 per year—for example, Wow IPTV Standard at US$13.99/mo or Premium at US$16.99/mo—without monthly receiver rentals. By contrast, basic cable with a rented box and one sports add-on commonly exceeds $650 to $900 annually.
 
 ### Does the $25 CRTC basic cable package include TSN or Sportsnet?
 

@@ -9,7 +9,7 @@ category: "fix-iptv-problems"
 origin: "new"
 lang: "en-CA"
 datePublished: "2026-12-17"
-dateModified: "2026-12-17"
+dateModified: "2026-12-22"
 faqs:
   - q: "Does Rogers throttle IPTV traffic in Canada?"
     a: "Under Canada's CRTC Internet Traffic Management Practices (ITMP) framework, Rogers cannot arbitrarily block or degrade specific IPTV apps without transparent disclosure. Most evening Rogers IPTV buffering comes from Ignite Gateway band steering onto 2.4 GHz Wi-Fi, locked ISP DNS routing, IPv6 passthrough quirks, or local node congestion between 7:00 PM and 11:00 PM."
@@ -100,7 +100,7 @@ Check these four player and routing adjustments before concluding your line has 
 - **Tune buffer / network caching to 3–5 seconds:** In players built on [VideoLAN's VLC media engine](https://www.videolan.org/vlc/), raising network caching to `1500 ms–3000 ms` gives your player enough headroom to ride out evening cable jitter without making channel surfing feel sluggish.
 - **Use a Canadian VPN strictly as a diagnostic test:** If wired Ethernet playback still freezes exclusively between 7:30 PM and 10:30 PM, connect a lightweight WireGuard VPN server in Toronto, Montreal, or Vancouver. If the buffer vanishes immediately, your Rogers regional peering route to that stream server was congested; if it still buffers, check your local player settings or stream source.
 
-If you are setting up a new device from scratch, follow our step-by-step [installation guide](/installation-guide/) or browse more network walkthroughs in our [fix IPTV problems guides](/category/fix-iptv-problems/). Once your Rogers Ignite network is tuned and you want a stable, high-bitrate Canadian lineup to run on it, Wow IPTV offers **Standard** (`$13.99/mo` for 1 device, `+17K` channels, `+100K` VOD in FHD & HD) and **Premium** (`$16.99/mo` for 1 device, `+33K` channels, `+120K` VOD in 4K, FHD & HD) across 1 to 5 devices—compare tiers on our [IPTV pricing plans](/#pricing) or message us on WhatsApp at **+1 (209) 755-9199** to order or request a test.
+If you are setting up a new device from scratch, follow our step-by-step [installation guide](/installation-guide/) or browse more network walkthroughs in our [fix IPTV problems guides](/category/fix-iptv-problems/). Once your Rogers Ignite network is tuned and you want a stable, high-bitrate Canadian lineup to run on it, Wow IPTV offers **Standard** (`US$13.99/mo` for 1 device, `+17K` channels, `+100K` VOD in FHD & HD) and **Premium** (`US$16.99/mo` for 1 device, `+33K` channels, `+120K` VOD in 4K, FHD & HD) across 1 to 5 devices—compare tiers on our [IPTV pricing plans](/#pricing) or message us on WhatsApp at **+1 (209) 755-9199** to order or request a test.
 
 ## Frequently Asked Questions
 

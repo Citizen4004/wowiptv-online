@@ -9,7 +9,7 @@ category: "devices-setup"
 origin: "new"
 lang: "en-CA"
 datePublished: "2026-12-17"
-dateModified: "2026-12-17"
+dateModified: "2026-12-22"
 faqs:
   - q: "What is the best replacement IPTV remote control in Canada?"
     a: "An official OEM Bluetooth replacement—such as the Amazon Alexa Voice Remote, Google TV replacement remote, or USB-C Apple Siri Remote—is the most reliable choice for streaming sticks because it preserves voice search and firmware updates. For dedicated Formuler IPTV boxes, the Formuler BT1 offers dedicated TV guide and programmable hotkeys."
@@ -101,7 +101,7 @@ Most unresponsive IPTV remote control problems stem from weak alkaline batteries
 * **Power-cycle the HDMI-CEC chain:** Unplug both the television and the streaming box from the wall for 60 seconds, plug the TV in first, and then reconnect the streamer to rebuild the CEC device table.
 * **Test with a smartphone app remote:** If your phone navigates menus normally while the physical remote stays dead, you have isolated the fault to the physical remote's battery contacts, Bluetooth radio, or IR blaster.
 
-Still deciding which box, remote layout, or subscription tier fits your household? Browse more hardware walkthroughs in our [devices and setup guides](/category/devices-setup/), compare our **Standard** ($13.99/mo 1-device, +17K channels, +100K VOD, FHD & HD) and **Premium** ($16.99/mo 1-device, +33K channels, +120K VOD, 4K, FHD & HD) plans for 1 to 5 devices on the [pricing section](/#pricing), or reach our team directly on WhatsApp at `+1 (209) 755-9199` for personalized setup assistance.
+Still deciding which box, remote layout, or subscription tier fits your household? Browse more hardware walkthroughs in our [devices and setup guides](/category/devices-setup/), compare our **Standard** (US$13.99/mo 1-device, +17K channels, +100K VOD, FHD & HD) and **Premium** (US$16.99/mo 1-device, +33K channels, +120K VOD, 4K, FHD & HD) plans for 1 to 5 devices on the [pricing section](/#pricing), or reach our team directly on WhatsApp at `+1 (209) 755-9199` for personalized setup assistance.
 
 ## Frequently Asked Questions
 

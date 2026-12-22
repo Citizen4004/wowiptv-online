@@ -9,7 +9,7 @@ category: "apps-players"
 origin: "new"
 lang: "en-CA"
 datePublished: "2026-12-17"
-dateModified: "2026-12-17"
+dateModified: "2026-12-22"
 faqs:
   - q: "Can Plex play IPTV M3U playlists natively without Threadfin?"
     a: "No. Plex Media Server's Live TV and DVR engine only detects physical or emulated network tuners such as HDHomeRun devices, so you need an M3U-to-tuner proxy like Threadfin to bridge your IPTV playlist and XMLTV guide into Plex."
@@ -85,7 +85,7 @@ Work through these targeted fixes if live broadcasts pause, pixelate, or take to
 
 Plex is the best choice when you want live Canadian channels and scheduled DVR recordings living inside the same library as your personal movies, photos, and music, while a dedicated IPTV player remains faster for browsing huge on-demand catalogues. Because Plex Live TV & DVR only indexes linear broadcast feeds, it will not import VOD movie or series folders from your IPTV playlist.
 
-A practical hybrid setup works well for many Canadian homes. If you run **Wow IPTV**, you can choose between **Standard** ($13.99/mo for 1 device, featuring 17,000+ live channels and 100,000+ VOD titles in FHD and HD) and **Premium** ($16.99/mo for 1 device, featuring 33,000+ live channels and 120,000+ VOD titles in 4K, FHD, and HD), with flexible **1 to 5 device** allowances across our [pricing plans](/#pricing). Assigning one or two connections to your Plex + Threadfin server handles everyday live TV and hockey recordings, while another connection on a living-room streaming box lets you browse the full 100,000+ to 120,000+ VOD library instantaneously.
+A practical hybrid setup works well for many Canadian homes. If you run **Wow IPTV**, you can choose between **Standard** (US$13.99/mo for 1 device, featuring 17,000+ live channels and 100,000+ VOD titles in FHD and HD) and **Premium** (US$16.99/mo for 1 device, featuring 33,000+ live channels and 120,000+ VOD titles in 4K, FHD, and HD), with flexible **1 to 5 device** allowances across our [pricing plans](/#pricing). Assigning one or two connections to your Plex + Threadfin server handles everyday live TV and hockey recordings, while another connection on a living-room streaming box lets you browse the full 100,000+ to 120,000+ VOD library instantaneously.
 
 If you prefer an open-source media server that ingests M3U playlists and XMLTV guides natively without a separate Threadfin container, [Jellyfin's Live TV system](https://jellyfin.org/docs/general/server/live-tv/) is also worth comparing before you build your server stack. Need help confirming M3U/XMLTV format details or picking the right multi-device tier for your home server? Reach out via our [contact page](/contact/) or message our team directly on WhatsApp at `+1 (209) 755-9199`.
 

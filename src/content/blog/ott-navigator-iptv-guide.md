@@ -9,7 +9,7 @@ category: "apps-players"
 origin: "new"
 lang: "en-CA"
 datePublished: "2026-12-17"
-dateModified: "2026-12-17"
+dateModified: "2026-12-22"
 faqs:
   - q: "Is OTT Navigator IPTV free to use on Android TV?"
     a: "Yes, OTT Navigator offers a free tier with core live TV playback, Xtream Codes and M3U playlist support, and EPG loading. Upgrading to Premium unlocks multi-playlist merging, Picture-in-Picture multi-view, automated backups, and advanced filtering."
@@ -93,8 +93,8 @@ Start by opening **Settings > Lists > Categories** (or long-pressing a group hea
 
 When pairing OTT Navigator with a reliable channel line-up, make sure your plan covers both your resolution needs and the number of TVs or PiP streams running at once. Wow IPTV offers two straightforward tiers across 1 to 5 simultaneous devices, ordered directly via WhatsApp at `+1 (209) 755-9199`:
 
-* **Standard Plan (`$13.99/mo` for 1 device):** Includes +17K live channels and +100K VOD titles in crisp FHD & HD—well suited for everyday living-room viewing on 1080p TVs or secondary bedrooms.
-* **Premium Plan (`$16.99/mo` for 1 device):** Unlocks +33K live channels and +120K VOD titles in 4K, FHD & HD—ideal for power users running 4K big-screen TVs, sports multi-view, and larger international channel line-ups.
+* **Standard Plan (`US$13.99/mo` for 1 device):** Includes +17K live channels and +100K VOD titles in crisp FHD & HD—well suited for everyday living-room viewing on 1080p TVs or secondary bedrooms.
+* **Premium Plan (`US$16.99/mo` for 1 device):** Unlocks +33K live channels and +120K VOD titles in 4K, FHD & HD—ideal for power users running 4K big-screen TVs, sports multi-view, and larger international channel line-ups.
 
 Compare device tiers on our [pricing overview](/#pricing), or reach our team through our [contact page](/contact/) if you need help picking the right multi-device allocation before configuring your playlists.
 

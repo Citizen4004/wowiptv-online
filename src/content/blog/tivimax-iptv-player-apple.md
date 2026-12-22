@@ -9,7 +9,7 @@ category: "apps-players"
 origin: "new"
 lang: "en-CA"
 datePublished: "2026-12-17"
-dateModified: "2026-12-17"
+dateModified: "2026-12-22"
 faqs:
   - q: "Does TiviMax IPTV Player include any Canadian TV channels or movies?"
     a: "No. TiviMax IPTV Player is strictly a media player shell and ships with zero pre-loaded channels, live sports streams, or VOD libraries. You must enter an active Xtream Codes API login, M3U playlist, or Stalker Portal from your own provider before content appears."
@@ -18,7 +18,7 @@ faqs:
   - q: "Should I set up TiviMax using Xtream Codes API or an M3U link?"
     a: "Use Xtream Codes API whenever your provider supplies it. Entering a server URL, username, and password automatically organizes Live TV, Movies, and Series while syncing your Electronic Program Guide (EPG) without manual XMLTV uploads."
   - q: "Can I use one IPTV subscription across Apple TV and iOS with TiviMax?"
-    a: "Player apps and IPTV plans are separate. For instance, Wow IPTV Standard ($13.99/mo for 1 device) and Premium ($16.99/mo for 1 device) scale across 1 to 5 devices, letting you stream simultaneously on an Apple TV 4K in the living room and an iPhone or iPad."
+    a: "Player apps and IPTV plans are separate. For instance, Wow IPTV Standard (US$13.99/mo for 1 device) and Premium (US$16.99/mo for 1 device) scale across 1 to 5 devices, letting you stream simultaneously on an Apple TV 4K in the living room and an iPhone or iPad."
 ---
 
 ## What Is TiviMax IPTV Player and Why Do Apple Users Choose It?
@@ -87,8 +87,8 @@ Because TiviMax IPTV Player contains zero channels on its own, your streaming qu
 
 **Wow IPTV** supplies ready-to-paste Xtream Codes and M3U details engineered to load cleanly inside TiviMax across Apple TV, iPhone, iPad, and Mac:
 
-* **Wow IPTV Standard ($13.99/mo for 1 device):** Delivers **+17K live channels** and **+100K VOD** titles in crisp **FHD & HD**—ideal for iPads, MacBooks, and secondary bedroom Apple TVs.
-* **Wow IPTV Premium ($16.99/mo for 1 device):** Unlocks **+33K live channels** and **+120K VOD** titles in **4K, FHD & HD**—built to take full advantage of an Apple TV 4K paired with a large-screen UHD television.
+* **Wow IPTV Standard (US$13.99/mo for 1 device):** Delivers **+17K live channels** and **+100K VOD** titles in crisp **FHD & HD**—ideal for iPads, MacBooks, and secondary bedroom Apple TVs.
+* **Wow IPTV Premium (US$16.99/mo for 1 device):** Unlocks **+33K live channels** and **+120K VOD** titles in **4K, FHD & HD**—built to take full advantage of an Apple TV 4K paired with a large-screen UHD television.
 * **Multi-device Canadian households:** Both Standard and Premium tiers scale flexibly from **1 to 5 devices**, so family members can watch live sports in the living room on TiviMax while someone else streams a series on an iPhone or iPad simultaneously.
 
 Ready to see how fast TiviMax loads channels on your Apple TV or iOS device? Request a test line through our [free trial](/free-trial/) page, review multi-screen options under our [pricing plans](/#pricing), or message us directly on WhatsApp at **+1 (209) 755-9199** to get set up.
@@ -109,4 +109,4 @@ Use Xtream Codes API whenever your provider supplies it. Entering a server URL, 
 
 ### Can I use one IPTV subscription across Apple TV and iOS with TiviMax?
 
-Player apps and IPTV plans are separate. For instance, Wow IPTV Standard ($13.99/mo for 1 device) and Premium ($16.99/mo for 1 device) scale across 1 to 5 devices, letting you stream simultaneously on an Apple TV 4K in the living room and an iPhone or iPad.
+Player apps and IPTV plans are separate. For instance, Wow IPTV Standard (US$13.99/mo for 1 device) and Premium (US$16.99/mo for 1 device) scale across 1 to 5 devices, letting you stream simultaneously on an Apple TV 4K in the living room and an iPhone or iPad.

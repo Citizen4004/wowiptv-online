@@ -3,7 +3,7 @@ import { getCollection } from 'astro:content';
 import { SITE } from '../data/site';
 
 export const GET: APIRoute = async () => {
-  const posts = await getCollection('blog');
+  const posts = (await getCollection('blog')).filter((p) => !p.data.noIndex);
   const urls = posts
     .sort((a, b) => a.id.localeCompare(b.id))
     .map(

@@ -9,7 +9,7 @@ category: "learn-iptv"
 origin: "new"
 lang: "en-CA"
 datePublished: "2026-12-17"
-dateModified: "2026-12-17"
+dateModified: "2026-12-22"
 faqs:
   - q: "What is the easiest way to use IPTV right after subscribing?"
     a: "Sign in to your IPTV player using the Xtream Codes API details (server URL, username, and password) provided after activation. Unlike a raw M3U link, Xtream Codes automatically organises your Live TV channels, VOD movies, series, and EPG guide into separate menus."
@@ -40,7 +40,7 @@ If you have not installed a player app on your Fire TV Stick, Google TV, Apple T
 
 Open the **Live TV** menu, browse through regional folders such as *Canada English*, *Canada French*, or *Sports*, and pin your go-to stations into a **Favourites** group so you never scroll through thousands of feeds every evening. Taking five minutes to organise your channel list on day one turns an overwhelming catalogue into a fast, familiar living-room setup.
 
-Large IPTV lineups—such as Wow IPTV's Standard plan (+17,000 channels and +100,000 VOD titles in FHD and HD at $13.99/mo for 1 device) or Premium plan (+33,000 channels and +120,000 VOD titles in 4K, FHD, and HD at $16.99/mo for 1 device), configurable for 1 to 5 devices—span dozens of countries and languages. Without curation, finding tonight's game or local news broadcast takes unnecessary clicks.
+Large IPTV lineups—such as Wow IPTV's Standard plan (+17,000 channels and +100,000 VOD titles in FHD and HD at US$13.99/mo for 1 device) or Premium plan (+33,000 channels and +120,000 VOD titles in 4K, FHD, and HD at US$16.99/mo for 1 device), configurable for 1 to 5 devices—span dozens of countries and languages. Without curation, finding tonight's game or local news broadcast takes unnecessary clicks.
 
 * **Pin 15 to 30 core Canadian channels first:** Add your local CBC, CTV, Global, Citytv, TVA, or Radio-Canada affiliates alongside sports staples like TSN, Sportsnet, and RDS.
 * **Hide categories you never watch:** In players like TiviMate or IPTV Smarters Pro, open *Manage Groups* and toggle off unused international folders. Hiding inactive categories shrinks menu load times and keeps EPG memory usage low on older streaming sticks.

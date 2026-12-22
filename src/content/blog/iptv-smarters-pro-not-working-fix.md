@@ -9,7 +9,7 @@ category: "fix-iptv-problems"
 origin: "new"
 lang: "en-CA"
 datePublished: "2026-12-17"
-dateModified: "2026-12-17"
+dateModified: "2026-12-22"
 faqs:
   - q: "Why does IPTV Smarters Pro show a black screen with audio only?"
     a: "A black screen with working audio means your device connected to the stream successfully, but the active video decoder cannot render the channel's codec. Open IPTV Smarters Pro Settings, go to Player Selection or Player Settings, and switch between Hardware Decoder and Software Decoder (or select VLC/ExoPlayer), then set your stream format to HLS (.m3u8)."
@@ -83,7 +83,7 @@ Apply these network fixes in order:
 - **Move off crowded 2.4 GHz Wi-Fi:** Connect your living-room streaming box over wired Ethernet (or a USB Ethernet adapter on Firestick) or lock it onto your **5 GHz** Wi-Fi band, avoiding Bluetooth and neighbouring apartment interference.
 - **Test a Canadian VPN server during evening drops:** If streams work at 2:00 PM but fail every night during live sports, enable a reputable VPN routed through Toronto, Montreal, or Vancouver as a diagnostic test. If playback immediately stabilizes, your ISP was throttling or poorly peering that specific route.
 
-If your app settings and home network are fully tuned and you still deal with unstable feeds or chronic login timeouts, Wow IPTV delivers reliable Canadian and international coverage across **Standard** (`$13.99/mo` for 1 device, `+17K` channels, `+100K` VOD in FHD & HD) and **Premium** (`$16.99/mo` for 1 device, `+33K` channels, `+120K` VOD in 4K, FHD & HD) plans supporting 1 to 5 devices. You can compare options on our [IPTV pricing plans](/#pricing), explore more troubleshooting guides in [Fix IPTV Problems](/category/fix-iptv-problems/), or reach support directly on our [contact page](/contact/) and via WhatsApp at **+1 (209) 755-9199**.
+If your app settings and home network are fully tuned and you still deal with unstable feeds or chronic login timeouts, Wow IPTV delivers reliable Canadian and international coverage across **Standard** (`US$13.99/mo` for 1 device, `+17K` channels, `+100K` VOD in FHD & HD) and **Premium** (`US$16.99/mo` for 1 device, `+33K` channels, `+120K` VOD in 4K, FHD & HD) plans supporting 1 to 5 devices. You can compare options on our [IPTV pricing plans](/#pricing), explore more troubleshooting guides in [Fix IPTV Problems](/category/fix-iptv-problems/), or reach support directly on our [contact page](/contact/) and via WhatsApp at **+1 (209) 755-9199**.
 
 ## Frequently Asked Questions
 

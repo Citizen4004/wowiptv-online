@@ -9,7 +9,7 @@ category: "apps-players"
 origin: "mirrored"
 lang: "en-CA"
 datePublished: "2026-12-17"
-dateModified: "2026-12-17"
+dateModified: "2026-12-22"
 faqs:
   - q: "Is IPTV Smarters Pro free to use in Canada?"
     a: "Yes, the core player is free to install and lets you stream live TV, movies, series, and catch-up using your own provider credentials. An optional paid upgrade unlocks extras such as Master Search, Picture-in-Picture, and parental control customization, while your channel lineup always requires a separate IPTV subscription."
@@ -105,8 +105,8 @@ Because the player app itself costs nothing to install (with only an optional on
 
 For viewers comparing reliable multi-device plans, Wow IPTV offers two transparent tiers across 1 to 5 simultaneous devices:
 
-- **Standard Plan ($13.99/mo for 1 device):** Includes +17K live channels and +100K VOD titles in FHD and HD quality.
-- **Premium Plan ($16.99/mo for 1 device):** Expands access to +33K live channels and +120K VOD titles with 4K, FHD, and HD streams.
+- **Standard Plan (US$13.99/mo for 1 device):** Includes +17K live channels and +100K VOD titles in FHD and HD quality.
+- **Premium Plan (US$16.99/mo for 1 device):** Expands access to +33K live channels and +120K VOD titles with 4K, FHD, and HD streams.
 
 You can compare multi-screen bundles on our [pricing section](/#pricing), request a [free trial](/free-trial/) to test stream stability on your own hardware before committing, or reach our support desk directly on WhatsApp at **+1 (209) 755-9199** (or visit our [contact page](/contact/) for onboarding details).
 

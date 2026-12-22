@@ -9,14 +9,14 @@ category: "sports-channels"
 origin: "new"
 lang: "en-CA"
 datePublished: "2026-12-17"
-dateModified: "2026-12-17"
+dateModified: "2026-12-22"
 faqs:
   - q: "Which Arabic TV networks should a Canadian IPTV plan include?"
     a: "A complete Arabic IPTV lineup should combine live news networks such as Al Jazeera Arabic and Al Arabiya, pan-Arab entertainment from MBC Group (MBC1, MBC2, MBC Drama, MBC3), live football via beIN Sports Arabic, and regional channels from the Levant, Egypt, the Gulf, and the Maghreb."
   - q: "What internet speed do Canadian households need for Arabic IPTV in HD and 4K?"
     a: "Plan for 15 to 25 Mbps per active HD or Full HD stream and 35 to 50 Mbps per 4K stream. Families streaming on multiple TVs or tablets simultaneously should use an unlimited internet connection of 100 Mbps or higher."
   - q: "Can I watch Arabic sports, news, and kids VOD on multiple screens at home?"
-    a: "Yes. Wow IPTV supports 1 to 5 concurrent devices across its Standard ($13.99/mo for 1 device, +17K channels, +100K VOD, FHD & HD) and Premium ($16.99/mo for 1 device, +33K channels, +120K VOD, 4K, FHD & HD) tiers, ordered via WhatsApp at +1 (209) 755-9199."
+    a: "Yes. Wow IPTV supports 1 to 5 concurrent devices across its Standard (US$13.99/mo for 1 device, +17K channels, +100K VOD, FHD & HD) and Premium (US$16.99/mo for 1 device, +33K channels, +120K VOD, 4K, FHD & HD) tiers, ordered via WhatsApp at +1 (209) 755-9199."
   - q: "Why are EPG catch-up and VOD important for Arabic viewers in Canada?"
     a: "Because Middle East and North Africa broadcasts air five to ten hours ahead of Canadian time zones, reliable catch-up TV and on-demand libraries let families watch prime-time Ramadan dramas, evening talk shows, and weekend football on a Canadian schedule."
 ---
@@ -70,14 +70,14 @@ Choosing the right subscription tier depends on whether your household watches p
 
 | Feature | Traditional Canadian Cable + Ethnic Packs | Wow IPTV Standard | Wow IPTV Premium |
 | :--- | :--- | :--- | :--- |
-| **Starting Monthly Price (1 Device)** | Often $80–$120+/mo with base TV & add-ons | **$13.99/mo** | **$16.99/mo** |
+| **Starting Monthly Price (1 Device)** | Often $80–$120+/mo with base TV & add-ons | **US$13.99/mo** | **US$16.99/mo** |
 | **Supported Devices** | Extra monthly rental per cable receiver | **1 to 5 devices** | **1 to 5 devices** |
 | **Live Channel Library** | Limited 5–15 Arabic add-on channels | **+17,000 live channels** | **+33,000 live channels** |
 | **On-Demand Catalogue (VOD)** | Minimal Arabic catch-up | **+100,000 movies & series** | **+120,000 movies & series** |
 | **Video Quality Tiers** | Mostly SD / 720p / 1080i | **FHD & HD** | **4K, FHD & HD** |
 | **Ordering & Support** | Long contracts & automated call queues | **WhatsApp (`+1 (209) 755-9199`)** | **WhatsApp (`+1 (209) 755-9199`)** |
 
-For couples or single-TV homes streaming in 1080p, **Standard** (`$13.99/mo` for 1 device, `+17K` channels, `+100K` VOD, FHD & HD) covers daily news, MBC entertainment, and family viewing comfortably. Larger families—or sports fans running 4K living-room TVs alongside secondary tablets—benefit most from **Premium** (`$16.99/mo` for 1 device, `+33K` channels, `+120K` VOD, 4K, FHD & HD) scaled across **1 to 5 devices**. You can review full multi-device configurations on our [pricing page](/#pricing) or start directly with a [free trial](/free-trial/).
+For couples or single-TV homes streaming in 1080p, **Standard** (`US$13.99/mo` for 1 device, `+17K` channels, `+100K` VOD, FHD & HD) covers daily news, MBC entertainment, and family viewing comfortably. Larger families—or sports fans running 4K living-room TVs alongside secondary tablets—benefit most from **Premium** (`US$16.99/mo` for 1 device, `+33K` channels, `+120K` VOD, 4K, FHD & HD) scaled across **1 to 5 devices**. You can review full multi-device configurations on our [pricing page](/#pricing) or start directly with a [free trial](/free-trial/).
 
 ## What Checklist Should You Follow Before Subscribing to Arabic IPTV in Canada?
 
@@ -103,7 +103,7 @@ Plan for 15 to 25 Mbps per active HD or Full HD stream and 35 to 50 Mbps per 4K 
 
 ### Can I watch Arabic sports, news, and kids VOD on multiple screens at home?
 
-Yes. Wow IPTV supports 1 to 5 concurrent devices across its Standard ($13.99/mo for 1 device, +17K channels, +100K VOD, FHD & HD) and Premium ($16.99/mo for 1 device, +33K channels, +120K VOD, 4K, FHD & HD) tiers, ordered via WhatsApp at +1 (209) 755-9199.
+Yes. Wow IPTV supports 1 to 5 concurrent devices across its Standard (US$13.99/mo for 1 device, +17K channels, +100K VOD, FHD & HD) and Premium (US$16.99/mo for 1 device, +33K channels, +120K VOD, 4K, FHD & HD) tiers, ordered via WhatsApp at +1 (209) 755-9199.
 
 ### Why are EPG catch-up and VOD important for Arabic viewers in Canada?
 

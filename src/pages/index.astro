@@ -8,7 +8,7 @@ import { buildWebPageSchema, buildPricingServiceSchema, buildFaqSchema } from '.
 
 const title = 'Best IPTV Canada Subscription & Plans | Wow IPTV Online';
 const description =
-  'Compare Wow IPTV Canada plans from $13.99/mo: +17K to +33K live channels, +100K to +120K VOD, 4K streaming, 1–5 devices, EPG & instant WhatsApp setup.';
+  'Compare Wow IPTV Canada plans from US$13.99/mo: +17K to +33K live channels, +100K to +120K VOD, 4K streaming, 1–5 devices, EPG & instant WhatsApp setup.';
 
 const takeaway =
   'Wow IPTV delivers Canadian and international live TV, sports, and on-demand movies across Smart TVs, Firestick, Apple TV, and Android devices with instant WhatsApp activation and Standard or Premium plans for 1 to 5 screens.';
@@ -18,7 +18,7 @@ const audience =
 const homeFaqs = [
   {
     q: 'What is the difference between the Standard and Premium Wow IPTV plans?',
-    a: 'The Standard plan includes +17K Worldwide Channels, +100K Movies and TV Shows, and FHD & HD quality starting at $13.99/month (1 device). The Premium plan expands to +33K Worldwide Channels, +120K Movies and TV Shows, and 4K, FHD & HD streams starting at $16.99/month (1 device).',
+    a: 'The Standard plan includes +17K Worldwide Channels, +100K Movies and TV Shows, and FHD & HD quality starting at US$13.99/month (1 device). The Premium plan expands to +33K Worldwide Channels, +120K Movies and TV Shows, and 4K, FHD & HD streams starting at US$16.99/month (1 device).',
   },
   {
     q: 'How many devices can I connect on one Wow IPTV subscription?',
@@ -48,7 +48,7 @@ const schemas = [
   buildFaqSchema(homeFaqs),
 ];
 
-const allPosts = await getCollection('blog');
+const allPosts = (await getCollection('blog')).filter((p) => !p.data.noIndex);
 const featuredSlugs = ['iptv-toronto', 'iptv-montreal', 'iptv-edmonton', 'iptv-brampton', 'is-iptv-legal-in-canada', 'how-to-install-iptv-canada'];
 const featuredPosts = featuredSlugs
   .map((s) => allPosts.find((p) => p.id === s))
@@ -237,7 +237,7 @@ const supportWa = getInquiryWhatsAppUrl();
         <div class="section-header">
           <h2 id="blog-preview-heading">Canadian IPTV Guides, Local Setup Tips &amp; Troubleshooting</h2>
           <p>
-            Read our in-depth guides for Toronto, Montreal, Edmonton, Brampton, legal questions, and device setup—or browse all 155 guides in our <a href="/blog/">Blog Hub</a>.
+            Read our in-depth guides for Toronto, Montreal, Edmonton, Brampton, legal questions, and device setup—or browse all {allPosts.length} guides in our <a href="/blog/">Blog Hub</a>.
           </p>
         </div>
         <div class="card-grid card-grid-3">

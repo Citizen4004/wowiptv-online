@@ -9,7 +9,7 @@ category: "apps-players"
 origin: "mirrored"
 lang: "en-CA"
 datePublished: "2026-12-17"
-dateModified: "2026-12-17"
+dateModified: "2026-12-22"
 faqs:
   - q: "What is the best IPTV streaming software for PC?"
     a: "For a full TV-style channel grid, Electronic Program Guide (EPG), and video-on-demand organisation on Windows 11, Kodi with its official PVR IPTV Simple Client or a verified Microsoft Store Xtream player is best. For quick single-channel playback or testing a playlist URL, VLC Media Player remains the fastest lightweight option."
@@ -105,7 +105,7 @@ You can send IPTV from a Windows 10 or Windows 11 PC to a television in two ways
 
 As outlined in the [Microsoft Windows wireless display guide](https://support.microsoft.com/en-us/windows/hardware/display-graphics/screen-mirroring-and-projecting-to-your-pc-or-wireless-display), pressing **Windows key + K** opens the Cast menu for Miracast-compatible smart TVs over local Wi-Fi Direct. While convenient for quick viewing, wireless screen mirroring re-encodes your desktop video stream, which can introduce slight audio lag or frame judder during fast camera pans.
 
-When you want dedicated big-screen reliability alongside your Windows setup, check your subscription's device allowance. Wow IPTV offers **Standard** ($13.99/mo for 1 device, featuring 17,000+ live channels and 100,000+ VOD titles in FHD and HD) and **Premium** ($16.99/mo for 1 device, featuring 33,000+ live channels and 120,000+ VOD titles in 4K, FHD, and HD), with flexible multi-device options covering **1 to 5 devices** on our [pricing plans](/#pricing). Need help choosing the right Windows player or device count for your home? Reach out on our [contact page](/contact/) or message our team directly on WhatsApp at `+1 (209) 755-9199`.
+When you want dedicated big-screen reliability alongside your Windows setup, check your subscription's device allowance. Wow IPTV offers **Standard** (US$13.99/mo for 1 device, featuring 17,000+ live channels and 100,000+ VOD titles in FHD and HD) and **Premium** (US$16.99/mo for 1 device, featuring 33,000+ live channels and 120,000+ VOD titles in 4K, FHD, and HD), with flexible multi-device options covering **1 to 5 devices** on our [pricing plans](/#pricing). Need help choosing the right Windows player or device count for your home? Reach out on our [contact page](/contact/) or message our team directly on WhatsApp at `+1 (209) 755-9199`.
 
 ## Frequently Asked Questions
 

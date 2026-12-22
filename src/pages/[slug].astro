@@ -18,35 +18,38 @@ const { post } = Astro.props;
 const { Content } = await render(post);
 
 const categoryMeta = CATEGORIES.find((c) => c.slug === post.data.category) ?? CATEGORIES[0];
-const canonicalPath = `/${post.id}/`;
+const isMerged = Boolean(post.data.mergedInto);
+const canonicalPath = isMerged ? `/${post.data.mergedInto}/` : `/${post.id}/`;
 const coverImage = `/images/cat-${post.data.category}.svg`;
 
 const breadcrumbs = [
   { name: 'Home', url: '/' },
   { name: 'Blog', url: '/blog/' },
   { name: categoryMeta.name, url: `/category/${categoryMeta.slug}/` },
-  { name: post.data.h1, url: canonicalPath },
+  { name: post.data.h1, url: `/${post.id}/` },
 ];
 
-const schemas: Record<string, unknown>[] = [
-  buildBlogPostingSchema({
-    url: canonicalPath,
-    title: post.data.title,
-    description: post.data.description,
-    datePublished: post.data.datePublished,
-    dateModified: post.data.dateModified,
-    category: categoryMeta.name,
-    image: coverImage,
-    lang: post.data.lang,
-  }),
-  buildBreadcrumbSchema(breadcrumbs),
-];
+const schemas: Record<string, unknown>[] = isMerged
+  ? []
+  : [
+      buildBlogPostingSchema({
+        url: canonicalPath,
+        title: post.data.title,
+        description: post.data.description,
+        datePublished: post.data.datePublished,
+        dateModified: post.data.dateModified,
+        category: categoryMeta.name,
+        image: '/images/og-cover.png',
+        lang: post.data.lang,
+      }),
+      buildBreadcrumbSchema(breadcrumbs),
+    ];
 
-if (post.data.faqs && post.data.faqs.length > 0) {
+if (!isMerged && post.data.faqs && post.data.faqs.length > 0) {
   schemas.push(buildFaqSchema(post.data.faqs));
 }
 
-const allPosts = await getCollection('blog');
+const allPosts = (await getCollection('blog')).filter((p) => !p.data.noIndex);
 const related = allPosts
   .filter((p) => p.data.category === post.data.category && p.id !== post.id)
   .slice(0, 3);
@@ -61,6 +64,8 @@ const waSupport = getInquiryWhatsAppUrl();
   canonicalPath={canonicalPath}
   lang={post.data.lang}
   schemas={schemas}
+  noIndex={Boolean(post.data.noIndex || isMerged)}
+  metaRefreshUrl={isMerged ? `${SITE.url}${canonicalPath}` : undefined}
 >
   <div class="container">
     <Breadcrumbs items={breadcrumbs} />
@@ -99,12 +104,23 @@ const waSupport = getInquiryWhatsAppUrl();
 
     <div class="section">
       <div class="container prose">
+        {isMerged && (
+          <div class="takeaway-box" style="margin-bottom: 2rem;">
+            <span class="takeaway-label">Consolidated Regional Guide</span>
+            <p>
+              This local topic has been merged into our comprehensive regional guide for stronger Canadian ISP and setup coverage.
+            </p>
+            <p style="margin-top: 0.75rem;">
+              <a class="btn btn-purple" href={canonicalPath}>Continue to the Updated Regional Guide →</a>
+            </p>
+          </div>
+        )}
         <Content />
 
         <aside class="takeaway-box" style="margin-top: 2.5rem;">
           <span class="takeaway-label">Ready to Test Wow IPTV in Canada?</span>
           <p>
-            Compare our <a href="/#pricing">Standard ($13.99/mo) and Premium ($16.99/mo) plans</a> for 1 to 5 devices, review the <a href="/installation-guide/">device setup guide</a>, or request a free trial directly on WhatsApp.
+            Compare our <a href="/#pricing">Standard (US$13.99/mo) and Premium (US$16.99/mo) plans</a> for 1 to 5 devices, review the <a href="/installation-guide/">device setup guide</a>, or request a free trial directly on WhatsApp.
           </p>
           <div style="display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1rem;">
             <a class="btn btn-whatsapp" href={waTrial} target="_blank" rel="noopener noreferrer">

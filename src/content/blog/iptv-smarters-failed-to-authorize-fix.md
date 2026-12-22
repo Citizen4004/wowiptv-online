@@ -9,7 +9,7 @@ category: "fix-iptv-problems"
 origin: "new"
 lang: "en-CA"
 datePublished: "2026-12-17"
-dateModified: "2026-12-17"
+dateModified: "2026-12-22"
 faqs:
   - q: "Why does IPTV Smarters say 'Failed to authorize' when my username and password are correct?"
     a: "Even with valid credentials, IPTV Smarters rejects the login if the server URL includes a trailing slash, uses https:// instead of http://, hits a stale local DNS cache, exceeds your simultaneous device limit, or runs into a Canadian ISP block on the portal domain."
@@ -130,8 +130,8 @@ If your old provider has gone dark or stopped replying to URL update requests, y
 
 For Canadian viewers looking for consistent uptime and responsive support, Wow IPTV offers straightforward [pricing plans](/#pricing) across **1 to 5 devices**:
 
-- **Standard Plan ($13.99/month for 1 device):** +17K live channels and +100K VOD titles in crisp FHD & HD quality.
-- **Premium Plan ($16.99/month for 1 device):** +33K live channels and +120K VOD titles in 4K, FHD & HD quality.
+- **Standard Plan (US$13.99/month for 1 device):** +17K live channels and +100K VOD titles in crisp FHD & HD quality.
+- **Premium Plan (US$16.99/month for 1 device):** +33K live channels and +120K VOD titles in 4K, FHD & HD quality.
 
 Orders and setup assistance are handled directly over WhatsApp at **`+1 (209) 755-9199`**.
 

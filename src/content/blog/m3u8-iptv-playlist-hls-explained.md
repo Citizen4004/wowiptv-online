@@ -9,7 +9,7 @@ category: "learn-iptv"
 origin: "new"
 lang: "en-CA"
 datePublished: "2026-12-17"
-dateModified: "2026-12-17"
+dateModified: "2026-12-22"
 faqs:
   - q: "What is the difference between an M3U and an M3U8 IPTV playlist?"
     a: "An M3U file is a plain-text playlist index that uses legacy ASCII or system encoding, whereas an M3U8 file is strictly UTF-8 encoded and serves as the manifest format for HTTP Live Streaming (HLS). In IPTV setups, M3U files often list entire channel lineups pointing to .ts or .m3u8 URLs, while M3U8 files typically describe segmented adaptive video streams."
@@ -101,7 +101,7 @@ Work through these five targeted checks in order whenever an `.m3u8` feed refuse
 4. **Switch hardware vs software decoding and User-Agent strings:** If an `.m3u8` feed plays audio with a black screen, switch your player decoder from **Hardware (HW)** to **Software (SW)** or **HW+** for that channel. If streams return an immediate HTTP `403` error in VLC or Kodi, verify that your player sends a standard `User-Agent` header rather than a blocked blank string.
 5. **Eliminate ISP DNS delays and evening Wi-Fi contention:** If HLS segment downloads stall only between 7:00 PM and 11:00 PM Eastern or Pacific, connect your TV box over Ethernet (or 5 GHz Wi-Fi close to the router), set your device DNS to `1.1.1.1` or `8.8.8.8`, and test whether consistent server capacity solves the bottleneck.
 
-If you want dependable HLS and MPEG-TS delivery already optimised for Canadian households, compare Wow IPTV's **Standard** (`$13.99/mo` 1-device, `+17K` channels, `+100K` VOD in FHD & HD) and **Premium** (`$16.99/mo` 1-device, `+33K` channels, `+120K` VOD in 4K, FHD & HD) plans across 1 to 5 devices on our [pricing page](/#pricing). Need help formatting your playlist URL for TiviMate, Kodi, or Apple TV? Visit our [contact page](/contact/) or message our support team directly on WhatsApp at **+1 (209) 755-9199**.
+If you want dependable HLS and MPEG-TS delivery already optimised for Canadian households, compare Wow IPTV's **Standard** (`US$13.99/mo` 1-device, `+17K` channels, `+100K` VOD in FHD & HD) and **Premium** (`US$16.99/mo` 1-device, `+33K` channels, `+120K` VOD in 4K, FHD & HD) plans across 1 to 5 devices on our [pricing page](/#pricing). Need help formatting your playlist URL for TiviMate, Kodi, or Apple TV? Visit our [contact page](/contact/) or message our support team directly on WhatsApp at **+1 (209) 755-9199**.
 
 ## Frequently Asked Questions
 

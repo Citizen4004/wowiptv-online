@@ -9,7 +9,9 @@ category: "iptv-by-city"
 origin: "new"
 lang: "en-CA"
 datePublished: "2026-12-17"
-dateModified: "2026-12-17"
+dateModified: "2026-12-22"
+noIndex: true
+mergedInto: "iptv-ontario-province-guide"
 faqs:
   - q: "What internet speed do I need for IPTV in London, Ontario?"
     a: "Plan for 10 to 15 Mbps of steady download bandwidth per 1080p HD stream and 35 to 50 Mbps per 4K Ultra HD stream. For multi-screen London households on Bell Fibe, Rogers, Start.ca, or TekSavvy, an unlimited 150 Mbps or faster plan prevents peak-hour buffering."

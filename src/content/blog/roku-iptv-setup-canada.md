@@ -9,7 +9,7 @@ category: "apps-players"
 origin: "mirrored"
 lang: "en-CA"
 datePublished: "2026-12-17"
-dateModified: "2026-12-17"
+dateModified: "2026-12-22"
 faqs:
   - q: "Does Roku have an official IPTV player app in Canada?"
     a: "Roku does not offer an official built-in IPTV player for live M3U playlists or Xtream Codes portals. A small rotation of third-party players appears in the Roku Channel Store from time to time, though many rely on external web-portal pairing and can be removed during store policy sweeps."
@@ -51,7 +51,7 @@ Before paying a third-party player’s one-time activation fee on a Roku, keep t
 * **No catch-up, multi-view, or recording:** Features Canadian sports fans rely on during NHL playoffs or weekend Premier League matches—such as multi-screen viewing, timeshift catch-up, and custom favourites folders—are rarely supported on Roku store players.
 * **External activation fees:** Many store-listed IPTV players charge an independent licence fee after a short 7-day trial, separate from your IPTV subscription.
 
-If you plan to stream a large catalogue like Wow IPTV’s **Standard** plan ($13.99/month for 1 device, offering +17,000 live channels and +100,000 movies and TV shows in FHD and HD) or **Premium** plan ($16.99/month for 1 device, unlocking +33,000 channels and +120,000 VOD titles in 4K, FHD, and HD), a basic Roku store app creates an unnecessary bottleneck.
+If you plan to stream a large catalogue like Wow IPTV’s **Standard** plan (US$13.99/month for 1 device, offering +17,000 live channels and +100,000 movies and TV shows in FHD and HD) or **Premium** plan (US$16.99/month for 1 device, unlocking +33,000 channels and +120,000 VOD titles in 4K, FHD, and HD), a basic Roku store app creates an unnecessary bottleneck.
 
 ## Can Roku Media Player or screen mirroring stream IPTV reliably?
 
@@ -90,7 +90,7 @@ Follow this quick pre-subscription checklist:
 * **Check your TV for a spare HDMI port:** Nearly every Roku Smart TV includes two to four HDMI ports; only standalone Roku streaming sticks plugged into an older non-smart TV require swapping the stick itself.
 * **Choose a dedicated IPTV-friendly streamer if possible:** Pair your television with a Fire TV Stick, Google TV device, Apple TV, or Android TV box—and walk through our [step-by-step installation guide](/installation-guide/) to pick the best app for that device.
 * **Test before you buy with a free trial:** Request a [free IPTV trial](/free-trial/) first so you can verify channel loading times, EPG accuracy, and peak-evening stability on your actual home internet connection.
-* **Pick the right plan and device count:** Wow IPTV offers flexible **Standard** ($13.99/month for 1 device, +17K channels, +100K VOD, FHD & HD) and **Premium** ($16.99/month for 1 device, +33K channels, +120K VOD, 4K, FHD & HD) subscriptions supporting 1 to 5 simultaneous devices—view full multi-device tiers on our [pricing section](/#pricing).
+* **Pick the right plan and device count:** Wow IPTV offers flexible **Standard** (US$13.99/month for 1 device, +17K channels, +100K VOD, FHD & HD) and **Premium** (US$16.99/month for 1 device, +33K channels, +120K VOD, 4K, FHD & HD) subscriptions supporting 1 to 5 simultaneous devices—view full multi-device tiers on our [pricing section](/#pricing).
 * **Reach support directly when you need setup advice:** Message Wow IPTV on WhatsApp at `+1 (209) 755-9199` or visit our [contact page](/contact/) to confirm which app and device pairing works best for your household.
 
 ## Frequently Asked Questions

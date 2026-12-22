@@ -9,7 +9,9 @@ category: "iptv-by-city"
 origin: "new"
 lang: "en-CA"
 datePublished: "2026-12-17"
-dateModified: "2026-12-17"
+dateModified: "2026-12-22"
+noIndex: true
+mergedInto: "iptv-ontario-province-guide"
 faqs:
   - q: "Which local Hamilton and Golden Horseshoe channels should an IPTV service include?"
     a: "A complete Hamilton IPTV lineup should include CHCH-TV for local Steeltown news and Morning Live, alongside Greater Toronto and Golden Horseshoe stations such as CBC Toronto (CBLT), CTV Toronto (CFTO), Global Ontario (CIII), Citytv, and TVO in Eastern Time."

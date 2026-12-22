@@ -1,14 +1,15 @@
 export const SITE = {
   brandName: 'Wow IPTV',
+  legalName: 'WOW IPTV',
   domain: 'wowiptv.online',
   url: 'https://wowiptv.online',
-  email: 'contact@iptvsubscription.store',
+  email: 'contact@wowiptv.online',
   phoneDisplay: '+1 (209) 755-9199',
   phoneE164: '+1-209-755-9199',
   whatsappDigits: '12097559199',
   targetCountry: 'Canada',
   defaultLang: 'en-CA',
-  dateModified: '2026-12-17',
+  dateModified: '2026-12-22',
 } as const;
 
 export function buildWhatsAppUrl(message: string): string {
@@ -72,16 +73,16 @@ export const PRICING_PLANS: Record<PlanKey, PlanDefinition> = {
       'Worldwide Access',
     ],
     cards: [
-      { duration: '1 Month', price: '$13.99', numericPrice: '13.99', perMonth: null, badge: 'Starting from' },
-      { duration: '3 Months', price: '$28.99', numericPrice: '28.99', perMonth: '$9.66/mo', badge: 'SAVE 25%' },
-      { duration: '6 Months', price: '$44.99', numericPrice: '44.99', perMonth: '$7.50/mo', badge: 'SAVE 45%' },
-      { duration: '12 Months', price: '$64.99', numericPrice: '64.99', perMonth: '$5.42/mo', badge: 'SAVE 60%', bestValue: true },
+      { duration: '1 Month', price: 'US$13.99', numericPrice: '13.99', perMonth: null, badge: 'Starting from' },
+      { duration: '3 Months', price: 'US$28.99', numericPrice: '28.99', perMonth: 'US$9.66/mo', badge: 'SAVE 25%' },
+      { duration: '6 Months', price: 'US$44.99', numericPrice: '44.99', perMonth: 'US$7.50/mo', badge: 'SAVE 45%' },
+      { duration: '12 Months', price: 'US$64.99', numericPrice: '64.99', perMonth: 'US$5.42/mo', badge: 'SAVE 60%', bestValue: true },
     ],
     multiDevice: [
-      { duration: '1 Month', prices: ['$13.99', '$24.99', '$33.99', '$41.99', '$53.99'] },
-      { duration: '3 Months', prices: ['$28.99', '$48.99', '$63.99', '$78.99', '$96.99'] },
-      { duration: '6 Months', prices: ['$44.99', '$74.99', '$94.99', '$119.99', '$134.99'] },
-      { duration: '12 Months', prices: ['$64.99', '$94.99', '$124.99', '$159.99', '$184.99'] },
+      { duration: '1 Month', prices: ['US$13.99', 'US$24.99', 'US$33.99', 'US$41.99', 'US$53.99'] },
+      { duration: '3 Months', prices: ['US$28.99', 'US$48.99', 'US$63.99', 'US$78.99', 'US$96.99'] },
+      { duration: '6 Months', prices: ['US$44.99', 'US$74.99', 'US$94.99', 'US$119.99', 'US$134.99'] },
+      { duration: '12 Months', prices: ['US$64.99', 'US$94.99', 'US$124.99', 'US$159.99', 'US$184.99'] },
     ],
   },
   premium: {
@@ -101,16 +102,16 @@ export const PRICING_PLANS: Record<PlanKey, PlanDefinition> = {
       'Worldwide Access',
     ],
     cards: [
-      { duration: '1 Month', price: '$16.99', numericPrice: '16.99', perMonth: null, badge: 'Starting from' },
-      { duration: '3 Months', price: '$34.99', numericPrice: '34.99', perMonth: '$11.66/mo', badge: 'SAVE 25%' },
-      { duration: '6 Months', price: '$54.99', numericPrice: '54.99', perMonth: '$9.17/mo', badge: 'SAVE 45%' },
-      { duration: '12 Months', price: '$79.99', numericPrice: '79.99', perMonth: '$6.67/mo', badge: 'SAVE 60%', bestValue: true },
+      { duration: '1 Month', price: 'US$16.99', numericPrice: '16.99', perMonth: null, badge: 'Starting from' },
+      { duration: '3 Months', price: 'US$34.99', numericPrice: '34.99', perMonth: 'US$11.66/mo', badge: 'SAVE 25%' },
+      { duration: '6 Months', price: 'US$54.99', numericPrice: '54.99', perMonth: 'US$9.17/mo', badge: 'SAVE 45%' },
+      { duration: '12 Months', price: 'US$79.99', numericPrice: '79.99', perMonth: 'US$6.67/mo', badge: 'SAVE 60%', bestValue: true },
     ],
     multiDevice: [
-      { duration: '1 Month', prices: ['$16.99', '$27.99', '$36.99', '$44.99', '$56.99'] },
-      { duration: '3 Months', prices: ['$34.99', '$54.99', '$69.99', '$84.99', '$102.99'] },
-      { duration: '6 Months', prices: ['$54.99', '$84.99', '$109.99', '$129.99', '$154.99'] },
-      { duration: '12 Months', prices: ['$79.99', '$129.99', '$159.99', '$189.99', '$224.99'] },
+      { duration: '1 Month', prices: ['US$16.99', 'US$27.99', 'US$36.99', 'US$44.99', 'US$56.99'] },
+      { duration: '3 Months', prices: ['US$34.99', 'US$54.99', 'US$69.99', 'US$84.99', 'US$102.99'] },
+      { duration: '6 Months', prices: ['US$54.99', 'US$84.99', 'US$109.99', 'US$129.99', 'US$154.99'] },
+      { duration: '12 Months', prices: ['US$79.99', 'US$129.99', 'US$159.99', 'US$189.99', 'US$224.99'] },
     ],
   },
 };

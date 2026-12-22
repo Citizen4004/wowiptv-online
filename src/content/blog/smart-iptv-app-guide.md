@@ -9,7 +9,7 @@ category: "apps-players"
 origin: "mirrored"
 lang: "en-CA"
 datePublished: "2026-12-17"
-dateModified: "2026-12-17"
+dateModified: "2026-12-22"
 faqs:
   - q: "Is the Smart IPTV app free on Samsung and LG TVs?"
     a: "No. Smart IPTV includes a 7-day free trial for newly installed televisions, after which it requires a one-time activation fee of approximately €5.49 paid directly to the app developer through siptv.app/activation."
@@ -88,7 +88,7 @@ Notice the memory limitation on older Samsung and LG televisions. Smart TVs allo
 * **Clear old playlist data and force reload:** On `siptv.app/mylist`, use the **Delete** section to wipe stale cached URLs tied to your MAC address, re-paste your active M3U link, and press **`0`** on your remote or unplug the TV for 30 seconds to clear volatile RAM.
 * **Test Canadian ISP routing and DNS:** Major Canadian ISPs (Bell, Rogers, Telus, Videotron) occasionally experience congestion or DNS resolution quirks during peak NHL or PPV broadcasts. Switching your TV's DNS settings to `1.1.1.1` (Cloudflare) or `8.8.8.8` (Google) often resolves sudden "Connection failed" timeouts.
 
-If your TV app loads cleanly but streams still stutter or drop out during prime time, the bottleneck is usually server capacity on the playlist side rather than Smart IPTV itself. For Canadian viewers pairing a TV player with stable feeds, Wow IPTV offers **Standard** (`$13.99/mo` for 1 device, `+17K` channels, `+100K` VOD in FHD & HD) and **Premium** (`$16.99/mo` for 1 device, `+33K` channels, `+120K` VOD in 4K, FHD & HD), scalable from **1 to 5 devices**—see our [pricing overview](/#pricing) or reach out via WhatsApp at `+1 (209) 755-9199` (or check our [contact page](/contact/)) to confirm compatible M3U formatting for Samsung and LG TVs.
+If your TV app loads cleanly but streams still stutter or drop out during prime time, the bottleneck is usually server capacity on the playlist side rather than Smart IPTV itself. For Canadian viewers pairing a TV player with stable feeds, Wow IPTV offers **Standard** (`US$13.99/mo` for 1 device, `+17K` channels, `+100K` VOD in FHD & HD) and **Premium** (`US$16.99/mo` for 1 device, `+33K` channels, `+120K` VOD in 4K, FHD & HD), scalable from **1 to 5 devices**—see our [pricing overview](/#pricing) or reach out via WhatsApp at `+1 (209) 755-9199` (or check our [contact page](/contact/)) to confirm compatible M3U formatting for Samsung and LG TVs.
 
 ## Is the Smart IPTV App Legal to Use in Canada?
 

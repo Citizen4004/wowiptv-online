@@ -9,7 +9,7 @@ category: "fix-iptv-problems"
 origin: "mirrored"
 lang: "en-CA"
 datePublished: "2026-12-17"
-dateModified: "2026-12-17"
+dateModified: "2026-12-22"
 faqs:
   - q: "Is Canada blocking IPTV or throttling streams when my picture freezes?"
     a: "No. Under Telecom Regulatory Policy CRTC 2009-657, Canadian ISPs cannot arbitrarily throttle or block specific streaming applications for commercial reasons. When an IPTV screen locks on a single frame with no loading spinner, the fault is almost always local—such as a hardware decoder stall, device overheating, or an overloaded player cache."
@@ -119,7 +119,7 @@ For more troubleshooting guides covering network, DNS, and player errors across 
 1. **Confirm whether a spinner appears:** No spinner points to your decoder, heat, or memory; a repeating spinner points to Wi-Fi stability or stream routing.
 2. **Toggle HW/SW decoding and stream format:** Inside your player settings, test switching between Hardware and Software decoding, and try **HLS (`.m3u8`)** if **MPEG-TS (`.ts`)** drops frames over Wi-Fi.
 3. **Check airflow and clear app cache:** Add an HDMI extender on streaming sticks, clear the IPTV app cache, and reboot your device weekly.
-4. **Verify your connection count and stream source:** Running one single-device line on two TVs at once causes instant kicks and frozen screens. Wow IPTV supports **1 to 5 devices** on both the **Standard** plan ($13.99/month for 1 device, +17,000 channels, +100,000 VOD, FHD & HD) and the **Premium** plan ($16.99/month for 1 device, +33,000 channels, +120,000 VOD, 4K, FHD & HD)—you can compare multi-device options on our [pricing page](/#pricing) or test stream stability ahead of time with a [free trial](/free-trial/).
+4. **Verify your connection count and stream source:** Running one single-device line on two TVs at once causes instant kicks and frozen screens. Wow IPTV supports **1 to 5 devices** on both the **Standard** plan (US$13.99/month for 1 device, +17,000 channels, +100,000 VOD, FHD & HD) and the **Premium** plan (US$16.99/month for 1 device, +33,000 channels, +120,000 VOD, 4K, FHD & HD)—you can compare multi-device options on our [pricing page](/#pricing) or test stream stability ahead of time with a [free trial](/free-trial/).
 5. **Reach out if a channel remains stuck:** Need help matching the right player or device count to your home setup? Message our support team through the [contact page](/contact/) or order and chat directly via WhatsApp at `+1 (209) 755-9199`.
 
 ---

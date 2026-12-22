@@ -9,7 +9,7 @@ category: "devices-setup"
 origin: "mirrored"
 lang: "en-CA"
 datePublished: "2026-12-17"
-dateModified: "2026-12-17"
+dateModified: "2026-12-22"
 faqs:
   - q: "Which Amazon Fire TV Stick model is best for IPTV sideloading in Canada?"
     a: "The Fire TV Stick 4K Max (2nd Gen) is the strongest choice in Canada because it still runs Android-based Fire OS 8 with 16 GB of storage and Wi-Fi 6E, making APK sideloading via Downloader straightforward and giving 4K streams plenty of headroom."
@@ -44,7 +44,7 @@ Run through this quick pre-installation checklist before touching your remote:
 - **Wall Power Adapter (Not TV USB):** Always plug the Fire Stick's micro-USB or USB-C cable into the official Amazon power brick and a wall outlet. Most television USB ports deliver only 0.5A, which starves the processor during 4K decoding and triggers random reboots.
 - **HDMI Extender Cable:** Use the short flexible HDMI extender included in the box if your stick sits tight against a wall or behind a metal TV bracket; moving the stick two inches clear of the TV chassis noticeably improves Wi-Fi signal strength.
 - **Active IPTV Credentials:** Have your Xtream Codes API details ready—specifically the **Server URL**, **Username**, and **Password**—so you can sign in immediately once the player installs.
-- **Subscription or Trial Ready:** If you have not picked a service yet, you can test stability first with our [24-hour free trial](/free-trial/) or compare our [Wow IPTV pricing plans](/#pricing). Standard plans start at **$13.99/month** for 1 device (+17,000 live channels and +100,000 VOD titles in FHD & HD), while Premium plans start at **$16.99/month** for 1 device (+33,000 live channels and +120,000 VOD titles in 4K, FHD & HD), with multi-device bundles covering 1 to 5 screens ordered via WhatsApp (`+1 (209) 755-9199`).
+- **Subscription or Trial Ready:** If you have not picked a service yet, you can test stability first with our [24-hour free trial](/free-trial/) or compare our [Wow IPTV pricing plans](/#pricing). Standard plans start at **US$13.99/month** for 1 device (+17,000 live channels and +100,000 VOD titles in FHD & HD), while Premium plans start at **US$16.99/month** for 1 device (+33,000 live channels and +120,000 VOD titles in 4K, FHD & HD), with multi-device bundles covering 1 to 5 screens ordered via WhatsApp (`+1 (209) 755-9199`).
 
 ## How Do You Install IPTV Smarters Pro Using Downloader on Fire Stick?
 

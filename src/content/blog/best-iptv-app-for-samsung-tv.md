@@ -9,7 +9,7 @@ category: "devices-setup"
 origin: "new"
 lang: "en-CA"
 datePublished: "2026-12-17"
-dateModified: "2026-12-17"
+dateModified: "2026-12-22"
 faqs:
   - q: "What is the best IPTV app for Samsung Smart TVs in Canada?"
     a: "IBO Player (including IBO Player Pro) and SmartOne IPTV are the best native IPTV apps for Samsung Smart TVs running Tizen OS. Both install directly from the Samsung Smart Hub, support Xtream Codes and M3U playlists, and handle large Canadian live TV guides and video-on-demand catalogues smoothly."
@@ -77,7 +77,7 @@ Setting up a native IPTV app on a Samsung Smart TV takes about five minutes: ins
 4. **Upload your playlist from another device:** Open a browser on your smartphone or laptop, visit the player's official management portal shown on screen, log in with your MAC Address and Device Key, and select **Add Playlist**. Choose **Xtream Codes** if available and enter the Server URL, Username, and Password provided with your subscription.
 5. **Sync and tune playback:** Return to your Samsung TV, restart the player or click **Reload**, and allow 20 to 60 seconds for channel groups, logos, and EPG schedules to load.
 
-If you need portal credentials that work across Tizen players as well as mobile or living-room boxes, Wow IPTV offers a **Standard** plan (`$13.99/mo` for 1 device, +17K channels, +100K VOD, FHD & HD) and a **Premium** plan (`$16.99/mo` for 1 device, +33K channels, +120K VOD, 4K, FHD & HD), both available for 1 to 5 devices and ordered directly via **WhatsApp at `+1 (209) 755-9199`**. You can compare multi-device options on our [pricing section](/#pricing), review cross-platform walkthroughs in our [IPTV installation guide](/installation-guide/), or reach out through our [contact page](/contact/) if you need help filtering channel groups before syncing.
+If you need portal credentials that work across Tizen players as well as mobile or living-room boxes, Wow IPTV offers a **Standard** plan (`US$13.99/mo` for 1 device, +17K channels, +100K VOD, FHD & HD) and a **Premium** plan (`US$16.99/mo` for 1 device, +33K channels, +120K VOD, 4K, FHD & HD), both available for 1 to 5 devices and ordered directly via **WhatsApp at `+1 (209) 755-9199`**. You can compare multi-device options on our [pricing section](/#pricing), review cross-platform walkthroughs in our [IPTV installation guide](/installation-guide/), or reach out through our [contact page](/contact/) if you need help filtering channel groups before syncing.
 
 ## When Should You Add an External Streaming Box to a Samsung TV Instead?
 
