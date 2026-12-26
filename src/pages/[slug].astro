@@ -3,7 +3,7 @@ import { getCollection, render } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
 import FaqSection from '../components/FaqSection.astro';
-import { CATEGORIES, SITE, getTrialWhatsAppUrl, getInquiryWhatsAppUrl } from '../data/site';
+import { CATEGORIES, DEVICE_SUBPAGES, SITE, getTrialWhatsAppUrl, getInquiryWhatsAppUrl } from '../data/site';
 import { buildBlogPostingSchema, buildBreadcrumbSchema, buildFaqSchema } from '../utils/schema';
 
 export async function getStaticPaths() {
@@ -49,10 +49,41 @@ if (!isMerged && post.data.faqs && post.data.faqs.length > 0) {
   schemas.push(buildFaqSchema(post.data.faqs));
 }
 
-const allPosts = (await getCollection('blog')).filter((p) => !p.data.noIndex);
-const related = allPosts
-  .filter((p) => p.data.category === post.data.category && p.id !== post.id)
-  .slice(0, 3);
+const allPosts = (await getCollection('blog'))
+  .filter((p) => !p.data.noIndex)
+  .sort((a, b) => a.id.localeCompare(b.id));
+
+const catPosts = allPosts.filter((p) => p.data.category === post.data.category);
+const myCatIdx = Math.max(0, catPosts.findIndex((p) => p.id === post.id));
+const myGlobalIdx = Math.max(0, allPosts.findIndex((p) => p.id === post.id));
+
+const relatedMap = new Map<string, (typeof allPosts)[number]>();
+for (let step = 1; step <= 4 && step < catPosts.length; step++) {
+  const candidate = catPosts[(myCatIdx + step) % catPosts.length];
+  if (candidate && candidate.id !== post.id) relatedMap.set(candidate.id, candidate);
+}
+for (const offset of [19, 61, 103]) {
+  if (relatedMap.size >= 6) break;
+  const candidate = allPosts[(myGlobalIdx + offset) % allPosts.length];
+  if (candidate && candidate.id !== post.id) relatedMap.set(candidate.id, candidate);
+}
+const related = Array.from(relatedMap.values()).slice(0, 6);
+
+const slugLower = `${post.id} ${post.data.keyword}`.toLowerCase();
+const matchedDevice =
+  slugLower.includes('firestick') || slugLower.includes('fire-tv') || slugLower.includes('downloader')
+    ? DEVICE_SUBPAGES.find((d) => d.slug === 'firestick')!
+    : slugLower.includes('iphone') || slugLower.includes('ipad') || slugLower.includes('phone') || slugLower.includes('ios')
+      ? DEVICE_SUBPAGES.find((d) => d.slug === 'iphone-ipad')!
+      : slugLower.includes('windows') || slugLower.includes('macos') || slugLower.includes('vlc') || slugLower.includes('browser')
+        ? DEVICE_SUBPAGES.find((d) => d.slug === 'pc-mac')!
+        : slugLower.includes('apple-tv') || slugLower.includes('uhf') || slugLower.includes('tivimax') || slugLower.includes('chillio')
+          ? DEVICE_SUBPAGES.find((d) => d.slug === 'apple-tv')!
+          : slugLower.includes('mag') || slugLower.includes('formuler') || slugLower.includes('stbemu')
+            ? DEVICE_SUBPAGES.find((d) => d.slug === 'mag-formuler')!
+            : slugLower.includes('samsung') || slugLower.includes('smart-tv') || slugLower.includes('smart-one') || slugLower.includes('smart-iptv')
+              ? DEVICE_SUBPAGES.find((d) => d.slug === 'smart-tv')!
+              : DEVICE_SUBPAGES[myGlobalIdx % DEVICE_SUBPAGES.length];
 
 const waTrial = getTrialWhatsAppUrl();
 const waSupport = getInquiryWhatsAppUrl();
@@ -120,7 +151,7 @@ const waSupport = getInquiryWhatsAppUrl();
         <aside class="takeaway-box" style="margin-top: 2.5rem;">
           <span class="takeaway-label">Ready to Test Wow IPTV in Canada?</span>
           <p>
-            Compare our <a href="/#pricing">Standard (US$13.99/mo) and Premium (US$16.99/mo) plans</a> for 1 to 5 devices, review the <a href="/installation-guide/">device setup guide</a>, or request a free trial directly on WhatsApp.
+            Compare our <a href="/#pricing">Standard (US$13.99/mo) and Premium (US$16.99/mo) plans</a> for 1 to 5 devices, follow our <a href={`/installation-guide/${matchedDevice.slug}/`}>{matchedDevice.name} setup tutorial</a> (or <a href="/installation-guide/">all device setup guides</a>), or request a free trial directly on WhatsApp.
           </p>
           <div style="display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1rem;">
             <a class="btn btn-whatsapp" href={waTrial} target="_blank" rel="noopener noreferrer">
@@ -142,7 +173,7 @@ const waSupport = getInquiryWhatsAppUrl();
     {related.length > 0 && (
       <section class="section section-alt">
         <div class="container">
-          <h2>More in {categoryMeta.name}</h2>
+          <h2>Related {categoryMeta.name} &amp; Canadian IPTV Guides</h2>
           <div class="card-grid card-grid-3" style="margin-top: 1.25rem;">
             {related.map((r) => (
               <article class="card">

@@ -6,12 +6,12 @@ import { buildBreadcrumbSchema, buildWebPageSchema } from '../utils/schema';
 
 const title = 'Privacy Policy — PIPEDA & Data Protection | Wow IPTV';
 const description =
-  'Read the Wow IPTV Privacy Policy for wowiptv.online in Canada: how we handle WhatsApp support details, account activation data, and PIPEDA privacy protections.';
+  'Read the WOW IPTV Privacy Policy for wowiptv.online in Canada: WhatsApp support details, account activation data, Google Analytics, and PIPEDA protections.';
 
 const takeaway =
-  'Wow IPTV collects only the minimum operational details required to activate your subscription, deliver WhatsApp support, and protect wowiptv.online against abuse in alignment with Canadian PIPEDA standards.';
+  'WOW IPTV collects only the minimum operational details required to activate your 1-to-5 device subscription, deliver WhatsApp support, and measure aggregated site performance in alignment with Canadian PIPEDA standards.';
 const audience =
-  'Written for Canadian visitors and subscribers reviewing how personal and technical data is handled on wowiptv.online.';
+  'Written for Canadian visitors and subscribers reviewing how personal, messaging, and technical analytics data is handled on wowiptv.online.';
 
 const breadcrumbs = [
   { name: 'Home', url: '/' },
@@ -38,18 +38,53 @@ const schemas = [
   </section>
   <section class="section">
     <div class="container prose">
-      <p>Last updated: December 2026 · Legal Business Name: <strong>{SITE.legalName}</strong></p>
-      <h2>What Information Does Wow IPTV Collect?</h2>
-      <p>When you visit {SITE.domain} or message {SITE.legalName} via WhatsApp at {SITE.phoneDisplay}, we process only the details needed to provision your 1-to-5 device plan, confirm device format (M3U, Xtream Codes, or MAG MAC address), and provide technical troubleshooting.</p>
+      <p>Last updated: December 26, 2026 · Legal Business Name: <strong>{SITE.legalName}</strong> ({SITE.domain})</p>
+
+      <h2>1. Our Commitment to Canadian Privacy (PIPEDA Principles)</h2>
+      <p>
+        <strong>{SITE.legalName}</strong> designs <strong>{SITE.domain}</strong> around data minimization in accordance with Canada's <em>Personal Information Protection and Electronic Documents Act</em> (PIPEDA). Unlike traditional web stores that store sensitive billing profiles, passwords, and street addresses inside vulnerable database forms, {SITE.domain} operates as a static informational website with zero account registration forms and zero payment card input fields on the website itself.
+      </p>
+
+      <h2>2. What Information Does WOW IPTV Collect?</h2>
+      <p>
+        We process only the limited categories of information necessary to provision subscriptions, assist with device setup, and maintain site reliability:
+      </p>
       <ul>
-        <li><strong>Support messages:</strong> Conversation details shared through our WhatsApp support channel so we can resolve setup or billing inquiries.</li>
-        <li><strong>Subscription records:</strong> Plan tier (Standard or Premium), duration (1, 3, 6, or 12 months), and device count (1 to 5 screens).</li>
-        <li><strong>Standard technical logs:</strong> Basic browser and server security logs used to prevent automated abuse and maintain 99% server uptime.</li>
+        <li><strong>WhatsApp Support &amp; Order Messages:</strong> When you initiate a chat with {SITE.phoneDisplay} to request a <a href="/free-trial/">24-hour free trial</a>, purchase a <a href="/#pricing">Standard or Premium plan</a>, or troubleshoot an app, we receive your WhatsApp phone number, display name, selected plan tier/duration/device count (1 to 5 Devices), and any setup screenshots you voluntarily share.</li>
+        <li><strong>Device Provisioning Identifiers:</strong> If you use an Infomir MAG box or MAC-based Stalker portal (see our <a href="/installation-guide/mag-formuler/">MAG &amp; Formuler setup guide</a>), we record the 12-character device MAC address (starting with <code>00:1A:79</code>) strictly to authorize your portal connection.</li>
+        <li><strong>Aggregated Website Analytics (GA4):</strong> {SITE.domain} loads Google Analytics 4 (`G-1FFG6FYVJH`) after initial page interaction or load to measure aggregated, non-identifying traffic metrics such as page views, device viewport categories, and referring search pages so we can improve broken or slow tutorials.</li>
+        <li><strong>Static Hosting &amp; Edge Security Logs:</strong> Our static hosting infrastructure (GitHub Pages / Fastly CDN) automatically processes standard HTTP request metadata (IP address, user-agent string, timestamp, and requested URL) to deliver web pages over HTTPS and defend against DDoS or automated abuse.</li>
       </ul>
-      <h2>How Do We Use and Protect Your Data?</h2>
-      <p>We apply safeguards consistent with Canada's Personal Information Protection and Electronic Documents Act (PIPEDA). We do not sell personal data to third-party data brokers.</p>
-      <h2>How Can You Contact Us About Privacy?</h2>
-      <p>WhatsApp is our sole interactive support channel: <a href={getInquiryWhatsAppUrl()} target="_blank" rel="noopener noreferrer">message {SITE.brandName} on WhatsApp</a> ({SITE.phoneDisplay}). Administrative correspondence may also reference {SITE.email}. Review our <a href="/terms-conditions/">Terms &amp; Conditions</a> or <a href="/contact/">Contact page</a> for additional details.</p>
+
+      <h2>3. What Information Do We Never Collect on This Website?</h2>
+      <ul>
+        <li>We do <strong>not</strong> host credit card forms or store full payment card numbers on {SITE.domain}.</li>
+        <li>We do <strong>not</strong> require government ID uploads, home street addresses, or date-of-birth profiles.</li>
+        <li>We do <strong>not</strong> sell, rent, or trade customer phone numbers or chat histories to third-party marketers or data brokers.</li>
+      </ul>
+
+      <h2>4. How Do We Use and Retain Operational Data?</h2>
+      <p>
+        Operational records—specifically your active subscription tier, expiration date, assigned Xtream Codes / M3U / MAG credentials, and WhatsApp support thread—are used solely to:
+      </p>
+      <ol>
+        <li>Deliver your login credentials and notify you when requested troubleshooting steps are completed.</li>
+        <li>Verify active concurrent device limits (1 to 5 Devices) when diagnosing playback or authorization errors.</li>
+        <li>Process renewal requests or refund evaluations under our <a href="/refund-policy/">Refund Policy</a>.</li>
+      </ol>
+      <p>
+        Inactive trial records and expired provisioning notes are periodically purged when no longer required for customer support continuity or fraud prevention.
+      </p>
+
+      <h2>5. Cookies, Third-Party Links &amp; Your Choices</h2>
+      <p>
+        You can block or clear analytics cookies at any time using your browser's built-in tracking protection, ad-blocker extensions, or Google's official browser opt-out add-on without affecting your ability to read any guide on {SITE.domain}. When you click an external citation link (such as official Apple, Amazon, VideoLAN, or CRTC documentation) or open `wa.me` to message WhatsApp, your interaction on that external platform is governed by that third party's respective privacy policy.
+      </p>
+
+      <h2>6. How Can You Request Data Access, Deletion, or Privacy Help?</h2>
+      <p>
+        Under PIPEDA, Canadian users may ask what operational subscription details we hold for their WhatsApp number and request correction or deletion of inactive records. Message <a href={getInquiryWhatsAppUrl()} target="_blank" rel="noopener noreferrer">{SITE.legalName} on WhatsApp ({SITE.phoneDisplay})</a> for immediate assistance, or reference {SITE.email} for written administrative records. You can also review our <a href="/terms-conditions/">Terms &amp; Conditions</a> and <a href="/contact/">Contact page</a>.
+      </p>
     </div>
   </section>
 </BaseLayout>

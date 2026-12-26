@@ -20,6 +20,24 @@ for (const p of posts) {
   countsByCategory.set(p.data.category, (countsByCategory.get(p.data.category) ?? 0) + 1);
 }
 
+const pillarSlugs = [
+  'best-iptv-canada-2026',
+  'is-iptv-legal-in-canada',
+  'how-much-does-iptv-cost-canada',
+  'how-to-install-iptv-canada',
+  'best-iptv-apps-canada',
+  'how-to-fix-iptv-buffering-canadian-isp-guide',
+  'best-iptv-hockey-sports-canada',
+  'iptv-quebec-canada',
+  'iptv-toronto',
+  'iptv-montreal',
+  'iptv-vancouver-bc-guide',
+  'iptv-ontario-province-guide',
+];
+const pillarPosts = pillarSlugs
+  .map((slug) => posts.find((p) => p.id === slug))
+  .filter((p): p is NonNullable<typeof p> => Boolean(p));
+
 const breadcrumbs = [
   { name: 'Home', url: '/' },
   { name: 'Blog', url: '/blog/' },
@@ -103,6 +121,27 @@ const waTrial = getTrialWhatsAppUrl();
   </section>
 
   <section class="section section-alt">
+    <div class="container">
+      <h2>Start Here: Essential Canadian IPTV Pillar Guides</h2>
+      <p style="max-width: 780px;">
+        Direct entry points into our core legal, pricing, hardware, troubleshooting, and regional metro guides across Canada.
+      </p>
+      <div class="card-grid card-grid-3" style="margin-top: 1.5rem;">
+        {pillarPosts.map((post) => (
+          <article class="card">
+            <span class="badge-pill badge-gold" style="align-self: flex-start;">Pillar Guide</span>
+            <h3 style="font-size: 1.08rem; margin-top: 0.7rem;">
+              <a href={`/${post.id}/`} style="color: #ffffff; text-decoration: none;">{post.data.h1}</a>
+            </h3>
+            <p style="font-size: 0.9rem;">{post.data.takeaway}</p>
+            <a href={`/${post.id}/`} style="margin-top: auto; font-weight: 600;">Read guide →</a>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
     <div class="container" style="text-align: center; max-width: 760px;">
       <h2>Ready to Watch Without Guesswork?</h2>
       <p>

@@ -9,7 +9,7 @@ export const SITE = {
   whatsappDigits: '12097559199',
   targetCountry: 'Canada',
   defaultLang: 'en-CA',
-  dateModified: '2026-12-22',
+  dateModified: '2026-12-26',
 } as const;
 
 export function buildWhatsAppUrl(message: string): string {

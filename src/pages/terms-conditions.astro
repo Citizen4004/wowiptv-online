@@ -1,17 +1,17 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
-import { SITE, getInquiryWhatsAppUrl } from '../data/site';
+import { SITE, getInquiryWhatsAppUrl, getTrialWhatsAppUrl } from '../data/site';
 import { buildBreadcrumbSchema, buildWebPageSchema } from '../utils/schema';
 
 const title = 'Terms & Conditions — Wow IPTV Canada Subscriptions';
 const description =
-  'Review the Terms and Conditions for Wow IPTV (wowiptv.online) covering Standard and Premium subscriptions, 1–5 device usage, acceptable use, and support.';
+  'Review the Terms and Conditions for WOW IPTV (wowiptv.online) covering Standard and Premium subscriptions, 1–5 device concurrency, acceptable use, and support.';
 
 const takeaway =
-  'These Terms govern use of wowiptv.online, Standard and Premium IPTV plans (1, 3, 6, and 12 months across 1 to 5 devices), and personal non-commercial household streaming in Canada.';
+  'These Terms govern use of wowiptv.online, prepaid Standard (from US$13.99) and Premium (from US$16.99) IPTV plans across 1 to 5 simultaneous devices, and personal non-commercial household streaming in Canada.';
 const audience =
-  'Applies to all Canadian visitors, free-trial testers, and paid subscribers using Wow IPTV services.';
+  'Applies to all Canadian visitors, 24-hour free-trial testers, and paid subscribers using WOW IPTV services and educational setup guides.';
 
 const breadcrumbs = [
   { name: 'Home', url: '/' },
@@ -38,19 +38,59 @@ const schemas = [
   </section>
   <section class="section">
     <div class="container prose">
-      <p>Last updated: December 2026 · Legal Business Name: <strong>{SITE.legalName}</strong></p>
-      <h2>What Services Does Wow IPTV Provide?</h2>
-      <p>{SITE.legalName} ({SITE.domain}) offers Standard (+17K Worldwide Channels, +100K Movies and TV Shows, FHD &amp; HD) and Premium (+33K Worldwide Channels, +120K Movies and TV Shows, 4K, FHD &amp; HD) plans with M3U &amp; MAG format support, TV Guide (EPG), AntiFreeze Technology, and 99% Uptime Servers. Administrative correspondence may reference {SITE.email}.</p>
-      <h2>How Do Multi-Device Limits &amp; Durations Work?</h2>
-      <p>Plans are available in 1-month, 3-month, 6-month, and 12-month durations for 1 to 5 simultaneous devices, exactly as displayed on our <a href="/#pricing">pricing switcher</a>. Sharing credentials beyond your subscribed device limit may trigger automatic connection throttling or suspension.</p>
-      <h2>What Are Your Responsibilities as a Subscriber?</h2>
+      <p>Last updated: December 26, 2026 · Legal Business Name: <strong>{SITE.legalName}</strong> ({SITE.domain})</p>
+
+      <h2>1. What Services Does WOW IPTV Provide?</h2>
+      <p>
+        <strong>{SITE.legalName}</strong> operates <strong>{SITE.domain}</strong> to provide prepaid streaming subscription access, Canadian setup tutorials, and technical support via WhatsApp ({SITE.phoneDisplay}). Two fixed service tiers are offered on our <a href="/#pricing">pricing switcher</a>:
+      </p>
       <ul>
-        <li>You must be at least 18 years old and use your subscription strictly for personal, non-commercial viewing.</li>
-        <li>Maintain a stable broadband connection (15+ Mbps HD / 25+ Mbps 4K) and follow our <a href="/installation-guide/">installation guide</a>.</li>
-        <li>Review our <a href="/refund-policy/">Refund Policy</a> and <a href="/dmca-policy/">DMCA Policy</a> prior to ordering.</li>
+        <li><strong>Standard Plan:</strong> +17K Worldwide Channels, +100K Movies and TV Shows, FHD &amp; HD quality, starting at US$13.99 for 1 Month (1 Device), US$28.99 for 3 Months, US$44.99 for 6 Months, and US$64.99 for 12 Months.</li>
+        <li><strong>Premium Plan:</strong> +33K Worldwide Channels, +120K Movies and TV Shows, 4K, FHD &amp; HD quality, starting at US$16.99 for 1 Month (1 Device), US$34.99 for 3 Months, US$54.99 for 6 Months, and US$79.99 for 12 Months.</li>
       </ul>
-      <h2>How Do You Reach Support?</h2>
-      <p>All activation, billing, and troubleshooting inquiries are handled through WhatsApp at {SITE.phoneDisplay}: <a href={getInquiryWhatsAppUrl()} target="_blank" rel="noopener noreferrer">Open WhatsApp Support</a>.</p>
+      <p>
+        Both tiers include Instant Activation, free ongoing channel and VOD updates, AntiFreeze Technology, Electronic Program Guide (EPG) support, M3U &amp; MAG format compatibility, 99% Uptime Servers, and Worldwide Access across 1 to 5 simultaneous devices.
+      </p>
+
+      <h2>2. How Do Prepaid Durations, Free Trials &amp; Pricing Currency Work?</h2>
+      <p>
+        All prices published on {SITE.domain} are denominated in <strong>United States Dollars (US$)</strong> and are prepaid for fixed durations of 1 Month, 3 Months, 6 Months, or 12 Months. Subscriptions do not silently auto-bill credit cards through hidden web checkout forms; every new activation, renewal, or upgrade is initiated explicitly by the customer via WhatsApp at {SITE.phoneDisplay}. Prospective subscribers are encouraged to <a href={getTrialWhatsAppUrl()} target="_blank" rel="noopener noreferrer">request a free trial</a> (see our <a href="/free-trial/">Free Trial guide</a>) before purchasing a multi-month term so they can verify real evening performance on their Canadian ISP and streaming hardware.
+      </p>
+
+      <h2>3. How Are Multi-Device Limits (1 to 5 Devices) Enforced?</h2>
+      <p>
+        You may install your M3U playlist or Xtream Codes credentials on multiple household apps (such as a living-room Smart TV, Firestick, Apple TV 4K, phone, or laptop), provided the number of <strong>simultaneous active streams</strong> never exceeds the exact device tier purchased (1, 2, 3, 4, or 5 Devices):
+      </p>
+      <ul>
+        <li><strong>Single-device plans (1 Device):</strong> Permit one active video stream at any given moment. Opening a second concurrent stream on another device can interrupt playback or trigger temporary session lockouts.</li>
+        <li><strong>Multi-device plans (2 to 5 Devices):</strong> Permit up to the purchased number of concurrent streams across household televisions, tablets, computers, or mobile cellular connections.</li>
+        <li><strong>Prohibition on public redistribution:</strong> Posting credentials publicly, reselling single-household lines, restreaming feeds to commercial venues, or running automated stream-ripping scripts is strictly prohibited and results in immediate credential revocation without refund.</li>
+      </ul>
+
+      <h2>4. What Equipment, Software &amp; Broadband Requirements Apply?</h2>
+      <p>
+        {SITE.legalName} supplies subscription credentials (M3U URL, Xtream Codes API login, or Stalker/MAG portal activation) and setup documentation through our <a href="/installation-guide/">Installation Guide</a>. Subscribers are responsible for:
+      </p>
+      <ul>
+        <li>Maintaining a stable residential or mobile internet connection in Canada—at least <strong>15 Mbps</strong> steady download speed for HD/FHD streams and <strong>25+ Mbps</strong> (preferably over 5 GHz Wi-Fi or wired Ethernet) for 4K Ultra HD streams.</li>
+        <li>Installing and licensing any third-party media player software of their choice (for example, VLC Media Player, IPTV Smarters, TiviMate, UHF, SmartOne, or MYTVOnline). {SITE.legalName} is independent of third-party player developers and does not control third-party app store fees or firmware updates.</li>
+        <li>Ensuring their use of third-party apps and streams complies with applicable local laws, as outlined in our <a href="/is-iptv-legal-in-canada/">Canadian IPTV legality overview</a>.</li>
+      </ul>
+
+      <h2>5. Channel Lineup Changes, Maintenance &amp; Uptime Target</h2>
+      <p>
+        Live broadcast availability, EPG metadata feeds, and Video-on-Demand libraries evolve continuously as upstream networks change transponders, schedules, or regional feeds. While {SITE.legalName} engineers its redundant server routing for a <strong>99% uptime target</strong> and includes free channel and VOD updates on every plan, specific individual channels, catch-up windows, or VOD titles may be added, updated, or replaced without prior notice during routine maintenance.
+      </p>
+
+      <h2>6. Limitation of Liability &amp; Acceptable Personal Use</h2>
+      <p>
+        You must be at least 18 years of age to order a subscription. Services and tutorials on {SITE.domain} are provided on an "as-is" and "as-available" basis for private, non-commercial household viewing. To the maximum extent permitted under applicable Canadian consumer and contract law, {SITE.legalName}'s total cumulative liability for any claim arising from a subscription shall not exceed the prepaid amount actually paid by the subscriber for the active billing term at issue.
+      </p>
+
+      <h2>7. Related Policies &amp; How to Reach Support</h2>
+      <p>
+        Please review our <a href="/privacy-policy/">Privacy Policy</a>, <a href="/refund-policy/">Refund Policy</a>, and <a href="/dmca-policy/">DMCA &amp; Copyright Policy</a> alongside these Terms. WhatsApp at <strong>{SITE.phoneDisplay}</strong> is our sole interactive customer support channel (<a href={getInquiryWhatsAppUrl()} target="_blank" rel="noopener noreferrer">Open WhatsApp Support</a> or visit our <a href="/contact/">Contact page</a>); administrative records may reference {SITE.email}.
+      </p>
     </div>
   </section>
 </BaseLayout>

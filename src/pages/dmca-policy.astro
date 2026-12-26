@@ -6,12 +6,12 @@ import { buildBreadcrumbSchema, buildWebPageSchema } from '../utils/schema';
 
 const title = 'DMCA & Copyright Policy — Intellectual Property | Wow IPTV';
 const description =
-  'Read the Wow IPTV DMCA and Canadian Copyright Policy for wowiptv.online, including takedown notice requirements and intermediary compliance details.';
+  'Read the WOW IPTV DMCA and Canadian Copyright Policy for wowiptv.online, including takedown notice requirements, counter-notices, and compliance details.';
 
 const takeaway =
-  'Wow IPTV respects intellectual property rights under Canadian copyright legislation and the DMCA, providing a clear notice procedure for rights holders to report allegedly infringing third-party streams.';
+  'WOW IPTV respects intellectual property rights under Canada’s Copyright Act and international DMCA standards, providing a clear procedure for verified rights holders to submit infringement notices regarding wowiptv.online.';
 const audience =
-  'Intended for copyright owners, authorized representatives, and subscribers reviewing compliance policies on wowiptv.online.';
+  'Intended for copyright owners, authorized legal representatives, and Canadian readers reviewing intellectual property compliance on wowiptv.online.';
 
 const breadcrumbs = [
   { name: 'Home', url: '/' },
@@ -38,16 +38,45 @@ const schemas = [
   </section>
   <section class="section">
     <div class="container prose">
-      <p>Last updated: December 2026</p>
-      <h2>What Must a Valid Copyright Takedown Notice Include?</h2>
-      <p>Rights holders or authorized agents reporting copyright concerns involving {SITE.domain} should include:</p>
-      <ul>
-        <li>Identification of the copyrighted work claimed to have been infringed.</li>
-        <li>Specific identification of the stream name, URL, or material to locate and review.</li>
-        <li>Contact information (name, organization, telephone, and email) plus a good-faith statement and authorized signature.</li>
-      </ul>
-      <h2>How Do You Submit a Notice or Compliance Question?</h2>
-      <p>Direct interactive communication is handled via <a href={getInquiryWhatsAppUrl()} target="_blank" rel="noopener noreferrer">WhatsApp Support ({SITE.phoneDisplay})</a>, and written copyright records may reference {SITE.email}. Also review our <a href="/privacy-policy/">Privacy Policy</a> and <a href="/terms-conditions/">Terms &amp; Conditions</a>.</p>
+      <p>Last updated: December 26, 2026 · Legal Business Name: <strong>{SITE.legalName}</strong> ({SITE.domain})</p>
+
+      <h2>1. Scope of Website Content &amp; Intellectual Property Respect</h2>
+      <p>
+        <strong>{SITE.legalName}</strong> ({SITE.domain}) publishes original Canadian streaming tutorials, player configuration guides, broadband troubleshooting documentation, and subscription plan information. {SITE.domain} does <strong>not</strong> host, store, archive, or embed downloadable video files, movie torrents, or live broadcast media streams on its web servers. All third-party trademarks, software names (including Samsung Tizen, LG webOS, Amazon Fire TV, Apple TV, Android TV, VLC, TiviMate, and IPTV Smarters), and broadcaster names cited across our educational articles remain the property of their respective owners and are referenced strictly for nominative compatibility and consumer comparison purposes.
+      </p>
+
+      <h2>2. Canadian Copyright Act &amp; DMCA Notice Procedure</h2>
+      <p>
+        {SITE.legalName} respects the rights of copyright holders under Canada's <em>Copyright Act</em> (R.S.C., 1985, c. C-42)—discussed in detail for consumers in our <a href="/is-iptv-legal-in-canada/">Canadian IPTV legality guide</a>—as well as applicable notice-and-takedown frameworks under the Digital Millennium Copyright Act (17 U.S.C. § 512). Verified copyright owners or their authorized legal agents who believe material published on or linked through {SITE.domain} infringes their exclusive rights may submit a formal written takedown notice.
+      </p>
+
+      <h2>3. What Must a Valid Copyright Takedown Notice Include?</h2>
+      <p>
+        To ensure prompt verification and action without delaying legitimate requests, every copyright notice must include all of the following elements:
+      </p>
+      <ol>
+        <li><strong>Authorized Signature:</strong> A physical or electronic signature of the copyright owner or a representative explicitly authorized to act on the owner's behalf.</li>
+        <li><strong>Identification of the Copyrighted Work:</strong> Clear identification of the specific copyrighted work(s) claimed to have been infringed (or a representative list if multiple works at a single location are covered).</li>
+        <li><strong>Exact Location / URL on {SITE.domain}:</strong> Specific URL(s), page title(s), or stream reference identifiers sufficient to allow {SITE.legalName} to locate and evaluate the exact material in question.</li>
+        <li><strong>Claimant Contact Details:</strong> Full legal name, organization, mailing address, telephone number, and official corporate email address of the complaining party.</li>
+        <li><strong>Good-Faith Statement:</strong> A statement confirming that the complaining party has a good-faith belief that use of the disputed material in the manner complained of is not authorized by the copyright owner, its agent, or the law.</li>
+        <li><strong>Accuracy &amp; Authority Declaration:</strong> A statement that the information in the notice is accurate and, under penalty of perjury (where applicable), that the signatory is authorized to act on behalf of the owner of an exclusive right allegedly infringed.</li>
+      </ol>
+
+      <h2>4. How Are Valid Notices Evaluated and Acted Upon?</h2>
+      <p>
+        Upon receipt of a complete, verifiable notice containing the six elements above, {SITE.legalName} reviews the claim promptly and removes, disables, or updates any infringing web content or unauthorized reference under our control. Incomplete, automated, or spoofed notices lacking verifiable claimant authority or specific locations cannot be processed until the missing details are supplied. Repeat violations of intellectual property rules by any user or account result in permanent termination under our <a href="/terms-conditions/">Terms &amp; Conditions</a>.
+      </p>
+
+      <h2>5. Counter-Notification Procedure</h2>
+      <p>
+        If material was removed or disabled in error or misidentification (for example, fair dealing / nominative commentary in an educational tutorial), an affected party may submit a written counter-notice identifying the removed URL, explaining the good-faith basis for contesting the removal, and providing full contact information.
+      </p>
+
+      <h2>6. How Do You Submit a Compliance Inquiry?</h2>
+      <p>
+        Direct interactive communication with {SITE.legalName} is handled via <a href={getInquiryWhatsAppUrl()} target="_blank" rel="noopener noreferrer">WhatsApp Support ({SITE.phoneDisplay})</a> (see our <a href="/contact/">Contact page</a>), and formal written copyright documentation should reference <strong>{SITE.legalName}</strong> and <strong>{SITE.email}</strong>. Please also consult our <a href="/privacy-policy/">Privacy Policy</a> and <a href="/refund-policy/">Refund Policy</a>.
+      </p>
     </div>
   </section>
 </BaseLayout>

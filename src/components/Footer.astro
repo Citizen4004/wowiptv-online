@@ -1,5 +1,5 @@
 ---
-import { SITE, CATEGORIES, getInquiryWhatsAppUrl, getTrialWhatsAppUrl } from '../data/site';
+import { SITE, CATEGORIES, DEVICE_SUBPAGES, getInquiryWhatsAppUrl, getTrialWhatsAppUrl } from '../data/site';
 
 const waSupport = getInquiryWhatsAppUrl();
 const waTrial = getTrialWhatsAppUrl();
@@ -26,9 +26,12 @@ const waTrial = getTrialWhatsAppUrl();
       </div>
 
       <div>
-        <h2 style="font-size: 1.05rem; margin-bottom: 0.9rem;">Customer Service</h2>
+        <h2 style="font-size: 1.05rem; margin-bottom: 0.9rem;">Customer Service &amp; Setup</h2>
         <ul class="footer-links">
-          <li><a href="/installation-guide/">Tutorials &amp; Installation Guide</a></li>
+          <li><a href="/installation-guide/">All Device Setup Guides</a></li>
+          {DEVICE_SUBPAGES.map((dev) => (
+            <li><a href={`/installation-guide/${dev.slug}/`}>{dev.name} Setup</a></li>
+          ))}
           <li><a href="/free-trial/">24-Hour Free Trial</a></li>
           <li><a href="/blog/">Blog Hub</a></li>
           <li><a href="/blog/all-articles/">All Blog Articles</a></li>
@@ -46,8 +49,11 @@ const waTrial = getTrialWhatsAppUrl();
       </div>
 
       <div>
-        <h2 style="font-size: 1.05rem; margin-bottom: 0.9rem;">Regulations</h2>
+        <h2 style="font-size: 1.05rem; margin-bottom: 0.9rem;">Regulations &amp; Guides</h2>
         <ul class="footer-links">
+          <li><a href="/is-iptv-legal-in-canada/">IPTV Legality in Canada</a></li>
+          <li><a href="/best-iptv-canada-2026/">Best IPTV Canada Guide</a></li>
+          <li><a href="/how-much-does-iptv-cost-canada/">IPTV Cost in Canada</a></li>
           <li><a href="/privacy-policy/">Privacy Policy</a></li>
           <li><a href="/terms-conditions/">Terms &amp; Conditions</a></li>
           <li><a href="/refund-policy/">Refund Policy</a></li>
